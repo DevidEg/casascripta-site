@@ -152,19 +152,7 @@ As many times as it takes, briefly and without scolding. A run of extra trips in
 For toddlers, putting them to bed later so they'll sleep in doesn't tend to work. They may still wake early and be grumpy from too little sleep. If they take more than 30 minutes to fall asleep, the bedtime may actually be too early (<a href="https://raisingchildren.net.au/toddlers/sleep/understanding-sleep/toddler-sleep">Raising Children Network, toddler sleep</a>; <a href="https://raisingchildren.net.au/toddlers/sleep/night-time-problems/calling-out-getting-out-of-bed">Raising Children Network, calling out</a>).</p>
 <p><strong>What if they share a room with a sibling?</strong>
 Raising Children Network suggests delaying the older child's bedtime by about half an hour until your toddler is asleep (<a href="https://raisingchildren.net.au/toddlers/sleep/understanding-sleep/toddler-sleep">Raising Children Network, toddler sleep</a>).</p>
-<h2>Start with a free checklist</h2>
-<p class="cksmall">Choose one of our many Checklists.</p>
-<div class="ckbox ckgen" id="get">
-<!-- Kit form 10224865 (general, same as /free/): hidden field fields[checklist] is set by the pop-up (safe-sleep / vet-first / home-alone / calmer-nights). -->
-<p class="ckp">We'll email you a link to confirm your address, and confirming opens the checklist. You'll also get occasional tips and new Casa Scripta guides; unsubscribe any time.</p>
-<form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
-<label class="cksr" for="ck-email-post">Email address</label>
-<input id="ck-email-post" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
-<input type="hidden" name="fields[checklist]" id="ck-checklist" value="">
-<button type="button" id="gate-btn">Email me the checklist</button>
-</form>
-</div>
-<a class="gpriv" href="/privacy/">Privacy</a>
+<p class="cksmall"><a href="/free/">Browse all free printables</a></p>
 <h2>Want the whole plan?</h2>
 <p>If you'd like every step in one place, our Casa Scripta guide, <a href="/books/tucked-in/"><em>Tucked In</em></a>, has the 3-day set-up, a 14-night plan for stalling and getting out of bed, the bedtime pass, a room-safety check and a Day 14 review. Fourteen nights is the length of the plan, not a promise. Every child is different, and results vary. You can also read about it on the <a href="/books/tucked-in/">Tucked In book page</a>.</p>
 <h2 id="sources">Sources</h2>
@@ -196,29 +184,7 @@ Raising Children Network suggests delaying the older child's bedtime by about ha
 </div>
 </article>
 </div>
-<dialog id="pick" aria-labelledby="pick-title">
-<div class="dbox">
-<button type="button" class="dclose" aria-label="Close">×</button>
-<h2 id="pick-title">Which checklist would you like?</h2>
-<div class="dopts">
-<button type="button" class="dopt" value="safe-sleep">Safe Sleep Checklist</button>
-<button type="button" class="dopt" value="vet-first">Vet-First Red Flags Checklist</button>
-<button type="button" class="dopt" value="home-alone">Home Alone, Calmer checklist</button>
-<button type="button" class="dopt" value="calmer-nights">Calmer Nights checklist</button>
-</div>
-</div>
-</dialog>
 <footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a><br>Created with the help of AI. We only use information backed by studies and real sources, nothing made up.</footer>
-<script>
-(function(){var f=document.getElementById("gate"),d=document.getElementById("pick"),h=document.getElementById("ck-checklist");if(!f||!d||!d.showModal)return;
-function open(){h.value="";d.showModal()}
-document.getElementById("gate-btn").addEventListener("click",function(){if(f.reportValidity())open()});
-f.addEventListener("submit",function(e){if(!h.value){e.preventDefault();if(f.reportValidity())open()}});
-Array.prototype.forEach.call(d.querySelectorAll(".dopt"),function(b){b.addEventListener("click",function(){h.value=b.value;d.close();f.submit()})});
-d.querySelector(".dclose").addEventListener("click",function(){d.close()});
-d.addEventListener("click",function(e){if(e.target===d)d.close()});
-if(location.hash==="#pick")open();})();
-</script>
 <script>
 (function(){var b=document.getElementById("sources-toggle"),l=document.getElementById("sources-list");if(!b||!l)return;
 function set(open){l.hidden=!open;b.setAttribute("aria-expanded",open?"true":"false");b.textContent=open?"Hide sources":"Show all sources"}
