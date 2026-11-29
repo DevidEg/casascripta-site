@@ -56,7 +56,7 @@ article hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--stone);font-size:13px}
 footer .cinzel{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.18em;font-size:12px;color:var(--ink);display:block;margin-bottom:6px}
 footer a{color:var(--stone)}
-.byline{font-size:15.5px;color:var(--stone);margin:0 0 14px}
+.byline{font-size:15.5px;color:var(--stone);margin:0 0 4px}
 .byline a{color:var(--green);text-decoration-color:var(--brass);text-underline-offset:3px}
 .updated{font-size:14.5px;color:var(--stone);margin:0 0 14px}
 .how{font-size:15.5px;color:#2c2e2d;margin:0 0 28px}
@@ -101,7 +101,8 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <div class="label">CASA SCRIPTA JOURNAL</div>
 <article>
 <h1>Your December home maintenance checklist</h1>
-<p class="byline">By <a href="/#about">Devid Egli</a>, Casa Scripta · Last updated 29 November 2026</p>
+<p class="byline">By <a href="/#about">Devid Egli</a>, Casa Scripta</p>
+<p class="updated">Last updated 29 November 2026</p>
 <p class="how"><strong>How this was written:</strong> Drawn from our book The Homeowner's Year and the official sources listed at the end, drafted with AI assistance, then edited by Devid. Not reviewed by a licensed tradesperson.</p>
 <p class="book-link"><a href="/books/the-homeowners-year/"><img class="book-cover" fetchpriority="high" src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="440" height="704"></a></p>
 <p>Cold nights are hard on a house. Here is the short winter list from <em>The Homeowner's Year</em>: the jobs worth doing this month, and the ones to leave to a licensed pro.</p>
@@ -166,6 +167,19 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <h2 id="get-the-free-winter-sheets">Get the free winter sheets</h2>
 <p>The <a href="/free/#homeowners-year">free Homeowner's Year printables</a> include the Winter Fridge Checklist and the Emergency &amp; Shutoff Map, plus the Companion Excel tracker (.xlsx), sent to your inbox.</p>
 <p>Want every season step by step? <a href="/books/the-homeowners-year/"><em>The Homeowner's Year</em></a> walks you through spring, summer, fall and winter, and when to DIY or call a licensed pro.</p>
+<h2>Start with a free checklist</h2>
+<p class="cksmall">Choose one of our many Checklists.</p>
+<div class="ckbox ckgen" id="get">
+<!-- Kit form 10224865 (general, same as /free/): hidden field fields[checklist] is set by the pop-up (safe-sleep / vet-first / home-alone / calmer-nights). -->
+<p class="ckp">We'll email you a link to confirm your address, and confirming opens the checklist. You'll also get occasional tips and new Casa Scripta guides; unsubscribe any time.</p>
+<form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
+<label class="cksr" for="ck-email-post">Email address</label>
+<input id="ck-email-post" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
+<input type="hidden" name="fields[checklist]" id="ck-checklist" value="">
+<button type="button" id="gate-btn">Email me the checklist</button>
+</form>
+</div>
+<a class="gpriv" href="/privacy/">Privacy</a>
 <h2 id="sources">Sources</h2>
 <button type="button" class="btn ghost srctoggle" id="sources-toggle" aria-expanded="true" aria-controls="sources-list" hidden>Hide sources</button>
 <div id="sources-list">
@@ -188,7 +202,29 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 </div>
 </article>
 </div>
+<dialog id="pick" aria-labelledby="pick-title">
+<div class="dbox">
+<button type="button" class="dclose" aria-label="Close">×</button>
+<h2 id="pick-title">Which checklist would you like?</h2>
+<div class="dopts">
+<button type="button" class="dopt" value="safe-sleep">Safe Sleep Checklist</button>
+<button type="button" class="dopt" value="vet-first">Vet-First Red Flags Checklist</button>
+<button type="button" class="dopt" value="home-alone">Home Alone, Calmer checklist</button>
+<button type="button" class="dopt" value="calmer-nights">Calmer Nights checklist</button>
+</div>
+</div>
+</dialog>
 <footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a><br>Created with the help of AI. We only use information backed by studies and real sources, nothing made up.</footer>
+<script>
+(function(){var f=document.getElementById("gate"),d=document.getElementById("pick"),h=document.getElementById("ck-checklist");if(!f||!d||!d.showModal)return;
+function open(){h.value="";d.showModal()}
+document.getElementById("gate-btn").addEventListener("click",function(){if(f.reportValidity())open()});
+f.addEventListener("submit",function(e){if(!h.value){e.preventDefault();if(f.reportValidity())open()}});
+Array.prototype.forEach.call(d.querySelectorAll(".dopt"),function(b){b.addEventListener("click",function(){h.value=b.value;d.close();f.submit()})});
+d.querySelector(".dclose").addEventListener("click",function(){d.close()});
+d.addEventListener("click",function(e){if(e.target===d)d.close()});
+if(location.hash==="#pick")open();})();
+</script>
 <script>
 (function(){var b=document.getElementById("sources-toggle"),l=document.getElementById("sources-list");if(!b||!l)return;
 function set(open){l.hidden=!open;b.setAttribute("aria-expanded",open?"true":"false");b.textContent=open?"Hide sources":"Show all sources"}
