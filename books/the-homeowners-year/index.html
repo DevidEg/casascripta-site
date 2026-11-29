@@ -195,6 +195,17 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
   </div>
 </div>
 
+
+<section class="block" id="look-inside">
+  <h2>Look inside</h2>
+  <div class="look-inside">
+    <figure><button type="button" data-full="/images/look-inside/the-homeowners-year/p12-spring-walkthrough.webp"><img src="/images/look-inside/the-homeowners-year/p12-spring-walkthrough-600.webp" srcset="/images/look-inside/the-homeowners-year/p12-spring-walkthrough-600.webp 600w, /images/look-inside/the-homeowners-year/p12-spring-walkthrough.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1553" loading="lazy" decoding="async" alt="3. Spring Walkthrough"></button><figcaption>3. Spring Walkthrough</figcaption></figure>
+    <figure><button type="button" data-full="/images/look-inside/the-homeowners-year/p49-diy-vs-licensed-pro.webp"><img src="/images/look-inside/the-homeowners-year/p49-diy-vs-licensed-pro-600.webp" srcset="/images/look-inside/the-homeowners-year/p49-diy-vs-licensed-pro-600.webp 600w, /images/look-inside/the-homeowners-year/p49-diy-vs-licensed-pro.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1553" loading="lazy" decoding="async" alt="7. DIY vs. Call a Licensed Pro"></button><figcaption>7. DIY vs. Call a Licensed Pro</figcaption></figure>
+    <figure><button type="button" data-full="/images/look-inside/the-homeowners-year/p01-spring-fridge-checklist.webp"><img src="/images/look-inside/the-homeowners-year/p01-spring-fridge-checklist-600.webp" srcset="/images/look-inside/the-homeowners-year/p01-spring-fridge-checklist-600.webp 600w, /images/look-inside/the-homeowners-year/p01-spring-fridge-checklist.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1553" loading="lazy" decoding="async" alt="Sheet 1: Spring Fridge Checklist"></button><figcaption>Sheet 1: Spring Fridge Checklist</figcaption></figure>
+    <figure><button type="button" data-full="/images/look-inside/the-homeowners-year/tracker-screenshot.webp"><img src="/images/look-inside/the-homeowners-year/tracker-screenshot-600.webp" srcset="/images/look-inside/the-homeowners-year/tracker-screenshot-600.webp 600w, /images/look-inside/the-homeowners-year/tracker-screenshot.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1553" loading="lazy" decoding="async" alt="The Homeowner's Year"></button><figcaption>The Homeowner's Year</figcaption></figure>
+  </div>
+</section>
+
 <section class="block" id="inside">
   <h2>What's inside the kit</h2>
   <ul>
@@ -363,6 +374,7 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 </div>
 </div>
 </dialog>
+<dialog class="li-dialog" id="li-dialog" aria-label="Look inside"><div class="li-box"><button type="button" class="li-close" aria-label="Close">×</button><img id="li-img" alt="" width="1200" height="1553"></div></dialog>
 <footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a><br>Created with the help of AI. We only use information backed by studies and real sources, nothing made up.</footer>
 <script>
 (function(){var f=document.getElementById("gate"),d=document.getElementById("pick"),h=document.getElementById("ck-checklist");if(!f||!d||!d.showModal)return;
@@ -381,5 +393,11 @@ set(false);b.hidden=false;b.addEventListener("click",function(){set(l.hidden)});
 </script>
 <!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->
 <script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");document.body.appendChild(s)})</script>
+<script>
+(function(){var d=document.getElementById("li-dialog"),im=document.getElementById("li-img");if(!d||!im||!d.showModal)return;
+Array.prototype.forEach.call(document.querySelectorAll(".look-inside button"),function(b){b.addEventListener("click",function(){var t=b.querySelector("img");im.src=b.getAttribute("data-full");im.alt=t.alt;d.showModal()})});
+d.querySelector(".li-close").addEventListener("click",function(){d.close()});
+d.addEventListener("click",function(e){if(e.target===d)d.close()});})();
+</script>
 </body>
 </html>
