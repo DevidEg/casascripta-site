@@ -91,6 +91,20 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 #pick .dopt{width:100%;text-align:left;cursor:pointer;background:var(--card);border:1px solid var(--line);color:var(--ink);padding:15px 18px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:21px;line-height:1.2;border-radius:2px;transition:border-color .2s,background .2s}
 #pick .dopt:hover{border-color:var(--brass);background:#fff}
 @media(max-width:720px){.gatebox{padding:22px 18px}#pick h2{font-size:26px}#pick .dbox{padding:36px 20px 22px}}
+/* ckselect (Devid 22:14): a card or option click only selects the file; the form button names it and sends */
+.ckbox .ckopts{display:flex;flex-wrap:wrap;gap:10px;flex-basis:100%;width:100%;margin:0 0 6px}
+.ckbox .ckopt{appearance:none;cursor:pointer;background:#fff;border:1px solid #DDD5C6;box-shadow:none;color:#1A1C1B;padding:11px 14px 11px 38px;position:relative;text-align:left;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;letter-spacing:0;line-height:1.25;border-radius:2px}
+.ckbox .ckopt:hover{background:#fff;border-color:#A8834A}
+.ckopt:before,.card[aria-pressed]:before{content:"";position:absolute;left:13px;top:50%;width:14px;height:14px;margin-top:-8px;border:1px solid #6B6A64;border-radius:50%;background:#fff;box-sizing:border-box}
+.ckbox .ckopt[aria-pressed="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 1px #1F3D33;background:#F1F4F2}
+.ckopt[aria-pressed="true"]:before,.card[aria-pressed="true"]:before{border:4px solid #1F3D33;background:#fff}
+.ckbox .ckopt:focus-visible,.card[aria-pressed]:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
+.ck-need .ckopt,.ck-need .card[aria-pressed]{border-color:#A8834A;box-shadow:inset 0 0 0 1px #A8834A}
+.card[aria-pressed]{position:relative;cursor:pointer}
+.card[aria-pressed]:before{top:18px;left:18px;margin:0;width:22px;height:22px;z-index:1}
+.card[aria-pressed="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
+.card[aria-pressed="true"]:before{border-width:6px}
+#gate-btn{white-space:normal}
 </style>
 </head>
 <body>
@@ -103,7 +117,7 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 
 <section class="cards">
 <div class="grid">
-<article class="card" id="safe-sleep-checklist">
+<article class="card" id="safe-sleep-checklist" role="button" tabindex="0" aria-pressed="false" data-ck-value="safe-sleep" data-ck-file="Safe Sleep Checklist">
 <img src="/images/printables/gn-safe-sleep-checklist.webp" alt="Cover of the Safe Sleep Checklist, with a preview of the one-page checklist" width="1000" height="750">
 <div class="body">
 <h3>Safe Sleep Checklist</h3>
@@ -112,7 +126,7 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p>The core safe-sleep rules, for every sleep, day and night, until age 1.</p>
 </div>
 </article>
-<article class="card" id="vet-first-red-flags">
+<article class="card" id="vet-first-red-flags" role="button" tabindex="0" aria-pressed="false" data-ck-value="vet-first" data-ck-file="Vet-First Red Flags Checklist">
 <img src="/images/printables/aah-vet-first-red-flags-checklist.webp" alt="Cover of the Vet-First Red Flags Checklist, with a preview of the checklist page" width="1000" height="750">
 <div class="body">
 <h3>Vet-First Red Flags Checklist</h3>
@@ -121,7 +135,7 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p>What to check with your vet before any separation-anxiety training plan.</p>
 </div>
 </article>
-<article class="card" id="home-alone-calmer">
+<article class="card" id="home-alone-calmer" role="button" tabindex="0" aria-pressed="false" data-ck-value="home-alone" data-ck-file="Home Alone, Calmer: A Start-Tonight Checklist">
 <img src="/images/printables/home-alone-calmer-start-tonight-checklist.webp" alt="Cover of the Home Alone, Calmer: A Start-Tonight Checklist, with a preview of the checklist page" width="1000" height="750" loading="lazy">
 <div class="body">
 <h3>Home Alone, Calmer: A Start-Tonight Checklist</h3>
@@ -130,7 +144,7 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p>For owners whose dog struggles when left alone.</p>
 </div>
 </article>
-<article class="card" id="calmer-nights">
+<article class="card" id="calmer-nights" role="button" tabindex="0" aria-pressed="false" data-ck-value="calmer-nights" data-ck-file="Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist">
 <img src="/images/printables/calmer-nights-start-tonight-checklist.webp" alt="Cover of the Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist, with a preview of the checklist page" width="1000" height="750" loading="lazy">
 <div class="body">
 <h3>Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist</h3>
@@ -139,66 +153,45 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p>For parents of babies from about 4 months.</p>
 </div>
 </article>
-<article class="card" id="homeowners-year">
+<article class="card" id="homeowners-year" role="button" tabindex="0" aria-pressed="false" data-ck-value="homeowners-year" data-ck-file="6 printable checklists + Excel tracker (.xlsx)" data-ck-anchor="homeowners-year homeowners-year-tracker">
 <!-- PREVIEW: card image is a technical stand-in (page 1 of the checklists PDF on paper); Freyja to supply the designed 1000x750 card image. One-line description left out: no approved text yet. -->
 <img src="/images/printables/hy-printable-checklists.webp" alt="Preview of the first page of The Homeowner's Year: Printable Home Binder &amp; Fridge Checklists" width="1000" height="750" loading="lazy">
 <div class="body">
-<h3>The Homeowner's Year: Printable Home Binder &amp; Fridge Checklists</h3>
+<span id="homeowners-year-tracker"></span>
+<h3>6 printable checklists + Excel tracker (.xlsx)</h3>
 <div class="meta">6 pages · US Letter · From The Homeowner's Year</div>
 <div class="price">Free</div>
 <p>The checklists you are searching for.</p>
 </div>
 </article>
-<article class="card" id="homeowners-year-tracker">
-<!-- No public download link. Same email signup as the checklists (Kit form 10224865, value homeowners-year). No card image was given in the approved preview. -->
-<div class="body">
-<h3>Companion Excel tracker (.xlsx)</h3>
-<div class="price">Free</div>
-<p>Companion Excel tracker (.xlsx) to log your home tasks, costs and records over the years.</p>
-</div>
-</article>
 </div>
 
 <div class="ckbox gatebox" id="get">
-<p class="ckp">Enter your email address to get the free checklist.</p>
-<!-- Kit form: 10224865 is a placeholder, to be replaced with the real Kit form ID before go-live. Hidden field fields[checklist] is set by the pop-up (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year). Kit HY delivery email is live (Huginn 4:53pm); value "homeowners-year" delivers the PDF and hy-tracker.xlsx. No public file links on this page. -->
+<p class="ckp">Enter your email address to get the free checklist.</p><!-- SAGA:free-line-above-box (Saga drafted "Enter your email address to get the file you picked."; not in Devid's words, not built) -->
+<!-- Kit form 10224865: hidden field fields[checklist] is set by selecting a card above (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year); a card click only selects, the form sends on submit. Value "homeowners-year" delivers the 6 printable checklists and the tracker in one email. -->
 <form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
 <label class="cksr" for="ck-email-free">Email address</label>
 <input id="ck-email-free" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
 <input type="hidden" name="fields[checklist]" id="ck-checklist" value="">
-<button type="button" id="gate-btn">Get your free sample.</button>
-<p class="gsmall">Subscribe to our free newsletter.<br>Unsubscribe anytime.</p>
+<button type="submit" id="gate-btn">Email me the checklist</button><!-- SAGA:button-unselected (text shown before a file is picked) -->
+<p class="gsmall">We'll email you a confirmation link. Once you confirm, your selected file arrives by email. You'll also receive occasional tips and new Casa Scripta guides; unsubscribe any time.</p>
 </form>
 </div>
 <a class="gpriv" href="/privacy/">Privacy</a>
 </section>
 
-<dialog id="pick" aria-labelledby="pick-title">
-<div class="dbox">
-<button type="button" class="dclose" aria-label="Close">×</button>
-<h2 id="pick-title">Which checklist would you like?</h2>
-<div class="dopts">
-<button type="button" class="dopt" value="safe-sleep">Safe Sleep Checklist</button>
-<button type="button" class="dopt" value="vet-first">Vet-First Red Flags Checklist</button>
-<button type="button" class="dopt" value="home-alone">Home Alone, Calmer checklist</button>
-<button type="button" class="dopt" value="calmer-nights">Calmer Nights checklist</button>
-<button type="button" class="dopt" value="homeowners-year">The Homeowner's Year: Printable Home Binder &amp; Fridge Checklists</button>
-</div>
-</div>
-</dialog>
-
 <p class="fine">These printables are general information only, not a substitute for advice from a qualified professional. Check with the right qualified professional about your own situation.</p>
 </div>
 <footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a><br>Created with the help of AI. We only use information backed by studies and real sources, nothing made up.</footer>
 <script>
-(function(){var f=document.getElementById("gate"),d=document.getElementById("pick"),h=document.getElementById("ck-checklist");if(!f||!d||!d.showModal)return;
-function open(){h.value="";d.showModal()}
-document.getElementById("gate-btn").addEventListener("click",function(){if(f.reportValidity())open()});
-f.addEventListener("submit",function(e){if(!h.value){e.preventDefault();if(f.reportValidity())open()}});
-Array.prototype.forEach.call(d.querySelectorAll(".dopt"),function(b){b.addEventListener("click",function(){h.value=b.value;d.close();f.submit()})});
-d.querySelector(".dclose").addEventListener("click",function(){d.close()});
-d.addEventListener("click",function(e){if(e.target===d)d.close()});
-if(location.hash==="#pick")open();})();
+/* ckselect (Devid 22:14): a card or option click only selects the file and names it on the button; nothing is sent until the form is submitted with an email address and a selected file. */
+(function(){var f=document.getElementById("gate"),h=document.getElementById("ck-checklist"),b=document.getElementById("gate-btn");if(!f||!h||!b)return;
+var o=document.querySelectorAll("[data-ck-value]"),base=b.textContent,each=function(fn){Array.prototype.forEach.call(o,fn)};
+function sel(v){var n="";h.value=v;each(function(x){var on=x.getAttribute("data-ck-value")===v;x.setAttribute("aria-pressed",on?"true":"false");if(on)n=x.getAttribute("data-ck-file")});b.textContent=v?"Email me the "+n+".":base;var g=document.querySelector(".ck-need");if(g)g.classList.remove("ck-need")}
+each(function(x){x.addEventListener("click",function(){sel(x.getAttribute("data-ck-value"))});if(x.tagName!=="BUTTON")x.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "||e.key==="Spacebar"){e.preventDefault();x.click()}})});
+f.addEventListener("submit",function(e){if(!h.value){e.preventDefault();var g=document.querySelector(".ckopts")||document.querySelector(".cards .grid");if(g)g.classList.add("ck-need");if(o[0])o[0].focus()}});
+if(o.length===1)sel(o[0].getAttribute("data-ck-value"));
+var a=location.hash.slice(1);if(a)each(function(x){if((" "+(x.getAttribute("data-ck-anchor")||x.id)+" ").indexOf(" "+a+" ")>-1)sel(x.getAttribute("data-ck-value"))});})();
 </script>
 <script>
 (function(){var g=document.getElementById("get"),e=document.getElementById("ck-email-free");if(!g||!e)return;
