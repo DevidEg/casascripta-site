@@ -137,13 +137,19 @@ footer .cinzel{font-size:12px;color:var(--ink);display:block;margin-bottom:6px}
     margin: 0 0 12px;
   }
 }
+.hero .hero-sub{font-size:17px;color:var(--ink);max-width:560px;margin:-24px auto 36px;line-height:1.6}
+#topics{padding:0 0 64px}.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:960px;margin:0 auto}
+.topic{background:var(--card);border:1px solid var(--line);border-top:2px solid var(--brass);padding:22px 24px}
+.topic-label{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:24px;color:var(--green);margin:0 0 10px}
+.topic ul{list-style:none;margin:0;padding:0}.topic li{margin:6px 0}.topic a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px}
+@media(max-width:720px){.topics{grid-template-columns:1fr;gap:12px}#topics{padding:0 0 44px}.topic{padding:16px 18px}.hero .hero-sub{font-size:15px;margin:-6px auto 14px;padding:0 8px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><div class="links"><a href="#books">Guides</a><a href="/free/">Free checklists</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
 <header class="hero">
-<svg class="heroseal" width="170" height="170" role="img" aria-label="Casa Scripta seal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" letter-spacing="0">
+<svg class="heroseal" width="112" height="112" role="img" aria-label="Casa Scripta seal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" letter-spacing="0">
 <defs><g id="leaf"><ellipse cx="0" cy="-6" rx="3" ry="7" fill="#A8834A"/></g>
 <g id="laurel"><path d="M100,166 A66,66 0 0 1 42,72" fill="none" stroke="#A8834A" stroke-width="1"/>
 <use href="#leaf" transform="rotate(200 100 100) translate(100 34) rotate(-60)"/><use href="#leaf" transform="rotate(214 100 100) translate(100 34) rotate(-60)"/><use href="#leaf" transform="rotate(228 100 100) translate(100 34) rotate(-60)"/><use href="#leaf" transform="rotate(242 100 100) translate(100 34) rotate(-60)"/><use href="#leaf" transform="rotate(256 100 100) translate(100 34) rotate(-60)"/><use href="#leaf" transform="rotate(270 100 100) translate(100 34) rotate(-60)"/><use href="#leaf" transform="rotate(284 100 100) translate(100 34) rotate(-60)"/></g></defs>
@@ -160,11 +166,17 @@ footer .cinzel{font-size:12px;color:var(--ink);display:block;margin-bottom:6px}
 <p class="wordmark">CASA SCRIPTA</p>
 <div class="year">MMXXVI</div>
 <div class="rule"></div>
-<h1>Practical, research-backed guides for real-life questions.</h1>
+<h1>Practical guides for baby and toddler sleep, picky eating, dog care and home maintenance.</h1>
+<p class="hero-sub">Clear steps, printable tools and guidance on when to ask a professional.</p>
 <div class="hero-covers"><a href="/books/alone-at-home/"><img src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="80" height="120" decoding="async"></a><a href="/books/gentler-nights/"><img src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="80" height="120" decoding="async"></a><a href="/books/tucked-in/"><img src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="80" height="120" decoding="async"></a><a href="/books/home-with-a-puppy/"><img src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="80" height="120" decoding="async"></a><a href="/books/peace-at-the-table/"><img src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="80" height="120" decoding="async"></a></div>
 <div class="hero-free"><p class="free-heading">Start with a free checklist.</p><p>Enter your email address to get the free printable checklists you are searching for.</p><a class="btn" href="/free/">FREE PRINTABLES</a></div>
 <a class="btn" href="#books">SEE THE GUIDES</a>
 </header>
+<section id="topics" aria-label="Guides by topic"><div class="topics">
+<div class="topic"><h2 class="topic-label">Baby &amp; child</h2><!-- SAGA:topic-line-baby --><ul><li><a href="/books/gentler-nights/">Gentler Nights</a></li><li><a href="/books/tucked-in/">Tucked In</a></li><li><a href="/books/peace-at-the-table/">Peace at the Table</a></li></ul></div>
+<div class="topic"><h2 class="topic-label">Dogs</h2><!-- SAGA:topic-line-dogs --><ul><li><a href="/books/alone-at-home/">Alone at Home</a></li><li><a href="/books/home-with-a-puppy/">Home with a Puppy</a></li></ul></div>
+<div class="topic"><h2 class="topic-label">Homeowner</h2><!-- SAGA:topic-line-homeowner --><ul><li><a href="/books/the-homeowners-year/">The Homeowner's Year</a></li></ul></div>
+</div></section>
 <section id="books">
 <div class="label">THE GUIDES</div>
 <h2>A clear plan for a hard stretch.</h2>
@@ -187,12 +199,12 @@ footer .cinzel{font-size:12px;color:var(--ink);display:block;margin-bottom:6px}
 <section id="free">
 <div class="label">FREE PRINTABLES</div>
 <h2>Start with a free checklist.</h2>
-<p class="lead">Free printable checklists from Casa Scripta: the Safe Sleep and Vet-First Red Flags checklists in A4 and US Letter, plus the Start-Tonight checklists in US Letter. Enter your email address to get the free checklist.</p>
+<p class="lead">Free printable checklists from Casa Scripta: the Safe Sleep and Vet-First Red Flags checklists in A4 and US Letter, plus the Start-Tonight checklists in US Letter.</p>
 <p style="margin-top:28px"><a class="btn" href="/free/">FREE PRINTABLES</a></p>
 <div class="signup" style="margin-top:44px;padding:28px 30px;background:#FBF8F2;border:1px solid #DDD5C6;max-width:560px">
 <div class="label">EMAIL LIST</div>
 <h3 style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;margin:6px 0 6px">Get free tips + new guides</h3>
-<p style="margin:0 0 16px;color:#6B6A64;font-size:15px">Occasional emails with practical tips and new Casa Scripta guides. Unsubscribe any time.</p>
+<p style="margin:0 0 16px;color:#6B6A64;font-size:15px">You'll receive occasional tips and new Casa Scripta guides. Unsubscribe any time.</p>
 <form action="https://app.kit.com/forms/10220615/subscriptions" method="post" style="display:flex;gap:10px;flex-wrap:wrap">
 <label for="ck-email" style="position:absolute;left:-9999px">Email address</label>
 <input id="ck-email" type="email" name="email_address" required placeholder="Your email address" style="flex:1;min-width:220px;padding:12px 14px;border:1px solid #DDD5C6;background:#fff;font:inherit;font-size:15px;color:#1A1C1B">
