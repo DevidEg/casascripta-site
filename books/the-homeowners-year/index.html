@@ -107,11 +107,30 @@ dialog.li-dialog::backdrop{background:rgba(26,28,27,.55)}
 .li-dialog img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 98px);margin:0 auto;object-fit:contain;background:var(--paper)}
 .li-dialog .li-close{position:absolute;top:4px;right:6px;width:40px;height:40px;border:0;background:transparent;color:var(--stone);font-size:28px;line-height:1;cursor:pointer;font-family:inherit}
 .li-dialog .li-close:hover{color:var(--ink)}
-#faq h3{font-size:24px;margin:28px 0 4px}
 @media(max-width:720px){.look-inside{grid-template-columns:1fr 1fr;gap:12px}}
 section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 .fine{padding:0 0 64px;color:var(--stone);font-size:14px;max-width:700px}
-.hero-book .hook.after{margin:22px 0 0}
+
+/* HY book-page layout (spec 46cdd228, this page only) */
+.hy-buy{max-width:700px}
+.hy-buy-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px 24px}
+.hy-buy-price{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:44px;line-height:1;letter-spacing:0;color:var(--green);margin:0;padding-top:8px}
+.hy-buy-cta{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.btn.hy-buy-btn{font-size:16px;letter-spacing:.16em;padding:18px 34px}
+.hy-refund{margin:0;font-size:14px;line-height:1.4;letter-spacing:0;color:var(--stone)}
+.hy-formats{margin:14px 0 0;font-size:16px;line-height:1.55;letter-spacing:0;color:var(--ink);max-width:700px}
+.hy-buy-repeat{padding:40px 0;border-top:1px solid var(--line)}
+#faq h3{font-family:Inter,system-ui,sans-serif;font-weight:600;letter-spacing:0;font-size:20px;line-height:1.3;margin:28px 0 4px}
+@media(max-width:720px){
+  .hero-book .cover{width:112px;height:168px}
+  .hero-book{align-items:start}
+  .hero-book .hy-buy-row{justify-content:center}
+  .hero-book .hy-buy-cta{align-items:center}
+  .hero-book .hy-formats{margin-left:auto;margin-right:auto}
+  .hy-buy-repeat{text-align:left}
+  .hy-buy-repeat .hy-buy-row{justify-content:flex-start}
+  .hy-buy-repeat .hy-buy-cta{align-items:flex-start}
+}
 </style>
 <!-- PREVIEW: offers.url (Gumroad link), availability and the return policy are left out until the Gumroad product exists and Devid decides the refund line. -->
 <script type="application/ld+json">
@@ -158,24 +177,18 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
     <div class="label">THE KIT</div>
     <h1>The Homeowner's Year</h1>
     <p class="fulltitle">A Seasonal Home Maintenance Playbook &amp; Tracker Kit — Prevent costly repairs, stay ahead of every season, and know when to DIY or call a pro</p>
-    <p class="price">$19.99 · Instant download · Playbook (PDF) + 6 printable checklists + Companion Excel tracker (.xlsx)</p>
-    <a class="btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">BUY THE KIT</a>
-    <p class="hook after">A clear yearly routine for your home: what to check each season, how to do it, and when to call a pro.</p>
-  </div>
-</div>
-
-<section class="block" id="author">
-  <h2>About the author</h2>
-  <div class="author">
-    <picture>
-      <source srcset="/images/the-homeowners-year-author.webp" type="image/webp">
-      <img src="/images/the-homeowners-year-author.jpg" alt="Portrait of Devid Egli" width="96" height="96">
-    </picture>
-    <div>
-      <p>Hi, I'm Devid. I'm not a contractor, just someone who has always fixed things himself: painting, furniture, minor plumbing, cars and motorbikes, plus years of farm work looking after irrigation, gardens and equipment. I wrote The Homeowner's Year to give you the same habit: check your home season by season, fix the safe stuff yourself, and know when to call a pro.</p>
+<div class="hy-buy">
+  <div class="hy-buy-row">
+    <p class="hy-buy-price">$19.99</p>
+    <div class="hy-buy-cta">
+      <a class="btn hy-buy-btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">BUY THE KIT</a>
+      <p class="hy-refund">30-day refund</p>
     </div>
   </div>
-</section>
+  <p class="hy-formats">Instant download · Playbook (PDF) + 6 printable checklists + Companion Excel tracker (.xlsx)</p>
+</div>
+  </div>
+</div>
 
 <section class="block" id="inside">
   <h2>What's inside the kit</h2>
@@ -190,6 +203,30 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
     <li><strong>Companion Excel tracker (.xlsx).</strong> Keep your dates, costs and records in one place.</li>
   </ul>
 </section>
+
+<section class="block" id="author">
+  <h2>About the author</h2>
+  <div class="author">
+    <picture>
+      <source srcset="/images/the-homeowners-year-author.webp" type="image/webp">
+      <img src="/images/the-homeowners-year-author.jpg" alt="Portrait of Devid Egli" width="96" height="96">
+    </picture>
+    <div>
+      <p>Hi, I'm Devid. I'm not a contractor, just someone who has always fixed things himself: painting, furniture, minor plumbing, cars and motorbikes, plus years of farm work looking after irrigation, gardens and equipment. I wrote The Homeowner's Year to give you the same habit: check your home season by season, fix the safe stuff yourself, and know when to call a pro.</p>
+    </div>
+  </div>
+</section>
+
+<div class="hy-buy hy-buy-repeat">
+  <div class="hy-buy-row">
+    <p class="hy-buy-price">$19.99</p>
+    <div class="hy-buy-cta">
+      <a class="btn hy-buy-btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">BUY THE KIT</a>
+      <p class="hy-refund">30-day refund</p>
+    </div>
+  </div>
+  <p class="hy-formats">Instant download · Playbook (PDF) + 6 printable checklists + Companion Excel tracker (.xlsx)</p>
+</div>
 
 <section class="block" id="who">
   <h2>Who this is for</h2>
@@ -225,6 +262,17 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
   <h3>What if it doesn't help?</h3>
   <p>If this kit didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
 </section>
+
+<div class="hy-buy hy-buy-repeat">
+  <div class="hy-buy-row">
+    <p class="hy-buy-price">$19.99</p>
+    <div class="hy-buy-cta">
+      <a class="btn hy-buy-btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">BUY THE KIT</a>
+      <p class="hy-refund">30-day refund</p>
+    </div>
+  </div>
+  <p class="hy-formats">Instant download · Playbook (PDF) + 6 printable checklists + Companion Excel tracker (.xlsx)</p>
+</div>
 
 <section class="block sources" id="sources">
   <h2>Sources</h2>
@@ -286,7 +334,7 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 <h2>Start with a free checklist</h2>
 <p class="cksmall">Choose one of our many Checklists.</p>
 <div class="ckbox ckgen" id="get">
-<!-- Kit form 10224865 (general, same as /free/): hidden field fields[checklist] is set by the pop-up (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year). -->
+<!-- Kit form 10224865 (general, same as /free/): hidden field fields[checklist] is set by the pop-up (this page: homeowners-year only). -->
 <p class="ckp">We'll email you a link to confirm your address, and confirming opens the checklist. You'll also get occasional tips and new Casa Scripta guides; unsubscribe any time.</p>
 <form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
 <label class="cksr" for="ck-email-book">Email address</label>
@@ -305,10 +353,6 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 <button type="button" class="dclose" aria-label="Close">×</button>
 <h2 id="pick-title">Which checklist would you like?</h2>
 <div class="dopts">
-<button type="button" class="dopt" value="safe-sleep">Safe Sleep Checklist</button>
-<button type="button" class="dopt" value="vet-first">Vet-First Red Flags Checklist</button>
-<button type="button" class="dopt" value="home-alone">Home Alone, Calmer checklist</button>
-<button type="button" class="dopt" value="calmer-nights">Calmer Nights checklist</button>
 <button type="button" class="dopt" value="homeowners-year">The Homeowner's Year: Printable Home Binder &amp; Fridge Checklists</button>
 </div>
 </div>
