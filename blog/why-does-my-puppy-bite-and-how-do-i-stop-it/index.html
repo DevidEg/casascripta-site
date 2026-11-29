@@ -21,7 +21,7 @@
 @font-face{font-family:Inter;src:url("/fonts/inter.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant-italic.woff2") format("woff2");font-weight:500 600;font-style:italic;font-display:swap}
-:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--stone:#6B6A64;--line:#DDD5C6;--card:#FBF8F2}
+:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--maroon:#5A1A1E;--maroon-dark:#461215;--stone:#6B6A64;--line:#DDD5C6;--card:#FBF8F2}
 *{box-sizing:border-box;margin:0}
 body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.75;font-size:17.5px;-webkit-font-smoothing:antialiased}
 .wrap{max-width:980px;margin:0 auto;padding:0 28px}
@@ -31,7 +31,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0
 .brand b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:14px;letter-spacing:.2em}
 nav .links a{color:var(--stone);text-decoration:none;font-size:14px;margin-left:24px;letter-spacing:.04em}
 nav .links a:hover{color:var(--green)}
-.label{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:var(--brass);margin:64px 0 14px}
+.label{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin:64px 0 14px}
 article{max-width:700px;margin:0 auto;padding-bottom:80px}
 article h1,.idx h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(38px,5.5vw,56px);line-height:1.08;margin-bottom:28px}
 article h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:32px;line-height:1.15;margin:52px 0 16px}
@@ -63,7 +63,7 @@ footer a{color:var(--stone)}
 .book-cover{width:280px;max-width:100%;height:auto;display:block;box-shadow:6px 8px 18px rgba(0,0,0,.18)}
 .pin-wrap{margin:36px 0 8px}
 .pin-img{width:100%;height:auto;display:block;border:1px solid var(--line)}
-/* ckbox */.ckbox{margin:28px 0 30px;padding:26px 28px;background:#FBF8F2;border:1px solid #DDD5C6;max-width:620px}.ckbox .cklabel{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#A8834A;margin:0 0 8px}.ckbox .ckh{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.15;margin:0 0 8px;color:#1A1C1B}.ckbox .ckp{margin:0 0 16px;color:#6B6A64;font-size:15px;line-height:1.6}.ckbox form{display:flex;gap:10px;flex-wrap:wrap;margin:0}.ckbox .cksr{position:absolute;left:-9999px}.ckbox input{flex:1;min-width:220px;padding:12px 14px;border:1px solid #DDD5C6;background:#fff;font:inherit;font-size:15px;color:#1A1C1B}.ckbox button{border:0;cursor:pointer;display:inline-block;background:#5A1A1E;color:#F4F0E8;padding:13px 22px;border-radius:2px;font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.2em;box-shadow:inset 0 0 0 1px #A8834A,inset 0 0 0 4px #5A1A1E,inset 0 0 0 5px rgba(168,131,74,.6)}.ckbox button:hover{background:#461215}
+/* ckbox */.ckbox{margin:28px 0 30px;padding:26px 28px;background:#FBF8F2;border:1px solid #DDD5C6;max-width:620px}.ckbox .cklabel{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin:0 0 8px}.ckbox .ckh{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.15;margin:0 0 8px;color:#1A1C1B}.ckbox .ckp{margin:0 0 16px;color:#6B6A64;font-size:15px;line-height:1.6}.ckbox form{display:flex;gap:10px;flex-wrap:wrap;margin:0}.ckbox .cksr{position:absolute;left:-9999px}.ckbox input{flex:1;min-width:220px;padding:12px 14px;border:1px solid #DDD5C6;background:#fff;font:inherit;font-size:15px;color:#1A1C1B}.ckbox button{border:0;cursor:pointer;display:inline-block;background:#5A1A1E;color:#F4F0E8;padding:13px 22px;border-radius:2px;font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.2em;box-shadow:inset 0 0 0 1px #A8834A,inset 0 0 0 4px #5A1A1E,inset 0 0 0 5px rgba(168,131,74,.6)}.ckbox button:hover{background:#461215}
 /* ckgen: general checklist box + pick pop-up (copied from /free/) */
 .cksmall{margin:0;color:var(--stone);font-size:15px;line-height:1.6}
 .ckbox button:focus-visible,.dopt:focus-visible,.dclose:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
