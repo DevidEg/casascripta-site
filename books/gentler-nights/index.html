@@ -142,15 +142,15 @@ dialog.li-dialog::backdrop{background:rgba(26,28,27,.55)}
 .ckbox .ckopts{display:flex;flex-wrap:wrap;gap:10px;flex-basis:100%;width:100%;margin:0 0 6px}
 .ckbox .ckopt{appearance:none;cursor:pointer;background:#fff;border:1px solid #DDD5C6;box-shadow:none;color:#1A1C1B;padding:11px 14px 11px 38px;position:relative;text-align:left;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;letter-spacing:0;line-height:1.25;border-radius:2px}
 .ckbox .ckopt:hover{background:#fff;border-color:#A8834A}
-.ckopt:before,.card[aria-pressed]:before{content:"";position:absolute;left:13px;top:50%;width:14px;height:14px;margin-top:-8px;border:1px solid #6B6A64;border-radius:50%;background:#fff;box-sizing:border-box}
-.ckbox .ckopt[aria-pressed="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 1px #1F3D33;background:#F1F4F2}
-.ckopt[aria-pressed="true"]:before,.card[aria-pressed="true"]:before{border:4px solid #1F3D33;background:#fff}
-.ckbox .ckopt:focus-visible,.card[aria-pressed]:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
-.ck-need .ckopt,.ck-need .card[aria-pressed]{border-color:#A8834A;box-shadow:inset 0 0 0 1px #A8834A}
-.card[aria-pressed]{position:relative;cursor:pointer}
-.card[aria-pressed]:before{top:18px;left:18px;margin:0;width:22px;height:22px;z-index:1}
-.card[aria-pressed="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
-.card[aria-pressed="true"]:before{border-width:6px}
+.ckopt:before,.card[aria-checked]:before{content:"";position:absolute;left:13px;top:50%;width:14px;height:14px;margin-top:-8px;border:1px solid #6B6A64;border-radius:50%;background:#fff;box-sizing:border-box}
+.ckbox .ckopt[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 1px #1F3D33;background:#F1F4F2}
+.ckopt[aria-checked="true"]:before,.card[aria-checked="true"]:before{border:4px solid #1F3D33;background:#fff}
+.ckbox .ckopt:focus-visible,.card[aria-checked]:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
+.ck-need .ckopt,.ck-need .card[aria-checked]{border-color:#A8834A;box-shadow:inset 0 0 0 1px #A8834A}
+.card[aria-checked]{position:relative;cursor:pointer}
+.card[aria-checked]:before{top:18px;left:18px;margin:0;width:22px;height:22px;z-index:1}
+.card[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
+.card[aria-checked="true"]:before{border-width:6px}
 #gate-btn{white-space:normal}
 .hero-disclaimer{font-size:13px;line-height:1.5;color:var(--stone);max-width:560px;margin:8px 0 14px}
 @media(max-width:720px){.hero-book>div{display:flex;flex-direction:column}.hero-book>div>*{margin-top:0}.hero-book .hero-disclaimer{order:2;margin:12px auto 0}}
@@ -349,9 +349,9 @@ dialog.li-dialog::backdrop{background:rgba(26,28,27,.55)}
 <!-- Kit form 10224865 (general, same as /free/): hidden field fields[checklist] is set by the option buttons (safe-sleep / calmer-nights); an option click only selects, the form sends on submit. -->
 <p class="ckp">We'll email you a confirmation link. Once you confirm, your selected file arrives by email. You'll also receive occasional tips and new Casa Scripta guides; unsubscribe any time.</p>
 <form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
-<div class="ckopts" role="group" aria-label="Which checklist would you like?">
-<button type="button" class="ckopt" aria-pressed="false" data-ck-value="safe-sleep" data-ck-file="Safe Sleep Checklist">Safe Sleep Checklist</button>
-<button type="button" class="ckopt" aria-pressed="false" data-ck-value="calmer-nights" data-ck-file="Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist">Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist</button>
+<div class="ckopts" role="radiogroup" aria-label="Which checklist would you like?">
+<button type="button" class="ckopt" role="radio" aria-checked="false" data-ck-value="safe-sleep" data-ck-file="Safe Sleep Checklist">Safe Sleep Checklist</button>
+<button type="button" class="ckopt" role="radio" aria-checked="false" data-ck-value="calmer-nights" data-ck-file="Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist">Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist</button>
 </div>
 <label class="cksr" for="ck-email-book">Email address</label>
 <input id="ck-email-book" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
@@ -384,8 +384,9 @@ dialog.li-dialog::backdrop{background:rgba(26,28,27,.55)}
 /* ckselect (Devid 22:14): a card or option click only selects the file and names it on the button; nothing is sent until the form is submitted with an email address and a selected file. */
 (function(){var f=document.getElementById("gate"),h=document.getElementById("ck-checklist"),b=document.getElementById("gate-btn");if(!f||!h||!b)return;
 var o=document.querySelectorAll("[data-ck-value]"),base=b.textContent,each=function(fn){Array.prototype.forEach.call(o,fn)};
-function sel(v){var n="";h.value=v;each(function(x){var on=x.getAttribute("data-ck-value")===v;x.setAttribute("aria-pressed",on?"true":"false");if(on)n=x.getAttribute("data-ck-file")});b.textContent=v?"Email me the "+n+".":base;var g=document.querySelector(".ck-need");if(g)g.classList.remove("ck-need")}
+function sel(v){var n="";h.value=v;each(function(x){var on=x.getAttribute("data-ck-value")===v;x.setAttribute("aria-checked",on?"true":"false");if(on)n=x.getAttribute("data-ck-file")});b.textContent=v?"Email me the "+n+".":base;var g=document.querySelector(".ck-need");if(g)g.classList.remove("ck-need")}
 each(function(x){x.addEventListener("click",function(){sel(x.getAttribute("data-ck-value"))});if(x.tagName!=="BUTTON")x.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "||e.key==="Spacebar"){e.preventDefault();x.click()}})});
+each(function(x,i){x.addEventListener("keydown",function(e){var k=e.key,d=(k==="ArrowRight"||k==="ArrowDown")?1:(k==="ArrowLeft"||k==="ArrowUp")?-1:0;if(!d)return;e.preventDefault();var n=o[(i+d+o.length)%o.length];n.focus();n.click()})});
 f.addEventListener("submit",function(e){if(!h.value){e.preventDefault();var g=document.querySelector(".ckopts")||document.querySelector(".cards .grid");if(g)g.classList.add("ck-need");if(o[0])o[0].focus()}});
 if(o.length===1)sel(o[0].getAttribute("data-ck-value"));
 var a=location.hash.slice(1);if(a)each(function(x){if((" "+(x.getAttribute("data-ck-anchor")||x.id)+" ").indexOf(" "+a+" ")>-1)sel(x.getAttribute("data-ck-value"))});})();
