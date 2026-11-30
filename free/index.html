@@ -196,7 +196,7 @@ var a=location.hash.slice(1);if(a)each(function(x){if((" "+(x.getAttribute("data
 </script>
 <script>
 (function(){var g=document.getElementById("get"),e=document.getElementById("ck-email-free");if(!g||!e)return;
-Array.prototype.forEach.call(document.querySelectorAll(".cards .card"),function(c){c.addEventListener("click",function(){g.scrollIntoView({behavior:"smooth",block:"center"});try{e.focus({preventScroll:true})}catch(x){e.focus()}})});})();
+Array.prototype.forEach.call(document.querySelectorAll(".cards .card"),function(c){c.addEventListener("click",function(ev){if(!ev.detail)return;/* keyboard select keeps focus on the card */g.scrollIntoView({behavior:"smooth",block:"center"});try{e.focus({preventScroll:true})}catch(x){e.focus()}})});})();
 </script>
 <!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->
 <script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");document.body.appendChild(s)})</script>
