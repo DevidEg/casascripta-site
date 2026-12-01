@@ -164,11 +164,21 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p>The checklists you are searching for.</p>
 </div>
 </article>
+<article class="card" id="home-emergency-playbook" role="radio" aria-labelledby="ck-t-home-emergency-playbook" tabindex="0" aria-checked="false" data-ck-value="home-emergency-playbook" data-ck-file="Home Shutoff &amp; Emergency Contacts Card" data-ck-anchor="home-emergency-playbook">
+<img src="/images/printables/hep-home-shutoff-emergency-contacts-card.webp" alt="Preview of the Home Shutoff &amp; Emergency Contacts Card" width="1000" height="750" loading="lazy">
+<div class="body">
+<h3 id="ck-t-home-emergency-playbook">Home Shutoff &amp; Emergency Contacts Card</h3>
+<div class="meta">1 page · A4 &amp; US Letter · From Home Emergency Playbook</div>
+<div class="price">Free</div>
+<p>This card is a free 1-page printable from Casa Scripta.</p>
+</div>
+</article>
+
 </div>
 
 <div class="ckbox gatebox" id="get">
 <p class="ckp">Enter your email address to get the free checklist.</p><!-- SAGA:free-line-above-box (Saga drafted "Enter your email address to get the file you picked."; not in Devid's words, not built) -->
-<!-- Kit form 10224865: hidden field fields[checklist] is set by selecting a card above (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year); a card click only selects, the form sends on submit. Value "homeowners-year" delivers the 6 printable checklists and the tracker in one email. -->
+<!-- Kit form 10224865: hidden field fields[checklist] is set by selecting a card above (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year / home-emergency-playbook); a card click only selects, the form sends on submit. Value "homeowners-year" delivers the 6 printable checklists and the tracker in one email. Value "home-emergency-playbook" is the checklist custom-field Huginn must match in Kit automation 2298382 for the Home Shutoff & Emergency Contacts Card (Letter + A4). -->
 <form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
 <label class="cksr" for="ck-email-free">Email address</label>
 <input id="ck-email-free" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">

@@ -9,6 +9,7 @@ Site: https://casascripta.com/
 ## Guides
 
 - [The Homeowner's Year](https://casascripta.com/books/the-homeowners-year/): A seasonal home maintenance playbook, 6 printable checklists and a Companion Excel tracker (.xlsx). Know what to check and when to call a licensed pro.
+- [Home Emergency Playbook](https://casascripta.com/books/home-emergency-playbook/): A printable emergency playbook for labelled shutoffs, a 72-hour outage plan, backup power, leak pages, contacts, and a home inventory habit.
 - [Alone at Home, Dog Edition](https://casascripta.com/books/alone-at-home/): A gentle, force-free plan for apartment dogs who can't be left alone, with a week-one cover plan and a 4-week foundation.
 - [Gentler Nights](https://casascripta.com/books/gentler-nights/): A calm 14-night baby sleep plan after the 4-month regression, with no cry-it-out, and safe-sleep guidance.
 - [Tucked In](https://casascripta.com/books/tucked-in/): A calm plan for bedtime battles, night waking and early rising, ages 18 months to 4.
@@ -18,6 +19,7 @@ Site: https://casascripta.com/
 ## Free checklists
 
 - [Free printables](https://casascripta.com/free/): Free printable checklists from Casa Scripta.
+- [Home Shutoff & Emergency Contacts Card](https://casascripta.com/free/#home-emergency-playbook): A free 1-page printable (US Letter and A4) for labelled shutoffs and emergency contacts, from Home Emergency Playbook.
 
 ## Printables
 

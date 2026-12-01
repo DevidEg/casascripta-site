@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Emergency Playbook | Casa Scripta</title>
+<link rel="preload" as="image" href="/images/books/home-emergency-playbook-final.webp" type="image/webp" fetchpriority="high">
+
+<meta name="description" content="A printable emergency playbook for labelled shutoffs, a 72-hour outage plan, backup power, leak pages, contacts, and a home inventory habit. Instant download.">
+<link rel="canonical" href="https://casascripta.com/books/home-emergency-playbook/">
+<meta property="og:title" content="Home Emergency Playbook | Casa Scripta">
+<meta property="og:description" content="A printable emergency playbook for labelled shutoffs, a 72-hour outage plan, backup power, leak pages, contacts, and a home inventory habit. Instant download.">
+<!-- PREVIEW: no 1200x630 share image for this book yet (Freyja); the site-wide Casa Scripta share image is used until one exists. -->
+<meta property="og:image" content="https://casascripta.com/images/og/casascripta-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://casascripta.com/books/home-emergency-playbook/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+
+@font-face{font-family:Inter;src:url("/fonts/inter.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant-italic.woff2") format("woff2");font-weight:500 600;font-style:italic;font-display:swap}
+:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--maroon:#5A1A1E;--maroon-dark:#461215;--stone:#6B6A64;--line:#DDD5C6;--card:#FBF8F2}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.cinzel{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.18em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.seal{width:40px;height:40px;display:block}
+.brand b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:15px;letter-spacing:.2em}
+nav .links a{color:var(--stone);text-decoration:none;font-size:14px;margin-left:26px;letter-spacing:.04em}
+nav .links a:hover{color:var(--green)}
+.btn{display:inline-block;background:#5A1A1E;color:var(--paper);padding:15px 30px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:.2em;transition:background .2s;box-shadow:inset 0 0 0 1px #A8834A, inset 0 0 0 4px #5A1A1E, inset 0 0 0 5px rgba(168,131,74,.6)}
+.btn:hover{background:#461215}
+.label{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin-bottom:16px}
+.label:before{content:"";display:inline-block;width:28px;height:1px;background:var(--brass);vertical-align:middle;margin-right:12px}
+.hero-book{display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:center;padding:64px 0 72px}
+.hero-book .cover{width:280px;height:420px;object-fit:cover;display:block;box-shadow:8px 12px 28px rgba(0,0,0,.2)}
+.hero-book h1{font-size:clamp(40px,6vw,62px);margin:0 0 10px;line-height:1.05}
+.hero-book .fulltitle{font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;color:#2c2e2d;margin:0 0 18px}
+.hero-book .hook{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(20px,2.4vw,25px);color:var(--stone);margin:0 0 22px;line-height:1.35}
+.price{font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;letter-spacing:.14em;color:var(--green);margin:0 0 22px}
+section.block{padding:64px 0;border-top:1px solid var(--line)}
+section.block h2{font-size:clamp(28px,4vw,40px);margin-bottom:16px}
+section.block .lead,section.block p{max-width:700px}
+section.block ul{max-width:700px;padding-left:24px;margin:8px 0 0}
+section.block li{margin:0 0 10px}
+section.block a{color:var(--green);text-decoration-color:var(--brass);text-underline-offset:3px}
+.author{display:grid;grid-template-columns:96px 1fr;gap:24px;align-items:center;max-width:700px}
+.author img{width:96px;height:96px;border-radius:50%;object-fit:cover;display:block;box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--brass)}
+.sources{max-width:700px}
+.sources li{margin:0 0 8px}
+footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--stone);font-size:13px}
+footer .cinzel{font-size:12px;color:var(--ink);display:block;margin-bottom:6px}
+footer a{color:var(--stone)}footer a{display:inline-block;min-height:24px;line-height:24px}
+@media(max-width:720px){
+  nav{flex-wrap:wrap;gap:12px}
+  nav .links{display:flex;flex-wrap:wrap;gap:8px 0}
+  nav .links a{margin-left:0;margin-right:18px}
+  .hero-book{grid-template-columns:1fr;gap:28px;padding:48px 0 56px;text-align:center}
+  .hero-book .cover{margin:0 auto}
+  .label:before{display:none}
+  section.block{padding:48px 0}
+  .author{grid-template-columns:1fr;text-align:center}
+  .author img{margin:0 auto}
+}
+/* ckbox */.ckbox{margin:28px 0 30px;padding:26px 28px;background:#FBF8F2;border:1px solid #DDD5C6;max-width:620px}.ckbox .cklabel{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin:0 0 8px}.ckbox .ckh{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.15;margin:0 0 8px;color:#1A1C1B}.ckbox .ckp{margin:0 0 16px;color:#6B6A64;font-size:15px;line-height:1.6}.ckbox form{display:flex;gap:10px;flex-wrap:wrap;margin:0}.ckbox .cksr{position:absolute;left:-9999px}.ckbox input{flex:1;min-width:220px;padding:12px 14px;border:1px solid #6B6A64;background:#fff;font:inherit;font-size:15px;color:#1A1C1B}.ckbox button{border:0;cursor:pointer;display:inline-block;background:#5A1A1E;color:#F4F0E8;padding:13px 22px;border-radius:2px;font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.2em;box-shadow:inset 0 0 0 1px #A8834A,inset 0 0 0 4px #5A1A1E,inset 0 0 0 5px rgba(168,131,74,.6)}.ckbox button:hover{background:#461215}
+/* ckgen: general checklist box + pick pop-up (copied from /free/) */
+.cksmall{margin:0;color:var(--stone);font-size:15px;line-height:1.6}
+.ckbox button:focus-visible,.dopt:focus-visible,.dclose:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+dialog#pick{margin:auto;border:1px solid var(--line);border-top:3px solid var(--brass);padding:0;background:var(--paper);color:var(--ink);width:min(480px,calc(100vw - 32px));max-width:none;box-shadow:0 18px 50px rgba(26,28,27,.25)}
+dialog#pick:focus{outline:none}
+dialog#pick::backdrop{background:rgba(26,28,27,.55)}
+#pick .dbox{position:relative;padding:40px 28px 28px}
+#pick h2{font-size:30px;margin:0 28px 22px 0}
+#pick .dclose{position:absolute;top:8px;right:10px;width:40px;height:40px;border:0;background:transparent;color:var(--stone);font-size:28px;line-height:1;cursor:pointer;font-family:inherit}
+#pick .dclose:hover{color:var(--ink)}
+#pick .dopts{display:flex;flex-direction:column;gap:12px}
+#pick .dopt{width:100%;text-align:left;cursor:pointer;background:var(--card);border:1px solid var(--line);color:var(--ink);padding:15px 18px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:21px;line-height:1.2;border-radius:2px;transition:border-color .2s,background .2s}
+#pick .dopt:hover{border-color:var(--brass);background:#fff}
+@media(max-width:720px){#pick h2{font-size:26px}#pick .dbox{padding:36px 20px 22px}}
+/* Privacy link directly below the general box (box margin-bottom 30px: -20px leaves a 10px gap, then 30px restores the space after the box) */
+.ckgen+.gpriv{display:table;font-size:13px;color:var(--stone);text-decoration-color:var(--brass);text-underline-offset:3px;margin:-20px 0 30px}
+.ckgen+.gpriv:hover{color:var(--green)}
+.ckgen+.gpriv:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.sources h3{font-size:24px;margin:28px 0 4px}
+.sources a{overflow-wrap:anywhere}
+.btn.ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.srctoggle[hidden]{display:none}
+.srctoggle{border:0;cursor:pointer;margin-top:4px}
+.srctoggle:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+#sources-list{padding-top:18px}
+/* look-inside (Freyja site-design 2026-11-24 section 2) + enlarge dialog + FAQ */
+.look-inside{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.look-inside button{appearance:none;border:0;padding:0;background:var(--paper);cursor:zoom-in;display:block;width:100%}
+.look-inside img{width:100%;height:auto;display:block;border:1px solid var(--line);box-shadow:4px 6px 14px rgba(0,0,0,.12)}
+.look-inside figcaption{font-size:13px;color:var(--ink);margin:8px 0 0;line-height:1.35}
+.look-inside button:focus-visible,.li-close:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+dialog.li-dialog{margin:auto;border:1px solid var(--line);padding:0;background:var(--paper);color:var(--ink);max-width:calc(100vw - 32px);max-height:calc(100vh - 32px);box-shadow:0 18px 50px rgba(26,28,27,.25)}
+dialog.li-dialog::backdrop{background:rgba(26,28,27,.55)}
+.li-dialog .li-box{position:relative;padding:48px 16px 16px}
+.li-dialog img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 98px);margin:0 auto;object-fit:contain;background:var(--paper)}
+.li-dialog .li-close{position:absolute;top:4px;right:6px;width:40px;height:40px;border:0;background:transparent;color:var(--stone);font-size:28px;line-height:1;cursor:pointer;font-family:inherit}
+.li-dialog .li-close:hover{color:var(--ink)}
+@media(max-width:720px){.look-inside{grid-template-columns:1fr 1fr;gap:12px}}
+section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
+.fine{padding:0 0 64px;color:var(--stone);font-size:14px;max-width:700px}
+
+#faq h3{font-family:Inter,system-ui,sans-serif;font-weight:600;letter-spacing:0;font-size:24px;line-height:1.3;margin:28px 0 4px}
+/* Shared book-page layout (Devid 21:56, ops/book-pages-2026-11-29/ODIN-PROPOSED-SPEC.md): same block on all 6 book pages */
+@font-face{font-family:"CS Price";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+.buy{max-width:700px}
+.hero-book .buy-formats + .buy{margin-top:16px}
+.buy-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px 24px}
+.buy-price{order:2;font-family:"CS Price","Cormorant Garamond",Georgia,serif;font-weight:700;font-size:36px;line-height:1;letter-spacing:0;color:var(--green);margin:0;padding-top:12px}
+.buy-cta{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.btn.buy-btn{font-size:16px;letter-spacing:.16em;padding:18px 34px}
+.buy-refund{margin:0;font-size:14px;line-height:1.4;letter-spacing:0;color:var(--stone)}
+.buy-formats{margin:14px 0 0;font-size:16px;line-height:1.55;letter-spacing:0;color:var(--ink);max-width:700px}
+.buy-repeat{padding:40px 0;border-top:1px solid var(--line)}
+@media(max-width:720px){.hero-book .buy-cta{width:min-content}.hero-book .buy-btn,.hero-book .buy-refund .nw{white-space:nowrap}}
+.buy-note{margin:6px 0 0;font-size:14px;line-height:1.5;letter-spacing:0;color:var(--stone);max-width:700px}
+.how-made{max-width:700px;margin-top:32px}
+.how-made h3{font-size:24px;margin:0 0 8px}
+.how-made p{margin:0 0 8px}
+@media(max-width:720px){
+  nav{padding:12px 0;gap:8px}
+  .hero-book{align-items:start;gap:12px;padding:14px 0 18px}
+  .hero-book .cover{width:126px;height:auto}
+  .hero-book .label{margin-bottom:6px}
+  .hero-book h1{font-size:34px;margin:0 0 6px}
+  .hero-book .fulltitle{font-size:16px;line-height:1.35;margin:0 0 8px}
+  .hero-book .hook{font-size:17px;line-height:1.35;margin:0 0 12px}
+  .buy-row{gap:12px 14px}
+  .buy-price{font-size:30px;padding-top:12px}
+  .btn.buy-btn{font-size:14px;letter-spacing:.14em;padding:18px 24px}
+  .hero-book .buy-row{justify-content:center}
+  .hero-book .buy-cta{align-items:center}
+  .hero-book .buy-formats{margin-left:auto;margin-right:auto;font-size:15px}
+  .buy-repeat{text-align:left}
+  .buy-repeat .buy-row{justify-content:flex-start}
+  .buy-repeat .buy-cta{align-items:flex-start}
+}
+/* ckselect (Devid 22:14): a card or option click only selects the file; the form button names it and sends */
+.ckbox .ckopts{display:flex;flex-wrap:wrap;gap:10px;flex-basis:100%;width:100%;margin:0 0 6px}
+.ckbox .ckopt{appearance:none;cursor:pointer;background:#fff;border:1px solid #DDD5C6;box-shadow:none;color:#1A1C1B;padding:11px 14px 11px 38px;position:relative;text-align:left;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;letter-spacing:0;line-height:1.25;border-radius:2px}
+.ckbox .ckopt:hover{background:#fff;border-color:#A8834A}
+.ckopt:before,.card[aria-checked]:before{content:"";position:absolute;left:13px;top:50%;width:14px;height:14px;margin-top:-8px;border:1px solid #6B6A64;border-radius:50%;background:#fff;box-sizing:border-box}
+.ckbox .ckopt[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 1px #1F3D33;background:#F1F4F2}
+.ckopt[aria-checked="true"]:before,.card[aria-checked="true"]:before{border:4px solid #1F3D33;background:#fff}
+.ckbox .ckopt:focus-visible,.card[aria-checked]:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
+.ck-need .ckopt,.ck-need .card[aria-checked]{border-color:#A8834A;box-shadow:inset 0 0 0 1px #A8834A}
+.card[aria-checked]{position:relative;cursor:pointer}
+.card[aria-checked]:before{top:18px;left:18px;margin:0;width:22px;height:22px;z-index:1}
+.card[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
+.card[aria-checked="true"]:before{border-width:6px}
+#gate-btn{white-space:normal}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Product",
+    "Book"
+  ],
+  "name": "Home Emergency Playbook",
+  "description": "A printable emergency playbook for labelled shutoffs, a 72-hour outage plan, backup power, leak pages, contacts, and a home inventory habit. Instant download.",
+  "image": "https://casascripta.com/images/books/home-emergency-playbook-final.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Devid Egli",
+    "url": "https://casascripta.com/#about"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Casa Scripta",
+    "url": "https://casascripta.com/"
+  },
+  "bookFormat": "https://schema.org/EBook",
+  "inLanguage": "en",
+  "offers": {
+    "@type": "Offer",
+    "price": "21.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://devideg.gumroad.com/l/tzvyki",
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "0",
+        "currency": "USD"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": ["US", "GB", "CA", "AU", "NZ", "IE", "DE", "FR", "IT", "ES", "NL", "SE", "NO", "DK", "CH", "AT", "BE", "FI", "PT", "PL", "JP", "SG", "KR", "HK", "MX", "BR", "IN", "ZA"]
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "description": "If this guide didn't help, email devid@casascripta.com within 30 days of purchase for a full refund.",
+      "applicableCountry": ["US", "GB", "CA", "AU", "NZ", "IE", "DE", "FR", "IT", "ES", "NL", "SE", "NO", "DK", "CH", "AT", "BE", "FI", "PT", "PL", "JP", "SG", "KR", "HK", "MX", "BR", "IN", "ZA"],
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30,
+      "returnFees": "https://schema.org/FreeReturn",
+      "refundType": "https://schema.org/FullRefund",
+      "merchantReturnLink": "https://casascripta.com/books/home-emergency-playbook/#faq"
+    }
+  },
+  "brand": {
+    "@type": "Brand",
+    "name": "Casa Scripta"
+  }
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><div class="links"><a href="/">Home</a><a href="/free/">Free checklists</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/#about">About</a></div></nav>
+
+<div class="hero-book">
+  <img class="cover" src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="440" height="569">
+  <div>
+    <div class="label">THE BINDER</div>
+    <h1>Home Emergency Playbook</h1>
+    <p class="hook">A fill-in playbook for labelled shutoffs, a 72-hour outage plan, backup power, leak pages, and when to call a licensed pro.</p>
+    <p class="buy-formats">PDF binder · 13 printable fill-in sheets · 6 quick-action pages</p>
+<div class="buy">
+  <div class="buy-row">
+    <p class="buy-price">US$21.99</p>
+    <div class="buy-cta">
+      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tzvyki" target="_blank" rel="noopener">BUY THE BINDER</a>
+      <p class="buy-refund">Instant download · <span class="nw">30-day refund</span></p>
+    </div>
+  </div>
+  <p class="buy-formats">The Home Shutoff &amp; Emergency Contacts Card is also free by email; the binder adds the full plans and 13 sheets.</p>
+  <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
+  <p class="buy-note">General household emergency information, not an inspection. Full safety notes below.</p>
+</div>
+  </div>
+</div>
+
+
+<section class="block" id="look-inside">
+  <h2>Look inside</h2>
+  <div class="look-inside">
+    <figure><button type="button" data-full="/images/look-inside/home-emergency-playbook/gallery-01-cover.webp"><img src="/images/look-inside/home-emergency-playbook/gallery-01-cover-600.webp" srcset="/images/look-inside/home-emergency-playbook/gallery-01-cover-600.webp 640w, /images/look-inside/home-emergency-playbook/gallery-01-cover.webp 1280w" sizes="(max-width: 720px) 45vw, 219px" width="1280" height="720" loading="lazy" decoding="async" alt="Cover of Home Emergency Playbook"></button><figcaption>Cover</figcaption></figure>
+    <figure><button type="button" data-full="/images/look-inside/home-emergency-playbook/gallery-02-spread.webp"><img src="/images/look-inside/home-emergency-playbook/gallery-02-spread-600.webp" srcset="/images/look-inside/home-emergency-playbook/gallery-02-spread-600.webp 640w, /images/look-inside/home-emergency-playbook/gallery-02-spread.webp 1280w" sizes="(max-width: 720px) 45vw, 219px" width="1280" height="720" loading="lazy" decoding="async" alt="Open spread of the Red-Flag Stop Page and Sheet 1, Utility Shutoff Map"></button><figcaption>Red-Flag Stop Page and Utility Shutoff Map</figcaption></figure>
+    <figure><button type="button" data-full="/images/look-inside/home-emergency-playbook/gallery-03-worksheet.webp"><img src="/images/look-inside/home-emergency-playbook/gallery-03-worksheet-600.webp" srcset="/images/look-inside/home-emergency-playbook/gallery-03-worksheet-600.webp 640w, /images/look-inside/home-emergency-playbook/gallery-03-worksheet.webp 1280w" sizes="(max-width: 720px) 45vw, 219px" width="1280" height="720" loading="lazy" decoding="async" alt="Sheet 6: Backup-Power Load Planner Worksheet"></button><figcaption>Sheet 6: Backup-Power Load Planner</figcaption></figure>
+    <figure><button type="button" data-full="/images/look-inside/home-emergency-playbook/gallery-04-included.webp"><img src="/images/look-inside/home-emergency-playbook/gallery-04-included-600.webp" srcset="/images/look-inside/home-emergency-playbook/gallery-04-included-600.webp 640w, /images/look-inside/home-emergency-playbook/gallery-04-included.webp 1280w" sizes="(max-width: 720px) 45vw, 219px" width="1280" height="720" loading="lazy" decoding="async" alt="What is included in Home Emergency Playbook"></button><figcaption>What is included</figcaption></figure>
+    <figure><button type="button" data-full="/images/look-inside/home-emergency-playbook/gallery-05-mockup.webp"><img src="/images/look-inside/home-emergency-playbook/gallery-05-mockup-600.webp" srcset="/images/look-inside/home-emergency-playbook/gallery-05-mockup-600.webp 640w, /images/look-inside/home-emergency-playbook/gallery-05-mockup.webp 1280w" sizes="(max-width: 720px) 45vw, 219px" width="1280" height="720" loading="lazy" decoding="async" alt="The printed binder and the Home Shutoff &amp; Emergency Contacts Card"></button><figcaption>The binder and the free card</figcaption></figure>
+  </div>
+</section>
+
+<section class="block" id="inside">
+  <h2>What's inside</h2>
+  <ul>
+    <li><strong>The playbook (PDF).</strong> A fill-in emergency playbook and binder for a 3-ring file: how to set it up in 15 minutes, how to refresh it once a year, and how to share it with the household or a sitter.</li>
+    <li><strong>Labelled utility shutoffs.</strong> House water main (ball valve or gate valve), meter or curb valve, fixture valves, gas meter shutoff if you have gas, and the electrical main breaker (consumer unit or switchboard). Includes a shutoff map, a breaker directory, and printable shutoff tags.</li>
+    <li><strong>72-hour storm and power-outage playbook.</strong> A 24-hour prep list, an hour-0-to-4 stabilization list, official food and water rules, carbon monoxide and heating rules, and a post-storm check.</li>
+    <li><strong>Backup-power load planner.</strong> Running watts versus starting watts from your own appliance labels, priority tiers, power-station runtime math, generator placement, cord ratings, and the rule against backfeeding a wall outlet.</li>
+    <li><strong>Six quick-action pages.</strong> Burst or leaking supply pipe; overflowing toilet or backed-up drain; sump pump failure or basement water; water heater leak; smell of gas or a CO alarm; roof leak or storm breach. Each starts with STOP, then numbered steps, then a short record before cleanup.</li>
+    <li><strong>Emergency and contractor contacts.</strong> Utility numbers, a vetted trades list, and a household and neighbor check-in card.</li>
+    <li><strong>Room-by-room inventory and a 10-minute video walkthrough habit.</strong> A practical household record, with manuals and serial numbers. Not insurance-claims advice.</li>
+    <li><strong>13 printable fill-in sheets</strong> and the <strong>6 quick-action pages</strong>, all laid out for US Letter with a 0.75 inch left margin for 3-ring hole punches.</li>
+  </ul>
+  <p>The Home Shutoff &amp; Emergency Contacts Card is also free by email on our <a href="/free/#home-emergency-playbook">free checklists page</a>. The binder adds the full plans and 13 sheets.</p>
+</section>
+
+<section class="block" id="who">
+  <h2>Who this is for</h2>
+  <p>Homeowners and long-term residents, including first-time owners, who want a calm, written household plan and who want to know which jobs to leave to a pro.</p>
+</section>
+
+<section class="block" id="not-for">
+  <h2>What this binder is not</h2>
+  <ul>
+    <li>Not estate or end-of-life paperwork.</li>
+    <li>Not a medical record, and not medical advice. If someone uses a powered medical device, follow the device manual and that person's doctor.</li>
+    <li>Not a password list or a login tracker.</li>
+    <li>Not insurance-claims advice, coverage advice, or help filing a claim.</li>
+    <li>Not a home inspection, and not a substitute for licensed gas, electrical, structural, or plumbing work.</li>
+    <li>Not a reason to stay in a home officials have told you to leave.</li>
+  </ul>
+</section>
+
+<section class="block" id="safety">
+  <h2>Safety and limits</h2>
+  <p>This is general household emergency information only. It is not an inspection or an engineering assessment, and it is not legal, engineering, insurance or medical advice. Jobs that belong to a licensed professional are flagged in the binder. Local codes, local laws and manufacturers' manuals come first. Stop and get help if you smell gas, a carbon monoxide alarm sounds, you notice a burning electrical smell or sparks, downed power lines, standing water near live circuits, or structural damage; get out and call 911 in the US or Canada, 999 in the UK, or 000 in Australia. If you shut off the gas at the meter, do not turn it back on yourself; the gas utility restores service. Gas, electrical and structural work always goes to a licensed professional; stop and call one if you find a split pipe or water inside the wall. This binder does not include estate paperwork, medical records, password sheets, or insurance-claims advice. Sources are listed on this page. Not lawyer-reviewed or engineer-reviewed.</p>
+</section>
+
+<section class="block" id="author">
+  <h2>About the author</h2>
+  <div class="author">
+    <picture>
+      <source srcset="/images/the-homeowners-year-author.webp" type="image/webp">
+      <img src="/images/the-homeowners-year-author.jpg" alt="Portrait of Devid Egli" width="96" height="96">
+    </picture>
+    <div>
+      <p>Hi, I'm Devid. I'm not a contractor, just someone who has always fixed things himself: painting, furniture, minor plumbing, cars and motorbikes, plus years of farm work looking after irrigation, gardens and equipment. I put this binder together so you can label your shutoffs, write a short outage plan, and keep a simple record of your home, and so you know which jobs to leave to a licensed pro.</p>
+    </div>
+  </div>
+  <div class="how-made">
+    <h3>How this book was made</h3>
+    <p><strong>Written:</strong> Written for Casa Scripta from Devid Egli's brief and from publicly available safety guidance.</p>
+    <p><strong>Sources:</strong> Every source was opened and read on 1 December 2026 and is listed below.</p>
+    <p><strong>Last updated:</strong> December 2026</p>
+    <p><strong>Reviewed:</strong> Not lawyer-reviewed or engineer-reviewed.</p>
+    <p><strong>It doesn't replace:</strong> A licensed tradesperson, your utilities, or emergency services. It is not legal, engineering, insurance, or medical advice, and local codes, local laws, and manufacturers' manuals come first.</p>
+  </div>
+</section>
+
+<div class="buy buy-repeat">
+  <div class="buy-row">
+    <p class="buy-price">US$21.99</p>
+    <div class="buy-cta">
+      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tzvyki" target="_blank" rel="noopener">BUY THE BINDER</a>
+      <p class="buy-refund">30-day refund</p>
+    </div>
+  </div>
+  <p class="buy-formats">Instant download · PDF binder · 13 printable fill-in sheets · 6 quick-action pages</p>
+  <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
+</div>
+
+<section class="block" id="faq">
+  <h2>Questions before you buy</h2>
+  <h3>Is it US Letter or A4?</h3>
+  <p>The binder sheets are laid out for US Letter (8.5 x 11 in) with a 0.75 inch left margin for a 3-ring binder. The free Home Shutoff &amp; Emergency Contacts Card is specified for both US Letter and A4. There is not a separate A4 binder set in this draft.</p>
+  <h3>I rent. Is this useful?</h3>
+  <p>Yes, if you confirm with your landlord which shutoffs you may operate. The 72-hour plan, contacts, and inventory habit still apply. Building-level valves may belong to the building.</p>
+  <h3>Does this tell me how to file an insurance claim?</h3>
+  <p>No. The inventory and video walkthrough are a practical household record only.</p>
+  <h3>What if it doesn't help?</h3>
+  <p>If this guide didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
+</section>
+
+<div class="buy buy-repeat">
+  <div class="buy-row">
+    <p class="buy-price">US$21.99</p>
+    <div class="buy-cta">
+      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tzvyki" target="_blank" rel="noopener">BUY THE BINDER</a>
+      <p class="buy-refund">30-day refund</p>
+    </div>
+  </div>
+  <p class="buy-formats">Instant download · PDF binder · 13 printable fill-in sheets · 6 quick-action pages</p>
+  <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
+</div>
+
+<section class="block" id="sample">
+<h2>Start with a free checklist</h2>
+<p class="cksmall">Get the free Home Shutoff &amp; Emergency Contacts Card by email.</p>
+<div class="ckbox ckgen" id="get">
+<!-- Kit form 10224865 (general, same as /free/): hidden field fields[checklist] is set by the option buttons (home-emergency-playbook); an option click only selects, the form sends on submit. Value "home-emergency-playbook" is the checklist custom-field Huginn must match in Kit automation 2298382. -->
+<p class="ckp">We'll email you a confirmation link. Once you confirm, your selected file arrives by email. You'll also receive occasional tips and new Casa Scripta guides; unsubscribe any time.</p>
+<form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
+<div class="ckopts" role="radiogroup" aria-label="Which checklist would you like?">
+<button type="button" class="ckopt" role="radio" aria-checked="false" data-ck-value="home-emergency-playbook" data-ck-file="Home Shutoff &amp; Emergency Contacts Card">Home Shutoff &amp; Emergency Contacts Card</button>
+</div>
+<label class="cksr" for="ck-email-book">Email address</label>
+<input id="ck-email-book" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
+<input type="hidden" name="fields[checklist]" id="ck-checklist" value="">
+<button type="submit" id="gate-btn">Email me the checklist</button><!-- SAGA:button-unselected (text shown before a file is picked) -->
+</form>
+</div>
+<a class="gpriv" href="/privacy/">Privacy</a>
+</section>
+
+<section class="block sources" id="sources">
+  <h2>Sources</h2>
+  <button type="button" class="btn ghost srctoggle" id="sources-toggle" aria-expanded="true" aria-controls="sources-list" hidden>Hide sources</button>
+  <div id="sources-list">
+  <p>Every URL below was opened and read on 1 December 2026 (Australia/Sydney). This is the full list for this page. The book's Key Sources section lists the most important of these and points readers here for the rest.</p>
+  <ol>
+    <li>Ready.gov, "Water," U.S. Department of Homeland Security / FEMA, last updated 22 February 2021, <a href="https://www.ready.gov/water">https://www.ready.gov/water</a></li>
+    <li>Ready.gov, "Build A Kit," last updated 1 July 2026, <a href="https://www.ready.gov/kit">https://www.ready.gov/kit</a></li>
+    <li>Ready.gov, "Power Outages," last updated 4 June 2026, <a href="https://www.ready.gov/power-outages">https://www.ready.gov/power-outages</a></li>
+    <li>Ready.gov / FEMA, "Document and Insure Your Property," FEMA P-1097, July 2018, <a href="https://www.ready.gov/sites/default/files/2020-03/ready_document-and-insure-your-property.pdf">https://www.ready.gov/sites/default/files/2020-03/ready_document-and-insure-your-property.pdf</a> (this binder uses only the documentation habit from that publication, not its insurance-coverage discussion)</li>
+    <li>Centers for Disease Control and Prevention (CDC), "How to Create an Emergency Water Supply," 27 June 2025, <a href="https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html">https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html</a></li>
+    <li>CDC, "How to Make Water Safe in an Emergency," 19 September 2024, <a href="https://www.cdc.gov/water-emergency/about/index.html">https://www.cdc.gov/water-emergency/about/index.html</a></li>
+    <li>CDC, "What to Do to Protect Yourself During a Power Outage," page dated 26 August 2026 (published 15 May 2024; updated 26 January 2024 on the page's own stamp), <a href="https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html">https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html</a></li>
+    <li>CDC, "What to Do to Protect Yourself From Electrical Hazards," page dated 26 August 2026 (published 15 May 2024; updated 25 January 2024 on the page's own stamp), <a href="https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html">https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html</a></li>
+    <li>FoodSafety.gov, "Food Safety During Power Outage," date last reviewed 8 August 2024, <a href="https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage">https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage</a> (cites U.S. Department of Agriculture guidance)</li>
+    <li>USDA Food Safety and Inspection Service, "A Consumer's Guide to Food Safety" (severe storms, hurricanes, and power outages), slightly revised January 2020, <a href="https://www.fsis.usda.gov/sites/default/files/media_file/2021-04/Severe-Storms-5-Panel-Brochure-ENGLISH.pdf">https://www.fsis.usda.gov/sites/default/files/media_file/2021-04/Severe-Storms-5-Panel-Brochure-ENGLISH.pdf</a></li>
+    <li>U.S. Consumer Product Safety Commission (CPSC), "This Hurricane Season Take Steps to Protect Your Family from CO Poisoning and Other Post-Storm Dangers," 23 May 2024, <a href="https://www.cpsc.gov/Newsroom/News-Releases/2024/This-Hurricane-Season-Take-Steps-to-Protect-Your-Family-from-CO-Poisoning-and-Other-Post-Storm-Dangers">https://www.cpsc.gov/Newsroom/News-Releases/2024/This-Hurricane-Season-Take-Steps-to-Protect-Your-Family-from-CO-Poisoning-and-Other-Post-Storm-Dangers</a></li>
+    <li>CPSC, "Generators and Engine-Driven Tools," <a href="https://www.cpsc.gov/Safety-Education/Safety-Guides/Carbon-Monoxide-Home/Generators-and-Engine-Driven-Tools">https://www.cpsc.gov/Safety-Education/Safety-Guides/Carbon-Monoxide-Home/Generators-and-Engine-Driven-Tools</a></li>
+    <li>Occupational Safety and Health Administration (OSHA), "Using Portable Generators Safely," OSHA 3286, September 2005, <a href="https://www.osha.gov/sites/default/files/publications/OSHA3286.pdf">https://www.osha.gov/sites/default/files/publications/OSHA3286.pdf</a></li>
+    <li>American Red Cross, "Generator Safety," <a href="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage/safe-generator-use.html">https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage/safe-generator-use.html</a></li>
+    <li>San Diego Gas &amp; Electric, "Emergency shut-off," <a href="https://www.sdge.com/safety/gas-safety/emergency-shut-off">https://www.sdge.com/safety/gas-safety/emergency-shut-off</a> (gas valve on and off position, and the rule that the utility, not the customer, turns the gas back on; readers should confirm the same rule with their own gas utility)</li>
+    <li>Western Municipal Water District, "How to Turn Off Your Water," <a href="https://westernwaterca.gov/392/How-to-Turn-Off-Your-Water">https://westernwaterca.gov/392/How-to-Turn-Off-Your-Water</a> (ball valve versus gate valve on a house main; meter-box customer shutoff)</li>
+  </ol>
+  <p>Related official pages found in search and used only as supporting context, not as a source of any figure that was not also confirmed on a page above: CPSC news releases on generator placement from 2022 and 2026, which repeat the 20-foot outdoor rule already confirmed on the 23 May 2024 CPSC release, Ready.gov, and CDC.</p>
+  </div>
+</section>
+
+<section class="block" id="blog-links">
+<h2>Blog</h2>
+<ul>
+  <li><a href="/blog/how-to-winterize-outdoor-faucets/">How to winterize outdoor faucets (and whether to leave them open)</a></li>
+  <li><a href="/blog/december-home-maintenance-checklist/">Your December home maintenance checklist</a></li>
+</ul>
+<p><a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/free/#home-emergency-playbook">Home Shutoff &amp; Emergency Contacts Card</a></p>
+</section>
+
+</div>
+<dialog class="li-dialog" id="li-dialog" aria-label="Look inside"><div class="li-box"><button type="button" class="li-close" aria-label="Close">×</button><img id="li-img" alt="" width="1280" height="720"></div></dialog>
+<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a><br>Created with the help of AI. Every guide is human-edited and checked against its listed sources.</footer>
+<script>
+/* ckselect (Devid 22:14): a card or option click only selects the file and names it on the button; nothing is sent until the form is submitted with an email address and a selected file. */
+(function(){var f=document.getElementById("gate"),h=document.getElementById("ck-checklist"),b=document.getElementById("gate-btn");if(!f||!h||!b)return;
+var o=document.querySelectorAll("[data-ck-value]"),base=b.textContent,each=function(fn){Array.prototype.forEach.call(o,fn)};
+function sel(v){var n="";h.value=v;each(function(x){var on=x.getAttribute("data-ck-value")===v;x.setAttribute("aria-checked",on?"true":"false");if(on)n=x.getAttribute("data-ck-file")});b.textContent=v?"Email me the "+n+".":base;var g=document.querySelector(".ck-need");if(g)g.classList.remove("ck-need")}
+each(function(x){x.addEventListener("click",function(){sel(x.getAttribute("data-ck-value"))});if(x.tagName!=="BUTTON")x.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "||e.key==="Spacebar"){e.preventDefault();x.click()}})});
+each(function(x,i){x.addEventListener("keydown",function(e){var k=e.key,d=(k==="ArrowRight"||k==="ArrowDown")?1:(k==="ArrowLeft"||k==="ArrowUp")?-1:0;if(!d)return;e.preventDefault();var n=o[(i+d+o.length)%o.length];n.focus();n.click()})});
+f.addEventListener("submit",function(e){if(!h.value){e.preventDefault();var g=document.querySelector(".ckopts")||document.querySelector(".cards .grid");if(g)g.classList.add("ck-need");if(o[0])o[0].focus()}});
+if(o.length===1)sel(o[0].getAttribute("data-ck-value"));
+var a=location.hash.slice(1);if(a)each(function(x){if((" "+(x.getAttribute("data-ck-anchor")||x.id)+" ").indexOf(" "+a+" ")>-1)sel(x.getAttribute("data-ck-value"))});})();
+</script>
+<script>
+(function(){var b=document.getElementById("sources-toggle"),l=document.getElementById("sources-list");if(!b||!l)return;
+function set(open){l.hidden=!open;b.setAttribute("aria-expanded",open?"true":"false");b.textContent=open?"Hide sources":"Show all sources"}
+set(false);b.hidden=false;b.addEventListener("click",function(){set(l.hidden)});})();
+</script>
+<!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->
+<script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");document.body.appendChild(s)})</script>
+<script>
+(function(){var d=document.getElementById("li-dialog"),im=document.getElementById("li-img");if(!d||!im||!d.showModal)return;
+Array.prototype.forEach.call(document.querySelectorAll(".look-inside button"),function(b){b.addEventListener("click",function(){var t=b.querySelector("img");im.src=b.getAttribute("data-full");im.alt=t.alt;d.showModal()})});
+d.querySelector(".li-close").addEventListener("click",function(){d.close()});
+d.addEventListener("click",function(e){if(e.target===d)d.close()});})();
+</script>
+</body>
+</html>
