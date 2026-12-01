@@ -1,0 +1,42 @@
+# Casa Scripta
+
+> Casa Scripta is an independent publisher of practical, well-researched guides and printable checklists.
+
+Practical, well-researched guides and kits for real-life problems, with free printable checklists. Casa Scripta publishes across more than one topic; each guide stands on its own sources and is human-edited.
+
+Site: https://casascripta.com/
+
+## Guides
+
+- [The Homeowner's Year](https://casascripta.com/books/the-homeowners-year/): A seasonal home maintenance playbook, 6 printable checklists and a Companion Excel tracker (.xlsx). Know what to check and when to call a licensed pro.
+- [Alone at Home, Dog Edition](https://casascripta.com/books/alone-at-home/): A gentle, force-free plan for apartment dogs who can't be left alone, with a week-one cover plan and a 4-week foundation.
+- [Gentler Nights](https://casascripta.com/books/gentler-nights/): A calm 14-night baby sleep plan after the 4-month regression, with no cry-it-out, and safe-sleep guidance.
+- [Tucked In](https://casascripta.com/books/tucked-in/): A calm plan for bedtime battles, night waking and early rising, ages 18 months to 4.
+- [Peace at the Table](https://casascripta.com/books/peace-at-the-table/): A no-pressure plan for picky eating and food refusal, ages 1 to 5.
+- [Home with a Puppy](https://casascripta.com/books/home-with-a-puppy/): A week-by-week plan for the first 12 weeks, covering potty training, biting, crate and socialization.
+
+## Free checklists
+
+- [Free printables](https://casascripta.com/free/): Free printable checklists from Casa Scripta.
+
+## Printables
+
+- [Printables](https://casascripta.com/printables/): Printable planners, trackers and checklists from Casa Scripta, in A4 and US Letter.
+
+## Blog
+
+- [Blog](https://casascripta.com/blog/): Practical, research-backed guides from Casa Scripta.
+- [Your December home maintenance checklist](https://casascripta.com/blog/december-home-maintenance-checklist/): A short December home maintenance checklist for winter: protect your pipes, heat safely, test alarms, clear vents and know when to call a licensed pro.
+- [What to do when your toddler won't stay in bed](https://casascripta.com/blog/what-to-do-when-your-toddler-wont-stay-in-bed/): A short, same-every-night routine, one calm walk back, and the signs it's time to talk to your doctor.
+- [What to do when your toddler won't eat](https://casascripta.com/blog/what-to-do-when-your-toddler-wont-eat/): A calm table, no pressure or bribes, set meal and snack times, and the signs it's time to see your doctor.
+- [Why does my puppy bite, and how do I stop it?](https://casascripta.com/blog/why-does-my-puppy-bite-and-how-do-i-stop-it/): What's behind play mouthing and teething, a calm way to redirect, and when to call your vet.
+- [Why does my dog bark when I leave? How to tell what's behind it](https://casascripta.com/blog/why-does-my-dog-bark-when-i-leave/): How to tell separation distress from boredom or outside noise, why barking starts so fast, and what helps.
+- [Are wake windows real? What the evidence says, and what to watch instead](https://casascripta.com/blog/are-wake-windows-real/): There's no study behind exact wake window charts. Here's what the rough guides say for 4- and 6-month-olds, and what to watch instead.
+- [How long can a dog with separation anxiety be left alone?](https://casascripta.com/blog/how-long-can-a-dog-with-separation-anxiety-be-left-alone/): The 4-hour guideline, finding your dog's own limit, crates, workdays and how the time grows.
+- [Bedtime routine for a 4 to 6 month old: a calm, simple guide](https://casascripta.com/blog/bedtime-routine-4-to-6-month-old/): A simple, no-cry bedtime routine: what research says, safe-sleep basics, step-by-step routine, where the feed fits and picking a bedtime.
+- [4-month sleep regression: a calm 14-night plan](https://casascripta.com/blog/4-month-sleep-regression-14-night-plan/): A gentle, no-cry 14-night plan for the 4-month sleep regression: what's normal, safe-sleep basics, a simple routine, and when to call your doctor.
+- [Dog separation anxiety in apartments: a week-one plan](https://casascripta.com/blog/dog-separation-anxiety-apartment-week-one-plan/): A gentle week-one plan: vet red flags, covering absences, filming, neighbor notes and first tiny training steps.
+
+## For creators
+
+- [For creators](https://casascripta.com/for-creators/): How a Casa Scripta partnership works: a 60/40 split in your favour, no cost to you, you approve the final book, and Gumroad handles checkout and payouts.
