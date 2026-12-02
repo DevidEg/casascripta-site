@@ -10,6 +10,7 @@ Site: https://casascripta.com/
 
 - [The Homeowner's Year](https://casascripta.com/books/the-homeowners-year/): A seasonal home maintenance playbook, 6 printable checklists and a Companion Excel tracker (.xlsx). Know what to check and when to call a licensed pro.
 - [Home Emergency Playbook](https://casascripta.com/books/home-emergency-playbook/): A printable emergency playbook for labelled shutoffs, a 72-hour outage plan, backup power, leak pages, contacts, and a home inventory habit.
+- [The Renovation Playbook](https://casascripta.com/books/the-renovation-playbook/): A renovation planner and contractor bid system: one clear brief, 3-bid comparison, change orders, staged payments, and a room-by-room punch list, with 5 printable sheets and a 4-tab Excel and Google Sheets tracker.
 - [Alone at Home, Dog Edition](https://casascripta.com/books/alone-at-home/): A gentle, force-free plan for apartment dogs who can't be left alone, with a week-one cover plan and a 4-week foundation.
 - [Gentler Nights](https://casascripta.com/books/gentler-nights/): A calm 14-night baby sleep plan after the 4-month regression, with no cry-it-out, and safe-sleep guidance.
 - [Tucked In](https://casascripta.com/books/tucked-in/): A calm plan for bedtime battles, night waking and early rising, ages 18 months to 4.
@@ -20,6 +21,7 @@ Site: https://casascripta.com/
 
 - [Free printables](https://casascripta.com/free/): Free printable checklists from Casa Scripta.
 - [Home Shutoff & Emergency Contacts Card](https://casascripta.com/free/#home-emergency-playbook): A free 1-page printable (US Letter and A4) for labelled shutoffs and emergency contacts, from Home Emergency Playbook.
+- [1-Page 3-Bid Contractor Comparison Card](https://casascripta.com/free/#the-renovation-playbook): A free 1-page printable (US Letter and A4) with eight questions for every bidder, allowance and exclusion red flags, and a 3-bid scorecard, from The Renovation Playbook.
 
 ## Printables
 
@@ -28,6 +30,7 @@ Site: https://casascripta.com/
 ## Blog
 
 - [Blog](https://casascripta.com/blog/): Practical, research-backed guides from Casa Scripta.
+- [How to compare 3 contractor bids apples-to-apples (without falling for lowball allowances)](https://casascripta.com/blog/how-to-compare-contractor-bids/): Compare three contractor bids fairly: use one written brief, fill the gaps, test every allowance, and add up a normalized total. A worked kitchen example.
 - [How to winterize outdoor faucets (and whether to leave them open)](https://casascripta.com/blog/how-to-winterize-outdoor-faucets/): Leave an outdoor faucet open or closed? It depends on your indoor shutoff and faucet type. Here's how to drain, cover, and when to call a plumber.
 - [Your December home maintenance checklist](https://casascripta.com/blog/december-home-maintenance-checklist/): A short December home maintenance checklist for winter: protect your pipes, heat safely, test alarms, clear vents and know when to call a licensed pro.
 - [What to do when your toddler won't stay in bed](https://casascripta.com/blog/what-to-do-when-your-toddler-wont-stay-in-bed/): A short, same-every-night routine, one calm walk back, and the signs it's time to talk to your doctor.
