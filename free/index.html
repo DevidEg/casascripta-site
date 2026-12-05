@@ -173,7 +173,7 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p>This card is a free 1-page printable from Casa Scripta.</p>
 </div>
 </article>
-<article class="card" id="book9-walls" role="radio" aria-labelledby="ck-t-book9-walls" tabindex="0" aria-checked="false" data-ck-value="book9-walls" data-ck-file="Door Sticking? Wall Cracked? Window Drafty?" data-ck-anchor="book9-walls">
+<article class="card" id="book9-walls" role="radio" aria-labelledby="ck-t-book9-walls" tabindex="0" aria-checked="false" data-ck-value="book9-walls" data-ck-file="Door Sticking? Wall Cracked? Window Drafty?" data-ck-button="Email me the free checklist." data-ck-anchor="book9-walls">
 <img src="/images/printables/book9-walls-checklist.webp" alt="Cover of the Door Sticking? Wall Cracked? Window Drafty?, with a preview of the one-page checklist" width="1000" height="750" loading="lazy">
 <div class="body">
 <h3 id="ck-t-book9-walls">Door Sticking? Wall Cracked? Window Drafty?</h3>
@@ -182,7 +182,7 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p>Eight small fixes you can check and do yourself, and when to stop and call a pro.</p>
 </div>
 </article>
-<article class="card" id="book9-plumbing" role="radio" aria-labelledby="ck-t-book9-plumbing" tabindex="0" aria-checked="false" data-ck-value="book9-plumbing" data-ck-file="Toilet Running? Tap Dripping? Drain Slow?" data-ck-anchor="book9-plumbing">
+<article class="card" id="book9-plumbing" role="radio" aria-labelledby="ck-t-book9-plumbing" tabindex="0" aria-checked="false" data-ck-value="book9-plumbing" data-ck-file="Toilet Running? Tap Dripping? Drain Slow?" data-ck-button="Email me the free checklist." data-ck-anchor="book9-plumbing">
 <img src="/images/printables/book9-plumbing-checklist.webp" alt="Cover of the Toilet Running? Tap Dripping? Drain Slow?, with a preview of the one-page checklist" width="1000" height="750" loading="lazy">
 <div class="body">
 <h3 id="ck-t-book9-plumbing">Toilet Running? Tap Dripping? Drain Slow?</h3>
@@ -228,7 +228,7 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 /* ckselect (Devid 22:14): a card or option click only selects the file and names it on the button; nothing is sent until the form is submitted with an email address and a selected file. */
 (function(){var f=document.getElementById("gate"),h=document.getElementById("ck-checklist"),b=document.getElementById("gate-btn");if(!f||!h||!b)return;
 var o=document.querySelectorAll("[data-ck-value]"),base=b.textContent,each=function(fn){Array.prototype.forEach.call(o,fn)};
-function sel(v){var n="";h.value=v;each(function(x){var on=x.getAttribute("data-ck-value")===v;x.setAttribute("aria-checked",on?"true":"false");if(on)n=x.getAttribute("data-ck-file")});b.textContent=v?"Email me the "+n+".":base;var g=document.querySelector(".ck-need");if(g)g.classList.remove("ck-need")}
+function sel(v){var n="",custom="";h.value=v;each(function(x){var on=x.getAttribute("data-ck-value")===v;x.setAttribute("aria-checked",on?"true":"false");if(on){n=x.getAttribute("data-ck-file");custom=x.getAttribute("data-ck-button")||""}});b.textContent=v?(custom||("Email me the "+n+".")):base;var g=document.querySelector(".ck-need");if(g)g.classList.remove("ck-need")}
 each(function(x){x.addEventListener("click",function(){sel(x.getAttribute("data-ck-value"))});if(x.tagName!=="BUTTON")x.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "||e.key==="Spacebar"){e.preventDefault();x.click()}})});
 each(function(x,i){x.addEventListener("keydown",function(e){var k=e.key,d=(k==="ArrowRight"||k==="ArrowDown")?1:(k==="ArrowLeft"||k==="ArrowUp")?-1:0;if(!d)return;e.preventDefault();var n=o[(i+d+o.length)%o.length];n.focus();n.click()})});
 f.addEventListener("submit",function(e){if(!h.value){e.preventDefault();var g=document.querySelector(".ckopts")||document.querySelector(".cards .grid");if(g)g.classList.add("ck-need");if(o[0])o[0].focus()}});
