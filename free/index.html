@@ -182,12 +182,32 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p>Eight questions to ask every bidder, the allowance and exclusion red flags, and a 3-bid scorecard, on one printable page.</p>
 </div>
 </article>
+<article class="card" id="book9-walls" role="radio" aria-labelledby="ck-t-book9-walls" tabindex="0" aria-checked="false" data-ck-value="book9-walls" data-ck-file="[TITLE]" data-ck-anchor="book9-walls">
+<!-- PREVIEW: card image is a technical stand-in; Freyja to supply the designed 1000x750 card image. Title is [TITLE] until Devid picks. -->
+<img src="/images/printables/book9-walls-checklist.webp" alt="Cover of the [TITLE], with a preview of the one-page checklist" width="1000" height="750" loading="lazy">
+<div class="body">
+<h3 id="ck-t-book9-walls">[TITLE]</h3>
+<div class="meta">1 page · A4 &amp; US Letter</div>
+<div class="price">Free</div>
+<p>Eight small fixes you can check and do yourself, and when to stop and call a pro.</p>
+</div>
+</article>
+<article class="card" id="book9-plumbing" role="radio" aria-labelledby="ck-t-book9-plumbing" tabindex="0" aria-checked="false" data-ck-value="book9-plumbing" data-ck-file="[TITLE]" data-ck-anchor="book9-plumbing">
+<!-- PREVIEW: card image is a technical stand-in; Freyja to supply the designed 1000x750 card image. Title is [TITLE] until Devid picks. -->
+<img src="/images/printables/book9-plumbing-checklist.webp" alt="Cover of the [TITLE], with a preview of the one-page checklist" width="1000" height="750" loading="lazy">
+<div class="body">
+<h3 id="ck-t-book9-plumbing">[TITLE]</h3>
+<div class="meta">1 page · A4 &amp; US Letter</div>
+<div class="price">Free</div>
+<p>Eight small fixes you can check and do yourself, and when to stop and call a pro.</p>
+</div>
+</article>
 
 </div>
 
 <div class="ckbox gatebox" id="get">
 <p class="ckp">Enter your email address to get the free checklist.</p><!-- SAGA:free-line-above-box (Saga drafted "Enter your email address to get the file you picked."; not in Devid's words, not built) -->
-<!-- Kit form 10224865: hidden field fields[checklist] is set by selecting a card above (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year / home-emergency-playbook / the-renovation-playbook); a card click only selects, the form sends on submit. Value "homeowners-year" delivers the 6 printable checklists and the tracker in one email. Value "home-emergency-playbook" is the checklist custom-field Huginn must match in Kit automation 2298382 for the Home Shutoff & Emergency Contacts Card (Letter + A4). Value "the-renovation-playbook" is the checklist custom-field for the 1-Page 3-Bid Contractor Comparison Card (Letter + A4, /free/f-20908ee67773/3-bid-contractor-comparison-card-Letter.pdf and -A4.pdf); PENDING (Huginn): dedicated Book 8 Kit branch/sequence with the evergreen subject. -->
+<!-- Kit form 10224865: hidden field fields[checklist] is set by selecting a card above (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year / home-emergency-playbook / the-renovation-playbook / book9-walls / book9-plumbing); a card click only selects, the form sends on submit. Value "homeowners-year" delivers the 6 printable checklists and the tracker in one email. Value "home-emergency-playbook" is the checklist custom-field Huginn must match in Kit automation 2298382 for the Home Shutoff & Emergency Contacts Card (Letter + A4). Value "the-renovation-playbook" is the checklist custom-field for the 1-Page 3-Bid Contractor Comparison Card (Letter + A4, /free/f-20908ee67773/3-bid-contractor-comparison-card-Letter.pdf and -A4.pdf); PENDING (Huginn): dedicated Book 8 Kit branch/sequence with the evergreen subject. -->
 <form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
 <label class="cksr" for="ck-email-free">Email address</label>
 <input id="ck-email-free" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
@@ -202,6 +222,10 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p class="fine">These printables are general information only, not a substitute for advice from a qualified professional. Check with the right qualified professional about your own situation.</p>
 </div>
 <footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a><br>Created with the help of AI. Every guide is human-edited and checked against its listed sources.</footer>
+<script>
+/* Book 9 test (ops/book9-checklist-test-spec.md part 3): the two matched cards stay side by side; their left/right (and mobile top/bottom) order alternates daily at Australia/Sydney midnight. Even elapsed UTC day = walls first (lead pick); odd = plumbing first. */
+(function(){var w=document.getElementById("book9-walls"),p=document.getElementById("book9-plumbing");if(!w||!p||!w.parentNode)return;var parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Sydney",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()),map={};for(var i=0;i<parts.length;i++)map[parts[i].type]=parts[i].value;var day=Math.floor(Date.UTC(+map.year,+map.month-1,+map.day)/86400000);if(day%2)w.parentNode.insertBefore(p,w);})();
+</script>
 <script>
 /* ckselect (Devid 22:14): a card or option click only selects the file and names it on the button; nothing is sent until the form is submitted with an email address and a selected file. */
 (function(){var f=document.getElementById("gate"),h=document.getElementById("ck-checklist"),b=document.getElementById("gate-btn");if(!f||!h||!b)return;
