@@ -68,6 +68,13 @@ section h2{font-size:clamp(34px,4.6vw,48px);margin-bottom:24px}
 .about{display:grid;grid-template-columns:240px 1fr;gap:56px;align-items:center}
 .about img{width:240px;height:240px;border-radius:50%;object-fit:cover;display:block;box-shadow:0 0 0 6px var(--paper),0 0 0 7px var(--brass)}
 .about p{color:#2c2e2d}.about p+p{margin-top:16px}
+.about>div{min-width:0}
+.about-intro{margin-bottom:16px}
+.about-points{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:10px}
+.about-points li{display:grid;grid-template-columns:18px 1fr;gap:12px;align-items:start;text-align:left;color:#2c2e2d}
+.about-points svg{display:block;margin-top:.32em;width:18px;height:18px}
+.about-points strong{color:var(--green);font-weight:600}
+.about-quote{margin:0;padding:6px 0 6px 18px;border-left:2px solid var(--brass);font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:22px;line-height:1.4;color:var(--ink);text-align:left}
 .about .langs{margin-top:18px}.langtags{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin-top:14px}
 .contact{text-align:center}
 .contact .label:before{display:none}
@@ -236,8 +243,13 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 <div class="about">
 <picture><source srcset="images/devid.webp" type="image/webp"><img src="images/devid.jpg" alt="Portrait of Devid Egli" width="240" height="240" loading="lazy"></picture>
 <div><div class="label">ABOUT ME</div><h2>Hi, I'm Devid.</h2>
-<p>I'm Devid Egli, and Casa Scripta is where I put practical systems on paper. Over the years I've led teams, built sales from scratch, and run departments across several countries. Outside the desk, I've always fixed things myself: painting, repairing and building furniture, minor plumbing, cars and motorbikes, plus years of farm work looking after irrigation, gardens, tractors, and equipment.</p>
-<p>Both sides taught me the same lesson: good work comes from doing the details properly, knowing what you can handle yourself, and knowing when to call a licensed pro. That's how I make every Casa Scripta guide and printable: real research against primary sources, clear writing, and a finished reference you will actually use.</p>
+<p class="about-intro">I'm Devid Egli, and Casa Scripta is where I put practical systems on paper.</p>
+<ul class="about-points">
+<li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A8834A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2"/><path d="M3 12h18"/></svg><span><strong>Operations:</strong> Led teams, built sales from scratch, and ran departments across several countries.</span></li>
+<li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A8834A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span><strong>Hands-on:</strong> Years of furniture, minor plumbing, cars, motorbikes, gardens, irrigation, and farm machinery.</span></li>
+<li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A8834A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg><span><strong>Every guide:</strong> Real research against primary sources, clear writing, and a reference you will actually use.</span></li>
+</ul>
+<blockquote class="about-quote">"Good work comes from doing the details properly, knowing what you can handle yourself, and knowing when to call a licensed pro."</blockquote>
 </div>
 </div>
 </section>
