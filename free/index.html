@@ -173,6 +173,15 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <p>This card is a free 1-page printable from Casa Scripta.</p>
 </div>
 </article>
+<article class="card" id="shutoff-sheet" role="radio" aria-labelledby="ck-t-shutoff-sheet" tabindex="0" aria-checked="false" data-ck-value="shutoff-sheet" data-ck-file="Main Shutoff &amp; Home Emergency Quick-Reference Sheet" data-ck-anchor="shutoff-sheet">
+<img src="/images/printables/main-shutoff-home-emergency-quick-reference-sheet.webp" alt="Preview of the Main Shutoff &amp; Home Emergency Quick-Reference Sheet" width="1000" height="750" loading="lazy">
+<div class="body">
+<h3 id="ck-t-shutoff-sheet">Main Shutoff &amp; Home Emergency Quick-Reference Sheet</h3>
+<div class="meta">1 page · A4 &amp; US Letter</div>
+<div class="price">Free</div>
+<p>One blank page in US Letter and A4 for your main water shutoff, gas shutoff, electrical panel and main breaker, emergency contacts, insurance policy numbers and local utility numbers. Fill it in once and keep it on the fridge.</p>
+</div>
+</article>
 <article class="card" id="book9-walls" role="radio" aria-labelledby="ck-t-book9-walls" tabindex="0" aria-checked="false" data-ck-value="book9-walls" data-ck-file="Door Sticking? Wall Cracked? Window Drafty?" data-ck-button="Email me the free checklist." data-ck-anchor="book9-walls">
 <img src="/images/printables/book9-walls-checklist.webp" alt="Cover of the Door Sticking? Wall Cracked? Window Drafty?, with a preview of the one-page checklist" width="1000" height="750" loading="lazy">
 <div class="body">
@@ -205,7 +214,7 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 
 <div class="ckbox gatebox" id="get">
 <p class="ckp">Enter your email address to get the free checklist.</p><!-- SAGA:free-line-above-box (Saga drafted "Enter your email address to get the file you picked."; not in Devid's words, not built) -->
-<!-- Kit form 10224865: hidden field fields[checklist] is set by selecting a card above (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year / home-emergency-playbook / the-renovation-playbook / book9-walls / book9-plumbing); a card click only selects, the form sends on submit. Value "homeowners-year" delivers the 6 printable checklists and the tracker in one email. Value "home-emergency-playbook" is the checklist custom-field Huginn must match in Kit automation 2298382 for the Home Shutoff & Emergency Contacts Card (Letter + A4). Value "the-renovation-playbook" is the checklist custom-field for the 1-Page 3-Bid Contractor Comparison Card (Letter + A4, /free/f-20908ee67773/3-bid-contractor-comparison-card-Letter.pdf and -A4.pdf); PENDING (Huginn): dedicated Book 8 Kit branch/sequence with the evergreen subject. -->
+<!-- Kit form 10224865: hidden field fields[checklist] is set by selecting a card above (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year / home-emergency-playbook / the-renovation-playbook / book9-walls / book9-plumbing); a card click only selects, the form sends on submit. Value "homeowners-year" delivers the 6 printable checklists and the tracker in one email. Value "home-emergency-playbook" is the checklist custom-field Huginn must match in Kit automation 2298382 for the Home Shutoff & Emergency Contacts Card (Letter + A4). Value "the-renovation-playbook" is the checklist custom-field for the 1-Page 3-Bid Contractor Comparison Card (Letter + A4, /free/f-20908ee67773/3-bid-contractor-comparison-card-Letter.pdf and -A4.pdf); PENDING (Huginn): dedicated Book 8 Kit branch/sequence with the evergreen subject. Value "shutoff-sheet" is the checklist custom-field for the Main Shutoff &amp; Home Emergency Quick-Reference Sheet (Letter + A4, /free/f-20908ee67773/main-shutoff-home-emergency-quick-reference-sheet-Letter.pdf and -A4.pdf); PENDING (Huginn): Kit branch in sequence 2981583 for value "shutoff-sheet". -->
 <form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
 <label class="cksr" for="ck-email-free">Email address</label>
 <input id="ck-email-free" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
