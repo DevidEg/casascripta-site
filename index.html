@@ -163,6 +163,35 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 .bundle .bprice del{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:#8B2635;font-size:15px;font-weight:500;margin-left:12px;text-decoration-thickness:1px}
 .bundle span{font-family:"Cormorant Garamond",Georgia,serif;font-size:11px;letter-spacing:.2em;color:var(--green)}
 @media(max-width:720px){.bundle{grid-template-columns:1fr;gap:16px;padding:18px}}
+/* homepage free printable cards + choose-first inline form (t1963u) */
+.fcards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+.fcard{display:flex;flex-direction:column;background:#FBF8F2;border:1px solid var(--line);transition:border-color .2s,box-shadow .2s}
+.fcard img{width:100%;height:auto;display:block;border-bottom:1px solid var(--line)}
+.fcard .fbody{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+.fcard h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:24px;line-height:1.15;margin:0 0 8px}
+.fcard p{color:var(--stone);font-size:15px;line-height:1.55;margin:0 0 18px}
+.fcard .fbtn{margin-top:auto;align-self:flex-start;border:0;cursor:pointer;padding:13px 22px;text-transform:uppercase}
+.fcard.is-active{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
+.fcard.is-active .fbtn{background:#1F3D33}
+.fbtn:focus-visible,.hpform .btn:focus-visible,.nlbox .btn:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.hpform{margin-top:24px;padding:26px 28px;background:#FBF8F2;border:1px solid #DDD5C6;border-top:3px solid var(--brass);max-width:640px}
+.hpform[hidden]{display:none}
+.hpform .hpfor{margin:0 0 14px;font-size:16px;color:var(--ink)}
+.hpform .hpfor strong{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:21px;color:var(--green)}
+.hpform form,.nlbox form{display:flex;gap:10px;flex-wrap:wrap;margin:0}
+.cksr{position:absolute;left:-9999px}
+.hpform input,.nlbox input{flex:1;min-width:220px;padding:12px 14px;border:1px solid #6B6A64;background:#fff;font:inherit;font-size:15px;color:#1A1C1B}
+.hpform .btn,.nlbox .btn{border:0;cursor:pointer}
+.hpform .hpsmall{margin:12px 0 0;color:var(--stone);font-size:12.5px;line-height:1.6}
+.hpform .hppriv{display:inline-block;margin-top:8px;font-size:13px;color:var(--stone);text-decoration-color:var(--brass);text-underline-offset:3px}
+.newsletter{text-align:center}
+.nlbox{max-width:640px;margin:0 auto;padding:40px 36px;background:var(--green);color:var(--paper);border-top:3px solid var(--brass)}
+.nlbox .label{color:var(--paper)}
+.nlbox h2{color:var(--paper);margin-bottom:10px}
+.nlbox p{color:#E6E1D6;font-size:16px;margin:0 0 22px}
+.nlbox form{justify-content:center}
+.nlbox .btn{background:#5A1A1E}
+@media(max-width:720px){.fcards{grid-template-columns:1fr;gap:16px}.fcard{display:grid;grid-template-columns:104px 1fr}.fcard img{height:100%;object-fit:cover;border-bottom:0;border-right:1px solid var(--line)}.fcard .fbody{padding:14px 16px 16px}.fcard h3{font-size:21px}.fcard .fbtn{padding:11px 16px}.hpform{padding:20px 18px}.nlbox{padding:32px 20px}}
 </style>
 </head>
 <body>
@@ -189,7 +218,7 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 <h1>Practical, well-researched guides and kits for real-life problems.</h1>
 <p class="hero-sub">Clear steps, printable tools and guidance on when to ask a professional.</p>
 <div class="hero-covers"><a href="/books/the-homeowners-year/"><img src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="80" height="120" decoding="async"></a><a href="/books/home-emergency-playbook/"><img src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="80" height="120" decoding="async"></a><a href="/books/the-renovation-playbook/"><img src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="80" height="120" decoding="async"></a><a href="/books/alone-at-home/"><img src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="80" height="120" decoding="async"></a><a href="/books/gentler-nights/"><img src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="80" height="120" decoding="async"></a><a href="/books/tucked-in/"><img src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="80" height="120" decoding="async"></a><a href="/books/home-with-a-puppy/"><img src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="80" height="120" decoding="async"></a><a href="/books/peace-at-the-table/"><img src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="80" height="120" decoding="async"></a></div>
-<div class="hero-free"><p class="free-heading">Start with a free checklist.</p><p>Enter your email address to get the free printable checklists you are searching for.</p><a class="btn" href="/free/">FREE PRINTABLES</a></div>
+<div class="hero-free"><p class="free-heading">Free tools for a better-run home</p><p>Compare contractor bids, keep emergency details together, or stay on top of home maintenance.</p><a class="btn" href="#free">FREE PRINTABLES</a></div>
 <a class="btn" href="/house-and-garden/">SEE HOUSE &amp; GARDEN</a>
 </header>
 <section id="topics" aria-label="Guides by topic"><div class="topics">
@@ -226,18 +255,45 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 </section>
 <section id="free">
 <div class="label">FREE PRINTABLES</div>
-<h2>Start with a free checklist.</h2>
-<p class="lead">Free printable checklists from Casa Scripta: the <a href="/free/#the-renovation-playbook">1-Page 3-Bid Contractor Comparison Card</a>, the <a href="/free/#home-emergency-playbook">Home Shutoff &amp; Emergency Contacts Card</a>, and <a href="/free/#homeowners-year">6 printable checklists + Excel tracker (.xlsx)</a>.</p>
-<p style="margin-top:28px"><a class="btn" href="/free/">FREE PRINTABLES</a></p>
-<div class="signup" style="margin-top:44px;padding:28px 30px;background:#FBF8F2;border:1px solid #DDD5C6;max-width:560px">
-<div class="label">EMAIL LIST</div>
-<h3 style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;margin:6px 0 6px">Get free tips + new guides</h3>
-<p style="margin:0 0 16px;color:#6B6A64;font-size:15px">You'll receive occasional tips and new Casa Scripta guides. Unsubscribe any time.</p>
-<form action="https://app.kit.com/forms/10220615/subscriptions" method="post" style="display:flex;gap:10px;flex-wrap:wrap">
-<label for="ck-email" style="position:absolute;left:-9999px">Email address</label>
-<input id="ck-email" type="email" name="email_address" required placeholder="Your email address" style="flex:1;min-width:220px;padding:12px 14px;border:1px solid #6B6A64;background:#fff;font:inherit;font-size:15px;color:#1A1C1B">
-<button type="submit" class="btn" style="border:0;cursor:pointer">SUBSCRIBE</button>
+<h2>Free tools for a better-run home</h2>
+<p class="lead">Compare contractor bids, keep emergency details together, or stay on top of home maintenance.</p>
+<div class="fcards" role="group" aria-label="Free home printables">
+<article class="fcard" data-hp-value="the-renovation-playbook" data-hp-name="1-Page 3-Bid Contractor Comparison Card">
+<img src="/images/printables/trp-3-bid-contractor-comparison-card.webp" alt="Preview of the 1-Page 3-Bid Contractor Comparison Card" width="1000" height="750" loading="lazy">
+<div class="fbody">
+<h3>Compare contractor bids</h3>
+<p>Line up three quotes on one page.</p>
+<button type="button" class="btn fbtn" aria-pressed="false" aria-controls="hp-form">Get this printable</button>
+</div>
+</article>
+<article class="fcard" data-hp-value="home-emergency-playbook" data-hp-name="Home Shutoff &amp; Emergency Contacts Card">
+<img src="/images/printables/hep-home-shutoff-emergency-contacts-card.webp" alt="Preview of the Home Shutoff &amp; Emergency Contacts Card" width="1000" height="750" loading="lazy">
+<div class="fbody">
+<h3>Home shutoff &amp; emergency contacts</h3>
+<p>Keep shutoff details and important numbers together.</p>
+<button type="button" class="btn fbtn" aria-pressed="false" aria-controls="hp-form">Get this printable</button>
+</div>
+</article>
+<article class="fcard" data-hp-value="homeowners-year" data-hp-name="6 printable checklists + Excel tracker (.xlsx)">
+<img src="/images/printables/hy-printable-checklists.webp" alt="Preview of the first page of The Homeowner's Year: Printable Home Binder &amp; Fridge Checklists" width="1000" height="750" loading="lazy">
+<div class="fbody">
+<h3>Home maintenance checklist set</h3>
+<p>Six printable checklists, plus an Excel tracker.</p>
+<button type="button" class="btn fbtn" aria-pressed="false" aria-controls="hp-form">Get this set</button>
+</div>
+</article>
+</div>
+<div class="hpform" id="hp-form" hidden>
+<!-- Kit form 10224865 (same as /free/): hidden field fields[checklist] is set by the chosen card button (the-renovation-playbook / home-emergency-playbook / homeowners-year); the form sends on submit. -->
+<p class="hpfor">You'll receive: <strong id="hp-name"></strong></p>
+<form id="hp-gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
+<label class="cksr" for="hp-email">Email address</label>
+<input id="hp-email" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
+<input type="hidden" name="fields[checklist]" id="hp-checklist" value="">
+<button type="submit" class="btn" id="hp-submit">Email me the checklist</button>
 </form>
+<p class="hpsmall">We'll email you a confirmation link. Once you confirm, your selected file arrives by email. You'll also receive occasional Homecraft tips and new homeowner guides; unsubscribe any time.</p>
+<a class="hppriv" href="/privacy/">Privacy</a>
 </div>
 </section>
 <section id="about">
@@ -254,6 +310,18 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 </div>
 </div>
 </section>
+<section id="newsletter" class="newsletter">
+<div class="nlbox">
+<div class="label">EMAIL LIST</div>
+<h2>Get practical home tips and new guides</h2>
+<p>You'll receive occasional Homecraft tips and new homeowner guides. Unsubscribe any time.</p>
+<form id="nl-gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
+<label class="cksr" for="nl-email">Email address</label>
+<input id="nl-email" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
+<button type="submit" class="btn">SUBSCRIBE</button>
+</form>
+</div>
+</section>
 <section id="contact" class="contact">
 <div class="label">CONTACT</div>
 <h2>Questions about a guide?</h2>
@@ -262,6 +330,15 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 </section>
 </div>
 <footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/" style="color:inherit">For creators</a> · <a href="/printables/" style="color:inherit">Printables</a> · <a href="/free/" style="color:inherit">Free printables</a> · <a href="/blog/" style="color:inherit">Blog</a> · <a href="/privacy/" style="color:inherit">Privacy</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<script>
+/* homepage choose-first printable signup: a card button selects that printable, reveals the inline form naming it, and sets fields[checklist]; nothing is sent until the form is submitted. */
+(function(){var cards=document.querySelectorAll(".fcard[data-hp-value]"),box=document.getElementById("hp-form"),h=document.getElementById("hp-checklist"),nm=document.getElementById("hp-name"),em=document.getElementById("hp-email"),sb=document.getElementById("hp-submit"),f=document.getElementById("hp-gate");if(!cards.length||!box||!h||!nm||!em||!f)return;
+Array.prototype.forEach.call(cards,function(c){var b=c.querySelector(".fbtn");b.addEventListener("click",function(){var v=c.getAttribute("data-hp-value"),n=c.getAttribute("data-hp-name");
+Array.prototype.forEach.call(cards,function(x){var on=x===c;x.classList.toggle("is-active",on);x.querySelector(".fbtn").setAttribute("aria-pressed",on?"true":"false")});
+h.value=v;nm.textContent=n;if(sb)sb.textContent="Email me the "+n+".";box.hidden=false;
+box.scrollIntoView({behavior:"smooth",block:"nearest"});try{em.focus({preventScroll:true})}catch(e){em.focus()}})});
+f.addEventListener("submit",function(e){if(!h.value)e.preventDefault()});})();
+</script>
 <!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->
 <script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");document.body.appendChild(s)})</script>
 </body>
