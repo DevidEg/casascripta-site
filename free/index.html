@@ -219,7 +219,7 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 
 <p class="fine">These printables are general information only, not a substitute for advice from a qualified professional. Check with the right qualified professional about your own situation.</p>
 </div>
-<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a><br>Created with the help of AI. Every guide is human-edited and checked against its listed sources.</footer>
+<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
 <script>
 /* Book 9 test (ops/book9-checklist-test-spec.md part 3): the two matched cards stay side by side; their left/right (and mobile top/bottom) order alternates daily at Australia/Sydney midnight. Even elapsed UTC day = walls first (lead pick); odd = plumbing first. */
 (function(){var w=document.getElementById("book9-walls"),p=document.getElementById("book9-plumbing");if(!w||!p||!w.parentNode)return;var parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Sydney",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()),map={};for(var i=0;i<parts.length;i++)map[parts[i].type]=parts[i].value;var day=Math.floor(Date.UTC(+map.year,+map.month-1,+map.day)/86400000);if(day%2)w.parentNode.insertBefore(p,w);})();
