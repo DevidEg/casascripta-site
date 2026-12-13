@@ -48,6 +48,7 @@ section{padding:96px 0;border-top:1px solid var(--line)}
 .label:before{content:"";display:inline-block;width:28px;height:1px;background:var(--brass);vertical-align:middle;margin-right:12px}
 section h2{font-size:clamp(34px,4.6vw,48px);margin-bottom:24px}
 .lead{max-width:660px;font-size:19px;color:#2c2e2d}
+.lead a{color:var(--green);text-decoration-color:var(--brass);text-underline-offset:3px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:56px}
 .step .n{font-family:"Cormorant Garamond",Georgia,serif;color:#5A1A1E;font-size:22px;letter-spacing:.1em}
 .step h3{font-size:25px;margin:8px 0 8px}
@@ -61,6 +62,7 @@ section h2{font-size:clamp(34px,4.6vw,48px);margin-bottom:24px}
 .cover i{font-style:normal;font-size:8px;letter-spacing:.25em;color:#F4F0E8}
 .cover b{font-weight:500;font-size:11px;letter-spacing:.12em;line-height:1.4}
 .sample h3{font-size:24px}
+.subcat{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:26px;color:var(--green);margin:40px 0 16px}
 .sample p{color:var(--stone);font-size:15px;margin:4px 0 12px}
 .sample span{font-family:"Cormorant Garamond",Georgia,serif;font-size:11px;letter-spacing:.2em;color:var(--green)}
 .about{display:grid;grid-template-columns:240px 1fr;gap:56px;align-items:center}
@@ -157,7 +159,7 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 </head>
 <body>
 <div class="wrap">
-<nav><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><div class="links"><a href="#books">Guides</a><a href="/free/">Free checklists</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<nav><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><div class="links"><a href="/house-and-garden/">House &amp; Garden</a><a href="#books">Guides</a><a href="/free/">Free checklists</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
 <header class="hero">
 <svg class="heroseal" width="112" height="112" role="img" aria-label="Casa Scripta seal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" letter-spacing="0">
 <defs><g id="leaf"><ellipse cx="0" cy="-6" rx="3" ry="7" fill="#A8834A"/></g>
@@ -178,29 +180,18 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 <div class="rule"></div>
 <h1>Practical, well-researched guides and kits for real-life problems.</h1>
 <p class="hero-sub">Clear steps, printable tools and guidance on when to ask a professional.</p>
-<div class="hero-covers"><a href="/books/alone-at-home/"><img src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="80" height="120" decoding="async"></a><a href="/books/gentler-nights/"><img src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="80" height="120" decoding="async"></a><a href="/books/tucked-in/"><img src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="80" height="120" decoding="async"></a><a href="/books/home-with-a-puppy/"><img src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="80" height="120" decoding="async"></a><a href="/books/peace-at-the-table/"><img src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="80" height="120" decoding="async"></a></div>
+<div class="hero-covers"><a href="/books/the-homeowners-year/"><img src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="80" height="120" decoding="async"></a><a href="/books/home-emergency-playbook/"><img src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="80" height="120" decoding="async"></a><a href="/books/the-renovation-playbook/"><img src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="80" height="120" decoding="async"></a><a href="/books/alone-at-home/"><img src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="80" height="120" decoding="async"></a><a href="/books/gentler-nights/"><img src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="80" height="120" decoding="async"></a><a href="/books/tucked-in/"><img src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="80" height="120" decoding="async"></a><a href="/books/home-with-a-puppy/"><img src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="80" height="120" decoding="async"></a><a href="/books/peace-at-the-table/"><img src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="80" height="120" decoding="async"></a></div>
 <div class="hero-free"><p class="free-heading">Start with a free checklist.</p><p>Enter your email address to get the free printable checklists you are searching for.</p><a class="btn" href="/free/">FREE PRINTABLES</a></div>
-<a class="btn" href="#books">SEE THE GUIDES</a>
+<a class="btn" href="/house-and-garden/">SEE HOUSE &amp; GARDEN</a>
 </header>
 <section id="topics" aria-label="Guides by topic"><div class="topics">
+<div class="topic"><h2 class="topic-label"><a href="/house-and-garden/" style="color:inherit;text-decoration:none">House &amp; Garden</a></h2><!-- SAGA:topic-line-homeowner --><ul><li><a href="/books/the-homeowners-year/">The Homeowner's Year</a></li><li><a href="/books/home-emergency-playbook/">Home Emergency Playbook</a></li><li><a href="/books/the-renovation-playbook/">The Renovation Playbook</a></li></ul></div>
 <div class="topic"><h2 class="topic-label">Baby &amp; child</h2><!-- SAGA:topic-line-baby --><ul><li><a href="/books/gentler-nights/">Gentler Nights</a></li><li><a href="/books/tucked-in/">Tucked In</a></li><li><a href="/books/peace-at-the-table/">Peace at the Table</a></li></ul></div>
 <div class="topic"><h2 class="topic-label">Dogs</h2><!-- SAGA:topic-line-dogs --><ul><li><a href="/books/alone-at-home/">Alone at Home</a></li><li><a href="/books/home-with-a-puppy/">Home with a Puppy</a></li></ul></div>
-<div class="topic"><h2 class="topic-label">Homeowner</h2><!-- SAGA:topic-line-homeowner --><ul><li><a href="/books/the-homeowners-year/">The Homeowner's Year</a></li><li><a href="/books/home-emergency-playbook/">Home Emergency Playbook</a></li><li><a href="/books/the-renovation-playbook/">The Renovation Playbook</a></li></ul></div>
 </div></section>
-<section id="books">
-<div class="label">THE GUIDES</div>
-<h2>A clear plan for a hard stretch.</h2>
-<div class="samples">
-<a class="sample" href="/books/alone-at-home/"><img class="coverimg" src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="96" height="144"><div><h3>Alone at Home</h3><p>A gentle, force-free plan for apartment dogs who can't be left alone.</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/gentler-nights/"><img class="coverimg" src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="96" height="144"><div><h3>Gentler Nights</h3><p>A calm 14-night baby sleep plan after the 4-month regression, with no cry-it-out.</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/tucked-in/"><img class="coverimg" src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="96" height="144"><div><h3>Tucked In</h3><p>A calm plan for bedtime battles, night waking and early rising, ages 18 months to 4</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/home-with-a-puppy/"><img class="coverimg" src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="96" height="144"><div><h3>Home with a Puppy</h3><p>A week-by-week plan for the first 12 weeks, covering potty training, biting, crate and socialization</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/peace-at-the-table/"><img class="coverimg" src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="96" height="144"><div><h3>Peace at the Table</h3><p>A no-pressure plan for picky eating and food refusal, ages 1 to 5</p><span>SEE THE BOOK →</span></div></a>
-</div>
-</section>
 <section id="homecraft">
 <!-- PREVIEW: Homecraft shelf (label as named by Devid). No shelf heading or intro text: none is approved yet. Card text is the locked subtitle, as on the other book cards. -->
-<div class="label">HOMECRAFT</div>
+<div class="label">HOUSE &amp; GARDEN</div>
 <h2>Homecraft</h2>
 <div class="samples" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
 <a class="sample" href="/books/the-homeowners-year/"><img class="coverimg" src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="96" height="144" loading="lazy"><div><h3>The Homeowner's Year</h3><p>A seasonal home maintenance playbook &amp; tracker kit to prevent costly repairs</p><span>SEE THE BOOK →</span></div></a>
@@ -208,11 +199,27 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 <a class="sample" href="/books/the-renovation-playbook/"><img class="coverimg" src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="96" height="144" loading="lazy"><div><h3>The Renovation Playbook</h3><p>Run a renovation without getting burned on budget or contractors. A bid system, 5 printable sheets, and a 4-tab tracker.</p><span>SEE THE BOOK →</span></div></a>
 </div>
 <a class="bundle" href="/books/homecraft-homeowner-kit/"><img src="/images/books/homecraft-homeowner-kit.webp" alt="The Homecraft Homeowner Kit: covers of the three Homecraft books" width="1280" height="720" loading="lazy"><div><h3>The Homecraft Homeowner Kit</h3><p>Three practical playbooks for running, protecting, and improving your home.</p><p class="bprice">US$49.99 <del>US$64.97</del> · Save US$14.98</p><span>SEE THE KIT →</span></div></a>
+<p style="margin-top:28px"><a class="btn" href="/house-and-garden/">SEE HOUSE &amp; GARDEN</a></p>
+</section>
+<section id="books">
+<div class="label">THE GUIDES</div>
+<h2>A clear plan for a hard stretch.</h2>
+<h3 class="subcat">Baby &amp; child</h3>
+<div class="samples">
+<a class="sample" href="/books/gentler-nights/"><img class="coverimg" src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="96" height="144"><div><h3>Gentler Nights</h3><p>A calm 14-night baby sleep plan after the 4-month regression, with no cry-it-out.</p><span>SEE THE BOOK →</span></div></a>
+<a class="sample" href="/books/tucked-in/"><img class="coverimg" src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="96" height="144"><div><h3>Tucked In</h3><p>A calm plan for bedtime battles, night waking and early rising, ages 18 months to 4</p><span>SEE THE BOOK →</span></div></a>
+<a class="sample" href="/books/peace-at-the-table/"><img class="coverimg" src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="96" height="144"><div><h3>Peace at the Table</h3><p>A no-pressure plan for picky eating and food refusal, ages 1 to 5</p><span>SEE THE BOOK →</span></div></a>
+</div>
+<h3 class="subcat">Dogs</h3>
+<div class="samples">
+<a class="sample" href="/books/alone-at-home/"><img class="coverimg" src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="96" height="144"><div><h3>Alone at Home</h3><p>A gentle, force-free plan for apartment dogs who can't be left alone.</p><span>SEE THE BOOK →</span></div></a>
+<a class="sample" href="/books/home-with-a-puppy/"><img class="coverimg" src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="96" height="144"><div><h3>Home with a Puppy</h3><p>A week-by-week plan for the first 12 weeks, covering potty training, biting, crate and socialization</p><span>SEE THE BOOK →</span></div></a>
+</div>
 </section>
 <section id="free">
 <div class="label">FREE PRINTABLES</div>
 <h2>Start with a free checklist.</h2>
-<p class="lead">Free printable checklists from Casa Scripta: the Safe Sleep and Vet-First Red Flags checklists in A4 and US Letter, plus the Start-Tonight checklists in US Letter.</p>
+<p class="lead">Free printable checklists from Casa Scripta: the <a href="/free/#the-renovation-playbook">1-Page 3-Bid Contractor Comparison Card</a>, the <a href="/free/#home-emergency-playbook">Home Shutoff &amp; Emergency Contacts Card</a>, and <a href="/free/#homeowners-year">6 printable checklists + Excel tracker (.xlsx)</a>.</p>
 <p style="margin-top:28px"><a class="btn" href="/free/">FREE PRINTABLES</a></p>
 <div class="signup" style="margin-top:44px;padding:28px 30px;background:#FBF8F2;border:1px solid #DDD5C6;max-width:560px">
 <div class="label">EMAIL LIST</div>

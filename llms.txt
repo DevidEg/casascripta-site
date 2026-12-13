@@ -8,6 +8,7 @@ Site: https://casascripta.com/
 
 ## Guides
 
+- [House & Garden](https://casascripta.com/house-and-garden/): Three practical playbooks for running, protecting, and improving your home, with free printable checklists.
 - [The Homeowner's Year](https://casascripta.com/books/the-homeowners-year/): A seasonal home maintenance playbook, 6 printable checklists and a Companion Excel tracker (.xlsx). Know what to check and when to call a licensed pro.
 - [Home Emergency Playbook](https://casascripta.com/books/home-emergency-playbook/): A printable emergency playbook for labelled shutoffs, a 72-hour outage plan, backup power, leak pages, contacts, and a home inventory habit.
 - [The Renovation Playbook](https://casascripta.com/books/the-renovation-playbook/): A renovation planner and contractor bid system: one clear brief, 3-bid comparison, change orders, staged payments, and a room-by-room punch list, with 5 printable sheets and a 4-tab Excel and Google Sheets tracker.
