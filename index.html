@@ -21,7 +21,7 @@
 @font-face{font-family:Inter;src:url("/fonts/inter.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant-italic.woff2") format("woff2");font-weight:500 600;font-style:italic;font-display:swap}
-:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--maroon:#5A1A1E;--maroon-dark:#461215;--stone:#6B6A64;--line:#DDD5C6}
+:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--maroon:#5A1A1E;--maroon-dark:#461215;--stone:#565550;--line:#DDD5C6}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
@@ -149,7 +149,7 @@ footer .cinzel{font-size:12px;color:var(--ink);display:block;margin-bottom:6px}
 .hero .hero-sub{font-size:17px;color:var(--ink);max-width:560px;margin:-24px auto 36px;line-height:1.6}
 #topics{padding:0 0 64px}.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:960px;margin:0 auto}
 .topic{background:var(--card);border:1px solid var(--line);border-top:2px solid var(--brass);padding:22px 24px}
-.topic-label{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:24px;color:var(--green);margin:0 0 10px}
+.topic-label{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:24px;color:var(--green);margin:0}
 .topic ul{list-style:none;margin:0;padding:0}.topic li{margin:6px 0}.topic a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px}
 @media(max-width:720px){.topics{grid-template-columns:1fr;gap:12px}#topics{padding:0 0 44px}.topic{padding:16px 18px}.hero .hero-sub{font-size:15px;margin:-6px auto 14px;padding:0 8px}}
 footer a{display:inline-block;min-height:24px;line-height:24px}
@@ -192,11 +192,34 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 .nlbox form{justify-content:center}
 .nlbox .btn{background:#5A1A1E}
 @media(max-width:720px){.fcards{grid-template-columns:1fr;gap:16px}.fcard{display:grid;grid-template-columns:104px 1fr}.fcard img{height:100%;object-fit:cover;border-bottom:0;border-right:1px solid var(--line)}.fcard .fbody{padding:14px 16px 16px}.fcard h3{font-size:21px}.fcard .fbtn{padding:11px 16px}.hpform{padding:20px 18px}.nlbox{padding:32px 20px}}
+
+/* compact hero (Devid t1978s8317, 13 Dec 2026) */
+.hero{padding:28px 0 48px}
+.heroseal{width:72px;height:72px;margin:0 auto 12px}
+.hero .wordmark{font-size:clamp(30px,4.6vw,48px)}
+.hero .year{font-size:11px;margin-top:8px}
+.hero .rule{margin:16px auto}
+.hero h1{margin:0 0 14px;line-height:1.4}
+.hero .hero-sub{margin:0 auto 24px}
+.hero-actions{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}
+.hero .btn.ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1px var(--green),inset 0 0 0 4px var(--paper),inset 0 0 0 5px rgba(31,61,51,.35)}
+@media (max-width:720px){
+  .hero{padding:14px 0 18px}
+  .heroseal{width:60px;height:60px;margin:0 auto 10px}
+  .hero .wordmark{display:block;font-size:24px}
+  .hero .year,.hero .rule{display:none}
+  .hero h1{margin:10px 0 8px}
+  .hero .hero-sub{margin:0 auto 14px}
+  .hero > .hero-actions a.btn{display:inline-block}
+  .hero-actions{gap:10px}
+  .hero-actions .btn{padding:13px 18px;font-size:12px}
+  .hero-covers,.hero-free{display:none}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><div class="links"><a href="/house-and-garden/">House &amp; Garden</a><a href="#books">Guides</a><a href="/free/">Free checklists</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<nav><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><div class="links"><a href="/house-and-garden/">House &amp; Garden</a><a href="#books">Guides</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
 <header class="hero">
 <svg class="heroseal" width="112" height="112" role="img" aria-label="Casa Scripta seal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" letter-spacing="0">
 <defs><g id="leaf"><ellipse cx="0" cy="-6" rx="3" ry="7" fill="#A8834A"/></g>
@@ -219,12 +242,12 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 <p class="hero-sub">Clear steps, printable tools and guidance on when to ask a professional.</p>
 <div class="hero-covers"><a href="/books/the-homeowners-year/"><img src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="80" height="120" decoding="async"></a><a href="/books/home-emergency-playbook/"><img src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="80" height="120" decoding="async"></a><a href="/books/the-renovation-playbook/"><img src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="80" height="120" decoding="async"></a><a href="/books/alone-at-home/"><img src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="80" height="120" decoding="async"></a><a href="/books/gentler-nights/"><img src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="80" height="120" decoding="async"></a><a href="/books/tucked-in/"><img src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="80" height="120" decoding="async"></a><a href="/books/home-with-a-puppy/"><img src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="80" height="120" decoding="async"></a><a href="/books/peace-at-the-table/"><img src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="80" height="120" decoding="async"></a></div>
 <div class="hero-free"><p class="free-heading">Free tools for a better-run home</p><p>Compare contractor bids, keep emergency details together, or stay on top of home maintenance.</p><a class="btn" href="#free">FREE PRINTABLES</a></div>
-<a class="btn" href="/house-and-garden/">SEE HOUSE &amp; GARDEN</a>
+<div class="hero-actions"><a class="btn" href="/house-and-garden/">SEE HOUSE &amp; GARDEN</a><a class="btn ghost" href="#free">FREE PRINTABLES</a></div>
 </header>
 <section id="topics" aria-label="Guides by topic"><div class="topics">
-<div class="topic"><h2 class="topic-label"><a href="/house-and-garden/" style="color:inherit;text-decoration:none">House &amp; Garden</a></h2><!-- SAGA:topic-line-homeowner --><ul><li><a href="/books/the-homeowners-year/">The Homeowner's Year</a></li><li><a href="/books/home-emergency-playbook/">Home Emergency Playbook</a></li><li><a href="/books/the-renovation-playbook/">The Renovation Playbook</a></li></ul></div>
-<div class="topic"><h2 class="topic-label">Baby &amp; child</h2><!-- SAGA:topic-line-baby --><ul><li><a href="/books/gentler-nights/">Gentler Nights</a></li><li><a href="/books/tucked-in/">Tucked In</a></li><li><a href="/books/peace-at-the-table/">Peace at the Table</a></li></ul></div>
-<div class="topic"><h2 class="topic-label">Dogs</h2><!-- SAGA:topic-line-dogs --><ul><li><a href="/books/alone-at-home/">Alone at Home</a></li><li><a href="/books/home-with-a-puppy/">Home with a Puppy</a></li></ul></div>
+<div class="topic"><h2 class="topic-label"><a href="/house-and-garden/" style="color:inherit;text-decoration:none">House &amp; Garden</a></h2><!-- SAGA:topic-line-homeowner --></div>
+<div class="topic"><h2 class="topic-label"><a href="#baby" style="color:inherit;text-decoration:none">Baby &amp; child</a></h2><!-- SAGA:topic-line-baby --></div>
+<div class="topic"><h2 class="topic-label"><a href="#dogs" style="color:inherit;text-decoration:none">Dogs</a></h2><!-- SAGA:topic-line-dogs --></div>
 </div></section>
 <section id="homecraft">
 <!-- PREVIEW: Homecraft shelf (label as named by Devid). No shelf heading or intro text: none is approved yet. Card text is the locked subtitle, as on the other book cards. -->
@@ -241,13 +264,13 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 <section id="books">
 <div class="label">THE GUIDES</div>
 <h2>A clear plan for a hard stretch.</h2>
-<h3 class="subcat">Baby &amp; child</h3>
+<h3 class="subcat" id="baby">Baby &amp; child</h3>
 <div class="samples">
 <a class="sample" href="/books/gentler-nights/"><img class="coverimg" src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="96" height="144"><div><h3>Gentler Nights</h3><p>A calm 14-night baby sleep plan after the 4-month regression, with no cry-it-out.</p><span>SEE THE BOOK →</span></div></a>
 <a class="sample" href="/books/tucked-in/"><img class="coverimg" src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="96" height="144"><div><h3>Tucked In</h3><p>A calm plan for bedtime battles, night waking and early rising, ages 18 months to 4</p><span>SEE THE BOOK →</span></div></a>
 <a class="sample" href="/books/peace-at-the-table/"><img class="coverimg" src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="96" height="144"><div><h3>Peace at the Table</h3><p>A no-pressure plan for picky eating and food refusal, ages 1 to 5</p><span>SEE THE BOOK →</span></div></a>
 </div>
-<h3 class="subcat">Dogs</h3>
+<h3 class="subcat" id="dogs">Dogs</h3>
 <div class="samples">
 <a class="sample" href="/books/alone-at-home/"><img class="coverimg" src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="96" height="144"><div><h3>Alone at Home</h3><p>A gentle, force-free plan for apartment dogs who can't be left alone.</p><span>SEE THE BOOK →</span></div></a>
 <a class="sample" href="/books/home-with-a-puppy/"><img class="coverimg" src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="96" height="144"><div><h3>Home with a Puppy</h3><p>A week-by-week plan for the first 12 weeks, covering potty training, biting, crate and socialization</p><span>SEE THE BOOK →</span></div></a>
