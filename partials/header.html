@@ -1,0 +1,29 @@
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">House &amp; Garden</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="/for-creators/">For creators</a></div></nav>
+<style>
+/* shared header (partials/header.html): one menu on every page, compact toggle menu on phones */
+nav.site-nav{position:relative}
+nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
+nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;padding:8px 12px;min-height:40px;cursor:pointer}
+nav.site-nav .nav-toggle[hidden]{display:none}
+nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
+nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{content:"";position:absolute;left:0}
+nav.site-nav .nav-bars:before{top:-6px}
+nav.site-nav .nav-bars:after{top:6px}
+nav.site-nav .nav-toggle:focus-visible,nav.site-nav .links a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+@media(max-width:860px){
+nav.site-nav{flex-wrap:nowrap;gap:12px;padding:14px 0}
+nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
+nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FBF8F2);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(26,28,27,.12);padding:6px 0;flex-direction:column;gap:0}
+nav.site-nav.is-open .links{display:flex}
+nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
+}
+</style>
+<script>
+(function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
+b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
+document.addEventListener("click",function(e){if(n.classList.contains("is-open")&&!n.contains(e.target))set(false)});
+if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(q.matches)set(false)};q.addEventListener?q.addEventListener("change",f):q.addListener(f)}})();
+</script>

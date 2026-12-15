@@ -216,11 +216,46 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
   .hero-actions .btn{padding:13px 18px;font-size:12px}
   .hero-covers,.hero-free{display:none}
 }
+/* book card titles: balanced line breaks, slightly smaller on phones */
+.sample h3,.bundle h3,.book h3,.card h3{text-wrap:balance}
+.sample>div,.book>div{min-width:0}
+@media(max-width:480px){.sample{gap:16px;padding:18px}.sample .coverimg{width:80px;height:120px}.sample h3{font-size:21px;line-height:1.2}.card h3{font-size:23px}}
+#homecraft .hg-intro{max-width:680px;margin:0 0 8px}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><div class="links"><a href="/house-and-garden/">House &amp; Garden</a><a href="#books">Guides</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<!-- site-header:start -->
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">House &amp; Garden</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="/for-creators/">For creators</a></div></nav>
+<style>
+/* shared header (partials/header.html): one menu on every page, compact toggle menu on phones */
+nav.site-nav{position:relative}
+nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
+nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;padding:8px 12px;min-height:40px;cursor:pointer}
+nav.site-nav .nav-toggle[hidden]{display:none}
+nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
+nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{content:"";position:absolute;left:0}
+nav.site-nav .nav-bars:before{top:-6px}
+nav.site-nav .nav-bars:after{top:6px}
+nav.site-nav .nav-toggle:focus-visible,nav.site-nav .links a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+@media(max-width:860px){
+nav.site-nav{flex-wrap:nowrap;gap:12px;padding:14px 0}
+nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
+nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FBF8F2);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(26,28,27,.12);padding:6px 0;flex-direction:column;gap:0}
+nav.site-nav.is-open .links{display:flex}
+nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
+}
+</style>
+<script>
+(function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
+b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
+document.addEventListener("click",function(e){if(n.classList.contains("is-open")&&!n.contains(e.target))set(false)});
+if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(q.matches)set(false)};q.addEventListener?q.addEventListener("change",f):q.addListener(f)}})();
+</script>
+<!-- site-header:end -->
 <header class="hero">
 <svg class="heroseal" width="112" height="112" role="img" aria-label="Casa Scripta seal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" letter-spacing="0">
 <defs><g id="leaf"><ellipse cx="0" cy="-6" rx="3" ry="7" fill="#A8834A"/></g>
@@ -241,19 +276,15 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 <div class="rule"></div>
 <h1>Practical, well-researched guides and kits for real-life problems.</h1>
 <p class="hero-sub">Clear steps, printable tools and guidance on when to ask a professional.</p>
-<div class="hero-covers"><a href="/books/the-homeowners-year/"><img src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="80" height="120" decoding="async"></a><a href="/books/home-emergency-playbook/"><img src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="80" height="120" decoding="async"></a><a href="/books/the-renovation-playbook/"><img src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="80" height="120" decoding="async"></a><a href="/books/alone-at-home/"><img src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="80" height="120" decoding="async"></a><a href="/books/gentler-nights/"><img src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="80" height="120" decoding="async"></a><a href="/books/tucked-in/"><img src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="80" height="120" decoding="async"></a><a href="/books/home-with-a-puppy/"><img src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="80" height="120" decoding="async"></a><a href="/books/peace-at-the-table/"><img src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="80" height="120" decoding="async"></a></div>
+<div class="hero-covers"><a href="/books/the-homeowners-year/"><img src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="80" height="120" decoding="async"></a><a href="/books/home-emergency-playbook/"><img src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="80" height="120" decoding="async"></a><a href="/books/the-renovation-playbook/"><img src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="80" height="120" decoding="async"></a></div>
 <div class="hero-free"><p class="free-heading">Free tools for a better-run home</p><p>Compare contractor bids, keep emergency details together, or stay on top of home maintenance.</p><a class="btn" href="#free">FREE PRINTABLES</a></div>
 <div class="hero-actions"><a class="btn" href="/house-and-garden/">SEE HOUSE &amp; GARDEN</a><a class="btn ghost" href="#free">FREE PRINTABLES</a></div>
 </header>
-<section id="topics" aria-label="Guides by topic"><div class="topics">
-<div class="topic"><h2 class="topic-label"><a href="/house-and-garden/" style="color:inherit;text-decoration:none">House &amp; Garden</a></h2><!-- SAGA:topic-line-homeowner --></div>
-<div class="topic"><h2 class="topic-label"><a href="#baby" style="color:inherit;text-decoration:none">Baby &amp; child</a></h2><!-- SAGA:topic-line-baby --></div>
-<div class="topic"><h2 class="topic-label"><a href="#dogs" style="color:inherit;text-decoration:none">Dogs</a></h2><!-- SAGA:topic-line-dogs --></div>
-</div></section>
 <section id="homecraft">
 <!-- PREVIEW: Homecraft shelf (label as named by Devid). No shelf heading or intro text: none is approved yet. Card text is the locked subtitle, as on the other book cards. -->
 <div class="label">HOUSE &amp; GARDEN</div>
 <h2>Homecraft</h2>
+<p class="lead hg-intro">Practical playbooks for running, protecting, and improving your home. Clear steps, printable tools and guidance on when to ask a professional.</p>
 <div class="samples" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
 <a class="sample" href="/books/the-homeowners-year/"><img class="coverimg" src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="96" height="144" loading="lazy"><div><h3>The Homeowner's Year</h3><p>A seasonal home maintenance playbook &amp; tracker kit to prevent costly repairs</p><span>SEE THE BOOK →</span></div></a>
 <a class="sample" href="/books/home-emergency-playbook/"><img class="coverimg" src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="96" height="144" loading="lazy"><div><h3>Home Emergency Playbook</h3><p>Shutoffs, 72-hour storm &amp; outage plans, leaks, and home inventory</p><span>SEE THE BOOK →</span></div></a>
@@ -261,21 +292,6 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 </div>
 <a class="bundle" href="/books/homecraft-homeowner-kit/"><img src="/images/books/homecraft-homeowner-kit.webp" alt="The Homecraft Homeowner Kit: covers of the three Homecraft books" width="1280" height="720" loading="lazy"><div><h3>The Homecraft Homeowner Kit</h3><p>Three practical playbooks for running, protecting, and improving your home.</p><p class="bprice"><span class="bnow">US$49.99</span> <del>US$64.97</del></p><span>SEE THE KIT →</span></div></a>
 <p style="margin-top:28px"><a class="btn" href="/house-and-garden/">SEE HOUSE &amp; GARDEN</a></p>
-</section>
-<section id="books">
-<div class="label">THE GUIDES</div>
-<h2>A clear plan for a hard stretch.</h2>
-<h3 class="subcat" id="baby">Baby &amp; child</h3>
-<div class="samples">
-<a class="sample" href="/books/gentler-nights/"><img class="coverimg" src="/images/books/gentler-nights-final.webp" alt="Cover of Gentler Nights" width="96" height="144"><div><h3>Gentler Nights</h3><p>A calm 14-night baby sleep plan after the 4-month regression, with no cry-it-out.</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/tucked-in/"><img class="coverimg" src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="96" height="144"><div><h3>Tucked In</h3><p>A calm plan for bedtime battles, night waking and early rising, ages 18 months to 4</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/peace-at-the-table/"><img class="coverimg" src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="96" height="144"><div><h3>Peace at the Table</h3><p>A no-pressure plan for picky eating and food refusal, ages 1 to 5</p><span>SEE THE BOOK →</span></div></a>
-</div>
-<h3 class="subcat" id="dogs">Dogs</h3>
-<div class="samples">
-<a class="sample" href="/books/alone-at-home/"><img class="coverimg" src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="96" height="144"><div><h3>Alone at Home</h3><p>A gentle, force-free plan for apartment dogs who can't be left alone.</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/home-with-a-puppy/"><img class="coverimg" src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="96" height="144"><div><h3>Home with a Puppy</h3><p>A week-by-week plan for the first 12 weeks, covering potty training, biting, crate and socialization</p><span>SEE THE BOOK →</span></div></a>
-</div>
 </section>
 <section id="free">
 <div class="label">FREE PRINTABLES</div>
@@ -353,7 +369,13 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 <a class="btn" href="mailto:devid@casascripta.com">DEVID@CASASCRIPTA.COM</a>
 </section>
 </div>
-<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/" style="color:inherit">For creators</a> · <a href="/printables/" style="color:inherit">Printables</a> · <a href="/free/" style="color:inherit">Free printables</a> · <a href="/blog/" style="color:inherit">Blog</a> · <a href="/privacy/" style="color:inherit">Privacy</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<!-- site-footer:start -->
+<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/more-guides/">More guides</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HT4LCHM6" rel="noopener">Amazon</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<style>
+/* shared footer (partials/footer.html) */
+footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
+</style>
+<!-- site-footer:end -->
 <script>
 /* homepage choose-first printable signup: a card button selects that printable, reveals the inline form naming it, and sets fields[checklist]; nothing is sent until the form is submitted. */
 (function(){var cards=document.querySelectorAll(".fcard[data-hp-value]"),box=document.getElementById("hp-form"),h=document.getElementById("hp-checklist"),nm=document.getElementById("hp-name"),em=document.getElementById("hp-email"),sb=document.getElementById("hp-submit"),f=document.getElementById("hp-gate");if(!cards.length||!box||!h||!nm||!em||!f)return;

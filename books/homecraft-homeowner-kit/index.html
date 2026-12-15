@@ -95,6 +95,20 @@ footer a{color:var(--stone);display:inline-block;min-height:24px;line-height:24p
   .buy-repeat .buy-row{justify-content:flex-start}
   .buy-repeat .buy-cta{align-items:flex-start}
 }
+/* look-inside gallery slot (Wave 2 style, same as the book pages); images from Freyja */
+.look-inside{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.look-inside button{appearance:none;border:0;padding:0;background:var(--paper);cursor:zoom-in;display:block;width:100%}
+.look-inside img{width:100%;height:auto;display:block;border:1px solid var(--line);box-shadow:4px 6px 14px rgba(0,0,0,.12)}
+.look-inside figcaption{font-size:13px;color:var(--ink);margin:8px 0 0;line-height:1.35}
+.look-inside button:focus-visible,.li-close:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+dialog.li-dialog{margin:auto;border:1px solid var(--line);padding:0;background:var(--paper);color:var(--ink);max-width:calc(100vw - 32px);max-height:calc(100vh - 32px);box-shadow:0 18px 50px rgba(26,28,27,.25)}
+dialog.li-dialog::backdrop{background:rgba(26,28,27,.55)}
+.li-dialog .li-box{position:relative;padding:48px 16px 16px}
+.li-dialog img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 98px);margin:0 auto;object-fit:contain;background:var(--paper)}
+.li-dialog .li-close{position:absolute;top:4px;right:6px;width:40px;height:40px;border:0;background:transparent;color:var(--stone);font-size:28px;line-height:1;cursor:pointer;font-family:inherit}
+.li-dialog .li-close:hover{color:var(--ink)}
+#look-inside:not(:has(img)){display:none}
+@media(max-width:720px){.look-inside{grid-template-columns:1fr 1fr;gap:12px}}
 </style>
 <script type="application/ld+json">
 {
@@ -158,7 +172,37 @@ footer a{color:var(--stone);display:inline-block;min-height:24px;line-height:24p
 </head>
 <body>
 <div class="wrap">
-<nav><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><div class="links"><a href="/">Home</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="/#about">About</a></div></nav>
+<!-- site-header:start -->
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">House &amp; Garden</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="/for-creators/">For creators</a></div></nav>
+<style>
+/* shared header (partials/header.html): one menu on every page, compact toggle menu on phones */
+nav.site-nav{position:relative}
+nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
+nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;padding:8px 12px;min-height:40px;cursor:pointer}
+nav.site-nav .nav-toggle[hidden]{display:none}
+nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
+nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{content:"";position:absolute;left:0}
+nav.site-nav .nav-bars:before{top:-6px}
+nav.site-nav .nav-bars:after{top:6px}
+nav.site-nav .nav-toggle:focus-visible,nav.site-nav .links a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+@media(max-width:860px){
+nav.site-nav{flex-wrap:nowrap;gap:12px;padding:14px 0}
+nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
+nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FBF8F2);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(26,28,27,.12);padding:6px 0;flex-direction:column;gap:0}
+nav.site-nav.is-open .links{display:flex}
+nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
+}
+</style>
+<script>
+(function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
+b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
+document.addEventListener("click",function(e){if(n.classList.contains("is-open")&&!n.contains(e.target))set(false)});
+if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(q.matches)set(false)};q.addEventListener?q.addEventListener("change",f):q.addListener(f)}})();
+</script>
+<!-- site-header:end -->
 
 <div class="hero-kit">
   <img class="cover" src="/images/books/homecraft-homeowner-kit.webp" alt="The Homecraft Homeowner Kit: covers of The Homeowner's Year, Home Emergency Playbook and The Renovation Playbook" width="1280" height="720">
@@ -177,11 +221,21 @@ footer a{color:var(--stone);display:inline-block;min-height:24px;line-height:24p
       <a class="btn buy-btn" href="https://devideg.gumroad.com/l/geymor" target="_blank" rel="noopener">BUY THE KIT</a>
     </div>
   </div>
-  <p class="buy-refund">Instant download · <span class="nw">30-day money-back guarantee</span></p>
+  <p class="buy-refund">Instant download · <span class="nw">30-day refund</span></p>
   <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
 </div>
   </div>
 </div>
+
+<section class="block" id="look-inside">
+  <h2>Look inside</h2>
+  <div class="look-inside">
+    <figure><button type="button" data-full="/images/look-inside/homecraft-homeowner-kit/kit-look-inside-01-homeowners-year.webp"><img src="/images/look-inside/homecraft-homeowner-kit/kit-look-inside-01-homeowners-year.webp" sizes="(max-width: 720px) 45vw, 219px" width="1600" height="1000" loading="lazy" decoding="async" alt="The Homeowner's Year look-inside p01 spring fridge checklist; The Homeowner's Year look-inside p12 spring walkthrough"></button></figure>
+    <figure><button type="button" data-full="/images/look-inside/homecraft-homeowner-kit/kit-look-inside-02-home-emergency-playbook.webp"><img src="/images/look-inside/homecraft-homeowner-kit/kit-look-inside-02-home-emergency-playbook.webp" sizes="(max-width: 720px) 45vw, 219px" width="1600" height="1000" loading="lazy" decoding="async" alt="Home Emergency Playbook Fill-In Sheets Letter p2; Home Emergency Playbook Fill-In Sheets Letter p4"></button></figure>
+    <figure><button type="button" data-full="/images/look-inside/homecraft-homeowner-kit/kit-look-inside-03-renovation-playbook.webp"><img src="/images/look-inside/homecraft-homeowner-kit/kit-look-inside-03-renovation-playbook.webp" sizes="(max-width: 720px) 45vw, 219px" width="1600" height="1000" loading="lazy" decoding="async" alt="Renovation Playbook 5 Sheets Letter p2; Renovation Playbook 5 Sheets Letter p7"></button></figure>
+    <figure><button type="button" data-full="/images/look-inside/homecraft-homeowner-kit/kit-look-inside-04-kit-three-books.webp"><img src="/images/look-inside/homecraft-homeowner-kit/kit-look-inside-04-kit-three-books.webp" sizes="(max-width: 720px) 45vw, 219px" width="1600" height="1000" loading="lazy" decoding="async" alt="The Homeowner's Year look-inside p49 DIY vs licensed pro; Home Emergency Playbook Fill-In Sheets Letter p9; Renovation Playbook 5 Sheets Letter p3 (landscape)"></button></figure>
+  </div>
+</section>
 
 <section class="block" id="inside">
   <h2>What's in the kit</h2>
@@ -228,7 +282,7 @@ footer a{color:var(--stone);display:inline-block;min-height:24px;line-height:24p
       <a class="btn buy-btn" href="https://devideg.gumroad.com/l/geymor" target="_blank" rel="noopener">BUY THE KIT</a>
     </div>
   </div>
-  <p class="buy-refund">Instant download · <span class="nw">30-day money-back guarantee</span></p>
+  <p class="buy-refund">Instant download · <span class="nw">30-day refund</span></p>
   <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
 </div>
 
@@ -238,8 +292,21 @@ footer a{color:var(--stone);display:inline-block;min-height:24px;line-height:24p
 </section>
 
 </div>
-<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<!-- site-footer:start -->
+<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/more-guides/">More guides</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HT4LCHM6" rel="noopener">Amazon</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<style>
+/* shared footer (partials/footer.html) */
+footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
+</style>
+<!-- site-footer:end -->
 <!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->
 <script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");document.body.appendChild(s)})</script>
+<dialog class="li-dialog" id="li-dialog" aria-label="Look inside"><div class="li-box"><button type="button" class="li-close" aria-label="Close">×</button><img id="li-img" alt="" width="1280" height="720"></div></dialog>
+<script>
+(function(){var d=document.getElementById("li-dialog"),im=document.getElementById("li-img");if(!d||!im||!d.showModal)return;
+Array.prototype.forEach.call(document.querySelectorAll(".look-inside button"),function(b){b.addEventListener("click",function(){var t=b.querySelector("img");im.src=b.getAttribute("data-full");im.alt=t.alt;d.showModal()})});
+d.querySelector(".li-close").addEventListener("click",function(){d.close()});
+d.addEventListener("click",function(e){if(e.target===d)d.close()});})();
+</script>
 </body>
 </html>

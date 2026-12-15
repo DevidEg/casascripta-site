@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refunds | Casa Scripta</title>
+<meta property="og:title" content="Refunds | Casa Scripta">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://casascripta.com/refunds/">
+<meta property="og:image" content="https://casascripta.com/images/og/casascripta-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://casascripta.com/refunds/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;src:url("/fonts/inter.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant-italic.woff2") format("woff2");font-weight:500 600;font-style:italic;font-display:swap}
+:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--maroon:#5A1A1E;--maroon-dark:#461215;--stone:#565550;--line:#DDD5C6;--card:#FBF8F2}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.cinzel{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.18em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.seal{width:40px;height:40px;display:block}
+.brand b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:14px;letter-spacing:.2em}
+nav .links a{color:var(--stone);text-decoration:none;font-size:14px;margin-left:24px;letter-spacing:.04em}
+nav .links a:hover,nav .links a[aria-current="page"]{color:var(--green)}
+.label{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin-bottom:16px}
+.label:before{content:"";display:inline-block;width:28px;height:1px;background:var(--brass);vertical-align:middle;margin-right:12px}
+.intro{padding:64px 0 24px}
+.intro h1{font-size:clamp(38px,5.5vw,56px);margin-bottom:20px}
+.lead{max-width:660px;font-size:19px;color:#2c2e2d}
+.intro .note{max-width:660px;color:var(--stone);font-size:15.5px;margin-top:16px}
+.intro .note a{color:var(--green);text-decoration-color:var(--brass);text-underline-offset:3px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(32px,4.2vw,44px);margin-bottom:32px}
+.btn{display:inline-block;background:#5A1A1E;color:var(--paper);padding:13px 22px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.2em;transition:background .2s;box-shadow:inset 0 0 0 1px #A8834A, inset 0 0 0 4px #5A1A1E, inset 0 0 0 5px rgba(168,131,74,.6)}
+.btn:hover{background:#461215}
+.btn.ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1px var(--green);margin-left:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--brass);transform:translateY(-2px)}
+.card img{width:100%;height:auto;display:block;background:#EFE8DA}
+.card .body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:26px;margin-bottom:8px}
+.meta{font-family:"Cormorant Garamond",Georgia,serif;font-size:11px;letter-spacing:.18em;color:var(--green);margin-bottom:10px}
+.price{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:28px;color:var(--ink);margin-bottom:8px}
+.card p{color:var(--stone);font-size:15.5px;margin-bottom:18px;flex:1}
+.card .btns{display:flex;flex-wrap:wrap;gap:10px}
+.fine{padding:0 0 80px;color:var(--stone);font-size:14px;max-width:700px}
+.fine a{color:var(--green)}
+footer{padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--stone);font-size:13px}
+footer .cinzel{font-size:12px;color:var(--ink);display:block;margin-bottom:6px;font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.18em}
+footer a{color:var(--stone)}footer a{display:inline-block;min-height:24px;line-height:24px}
+@media(max-width:720px){
+  nav{flex-wrap:wrap;gap:12px}
+  nav .links{display:flex;flex-wrap:wrap;gap:8px 0}
+  nav .links a{margin-left:0;margin-right:18px}
+  .intro{padding:48px 0 12px}
+  section{padding:56px 0}
+  .label:before{display:none}
+  .grid{grid-template-columns:1fr;gap:22px}
+  .btn.ghost{margin-left:0}
+  .card .btns .btn{text-align:center}
+}
+.policy{padding:0 0 80px;max-width:700px}
+.policy .updated{color:var(--stone);font-size:15px;margin-bottom:28px}
+.policy h2{font-size:26px;margin:28px 0 6px}
+.policy p{color:#2c2e2d}
+.policy a{color:var(--green);text-decoration-color:var(--brass);text-underline-offset:3px}
+
+/* more-guides: book cards moved unchanged from the homepage */
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin-top:12px}
+.sample{display:flex;gap:24px;align-items:center;background:#FBF8F2;border:1px solid var(--line);padding:26px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.sample:hover{border-color:var(--brass);transform:translateY(-2px)}
+.coverimg{flex:none;width:96px;height:144px;object-fit:cover;display:block;box-shadow:6px 8px 18px rgba(0,0,0,.18)}
+.sample h3{font-size:24px;text-wrap:balance}
+.sample>div{min-width:0}
+.subcat{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:26px;color:var(--green);margin:40px 0 16px}
+.sample p{color:var(--stone);font-size:15px;margin:4px 0 12px}
+.sample span{font-family:"Cormorant Garamond",Georgia,serif;font-size:11px;letter-spacing:.2em;color:var(--green)}
+.guides{padding:8px 0 80px}
+@media(max-width:480px){.sample{gap:16px;padding:18px}.coverimg{width:80px;height:120px}.sample h3{font-size:21px}}
+.policy p+p{margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<!-- site-header:start -->
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">House &amp; Garden</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="/for-creators/">For creators</a></div></nav>
+<style>
+/* shared header (partials/header.html): one menu on every page, compact toggle menu on phones */
+nav.site-nav{position:relative}
+nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
+nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;padding:8px 12px;min-height:40px;cursor:pointer}
+nav.site-nav .nav-toggle[hidden]{display:none}
+nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
+nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{content:"";position:absolute;left:0}
+nav.site-nav .nav-bars:before{top:-6px}
+nav.site-nav .nav-bars:after{top:6px}
+nav.site-nav .nav-toggle:focus-visible,nav.site-nav .links a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+@media(max-width:860px){
+nav.site-nav{flex-wrap:nowrap;gap:12px;padding:14px 0}
+nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
+nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FBF8F2);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(26,28,27,.12);padding:6px 0;flex-direction:column;gap:0}
+nav.site-nav.is-open .links{display:flex}
+nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
+}
+</style>
+<script>
+(function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
+b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
+document.addEventListener("click",function(e){if(n.classList.contains("is-open")&&!n.contains(e.target))set(false)});
+if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(q.matches)set(false)};q.addEventListener?q.addEventListener("change",f):q.addListener(f)}})();
+</script>
+<!-- site-header:end -->
+
+<header class="intro">
+<h1>Refunds</h1>
+</header>
+<main class="policy">
+<p>If this kit didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
+<p>Our guides use the same terms: if this guide didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
+<p>The same 30-day refund covers our printable packs: Home Records Pack; Cleaning, Declutter and Moving Pack; Renovation and Project Planner Pack; Garden and Kitchen Pack. If this pack didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
+<p>Every Casa Scripta book and kit is an instant download.</p>
+</main>
+</div>
+<!-- site-footer:start -->
+<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/more-guides/">More guides</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HT4LCHM6" rel="noopener">Amazon</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<style>
+/* shared footer (partials/footer.html) */
+footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
+</style>
+<!-- site-footer:end -->
+<!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->
+<script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");document.body.appendChild(s)})</script>
+</body>
+</html>
