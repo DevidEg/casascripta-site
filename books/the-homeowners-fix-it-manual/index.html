@@ -191,22 +191,73 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
   },
   "bookFormat": "https://schema.org/EBook",
   "inLanguage": "en",
-  "offers": {
-    "@type": "Offer",
-    "price": "21.99",
-    "priceCurrency": "USD",
-    "availability": "https://schema.org/InStock",
-    "url": "https://devideg.gumroad.com/l/ylisnz",
-    "shippingDetails": {
-      "@type": "OfferShippingDetails",
-      "shippingRate": {
-        "@type": "MonetaryAmount",
-        "value": "0",
-        "currency": "USD"
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "21.99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://devideg.gumroad.com/l/ylisnz",
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "0",
+          "currency": "USD"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": [
+            "US",
+            "GB",
+            "CA",
+            "AU",
+            "NZ",
+            "IE",
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "NO",
+            "DK",
+            "CH",
+            "AT",
+            "BE",
+            "FI",
+            "PT",
+            "PL",
+            "JP",
+            "SG",
+            "KR",
+            "HK",
+            "MX",
+            "BR",
+            "IN",
+            "ZA"
+          ]
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 0,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 0,
+            "unitCode": "DAY"
+          }
+        }
       },
-      "shippingDestination": {
-        "@type": "DefinedRegion",
-        "addressCountry": [
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "description": "If this guide didn't help, email devid@casascripta.com within 30 days of purchase for a full refund.",
+        "applicableCountry": [
           "US",
           "GB",
           "CA",
@@ -235,65 +286,94 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
           "BR",
           "IN",
           "ZA"
-        ]
-      },
-      "deliveryTime": {
-        "@type": "ShippingDeliveryTime",
-        "handlingTime": {
-          "@type": "QuantitativeValue",
-          "minValue": 0,
-          "maxValue": 0,
-          "unitCode": "DAY"
-        },
-        "transitTime": {
-          "@type": "QuantitativeValue",
-          "minValue": 0,
-          "maxValue": 0,
-          "unitCode": "DAY"
-        }
+        ],
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 30,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "refundType": "https://schema.org/FullRefund",
+        "merchantReturnLink": "https://casascripta.com/books/the-homeowners-fix-it-manual/#faq"
       }
     },
-    "hasMerchantReturnPolicy": {
-      "@type": "MerchantReturnPolicy",
-      "description": "If this guide didn't help, email devid@casascripta.com within 30 days of purchase for a full refund.",
-      "applicableCountry": [
-        "US",
-        "GB",
-        "CA",
-        "AU",
-        "NZ",
-        "IE",
-        "DE",
-        "FR",
-        "IT",
-        "ES",
-        "NL",
-        "SE",
-        "NO",
-        "DK",
-        "CH",
-        "AT",
-        "BE",
-        "FI",
-        "PT",
-        "PL",
-        "JP",
-        "SG",
-        "KR",
-        "HK",
-        "MX",
-        "BR",
-        "IN",
-        "ZA"
-      ],
-      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-      "merchantReturnDays": 30,
-      "returnMethod": "https://schema.org/ReturnByMail",
-      "returnFees": "https://schema.org/FreeReturn",
-      "refundType": "https://schema.org/FullRefund",
-      "merchantReturnLink": "https://casascripta.com/books/the-homeowners-fix-it-manual/#faq"
+    {
+      "@type": "Offer",
+      "price": "21.99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.amazon.com/dp/B0HWXXQSTJ",
+      "itemOffered": {
+        "@type": "Book",
+        "bookFormat": "https://schema.org/Paperback"
+      }
+    },
+    {
+      "@type": "Offer",
+      "price": "9.99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.amazon.com/dp/B0HWX7TRWL",
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "0",
+          "currency": "USD"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": [
+            "US",
+            "GB",
+            "CA",
+            "AU",
+            "NZ",
+            "IE",
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "NO",
+            "DK",
+            "CH",
+            "AT",
+            "BE",
+            "FI",
+            "PT",
+            "PL",
+            "JP",
+            "SG",
+            "KR",
+            "HK",
+            "MX",
+            "BR",
+            "IN",
+            "ZA"
+          ]
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 0,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 0,
+            "unitCode": "DAY"
+          }
+        }
+      },
+      "itemOffered": {
+        "@type": "Book",
+        "bookFormat": "https://schema.org/EBook"
+      }
     }
-  },
+  ],
   "brand": {
     "@type": "Brand",
     "name": "Casa Scripta"
@@ -580,8 +660,8 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <section class="block" id="formats">
   <h2>Other formats</h2>
   <p>
-    <span class="btn ghost" aria-disabled="true">Paperback: arriving shortly on Amazon</span>
-    <span class="btn ghost" aria-disabled="true">Kindle: arriving shortly on Amazon</span>
+    <a class="btn ghost" href="https://www.amazon.com/dp/B0HWXXQSTJ" target="_blank" rel="noopener">PAPERBACK ON AMAZON</a>
+    <a class="btn ghost" href="https://www.amazon.com/dp/B0HWX7TRWL" target="_blank" rel="noopener">KINDLE ON AMAZON</a>
   </p>
 </section>
 
