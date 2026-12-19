@@ -23,6 +23,7 @@ Site: https://casascripta.com/
 ## Free checklists
 
 - [Free printables](https://casascripta.com/free/): Free printable checklists from Casa Scripta.
+- [Your Home's Yearly Maintenance Plan: Free 4-Season Tool](https://casascripta.com/tools/maintenance-plan/): Build a free 4-season home maintenance plan for your climate, home type and age, with the right months for where you live. Print it and tick tasks off.
 - [Home Shutoff & Emergency Contacts Card](https://casascripta.com/free/#home-emergency-playbook): A free 1-page printable (US Letter and A4) for labelled shutoffs and emergency contacts, from Home Emergency Playbook.
 - [1-Page 3-Bid Contractor Comparison Card](https://casascripta.com/free/#the-renovation-playbook): A free 1-page printable (US Letter and A4) with eight questions for every bidder, allowance and exclusion red flags, and a 3-bid scorecard, from The Renovation Playbook.
 
