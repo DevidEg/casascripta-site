@@ -44,6 +44,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 [hidden]{display:none!important}
 
 .mp-hero{padding:56px 0 10px;max-width:820px}
+.jan-banner{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brass);padding:14px 20px;margin:0 0 26px}
+.jan-banner-head{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:22px;line-height:1.25;color:var(--green);margin:0 0 4px}
+.jan-banner-sub{font-size:15px;line-height:1.6;color:#2c2e2d;margin:0}
 h1{font-size:clamp(38px,5.5vw,56px);line-height:1.08;margin-bottom:22px}
 .mp-intro{font-size:18px;margin:0 0 10px}
 .mp-small{font-size:14.5px;color:var(--stone);margin:0}
@@ -118,6 +121,8 @@ footer a{color:var(--stone)}footer a{display:inline-block;min-height:24px;line-h
 @media(max-width:640px){
 .wrap{padding:0 18px}
 .mp-hero{padding-top:36px}
+.jan-banner{padding:12px 16px;margin-bottom:20px}
+.jan-banner-head{font-size:20px}
 .mp-q .mp-opts{grid-template-columns:1fr}
 .mp-opt{min-height:48px}
 .mp-season{padding:16px 16px 6px}
@@ -137,6 +142,7 @@ nav.site-nav,.site-nav,footer,.mp-inputs,.mp-controls,.mp-actions,.ckbox,.gpriv,
 .mp-print-head span{font-family:"Cormorant Garamond",Georgia,serif;font-size:15pt;letter-spacing:.18em;color:#000}
 h1{font-size:22pt;margin:0 0 4px;color:#000}
 .mp-intro,.mp-small{display:none}
+.jan-banner{display:none!important}
 .mp-layout{display:block;margin:0}
 .mp-results h2{display:none}
 .mp-summary{display:none}
@@ -220,6 +226,12 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="mp-print-head" aria-hidden="true"><img src="/brand/seal.svg" alt="" width="34" height="34"><span>CASA SCRIPTA</span></div>
 
 <header class="mp-hero">
+<!-- jan-banner:start (January 2027 banner, Option A; remove after 31 Jan 2027) -->
+<div class="jan-banner">
+<p class="jan-banner-head">Start 2027 with a yearly plan for your home, built in a few quick taps.</p>
+<p class="jan-banner-sub">Four quick questions give you a printable 4-season plan matched to your hemisphere, home type and home age. Free, no sign-up needed.</p>
+</div>
+<!-- jan-banner:end -->
 <h1>Your Home's Yearly Maintenance Plan</h1>
 <p class="mp-intro">Answer four quick questions and get a free 4-season maintenance plan for your home, with the right months for where you live. Each season lists 5 to 8 plain-English tasks drawn from our Homecraft home maintenance guides. Print your plan and tick tasks off as you go.</p>
 <p class="mp-small">Free, no sign-up needed. Your answers stay in your browser.</p>
@@ -315,7 +327,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="mp-print-foot" aria-hidden="true">casascripta.com/tools/maintenance-plan/ · Casa Scripta</div>
 
 <!-- site-footer:start -->
-<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/more-guides/">More guides</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HT4LCHM6" rel="noopener">Amazon</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/more-guides/">More guides</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HT4LCHM6" rel="noopener">Amazon</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
 <style>
 /* shared footer (partials/footer.html) */
 footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
