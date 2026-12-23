@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+/* Old links to the baby and dog free checklists (moved to /more-guides/) are sent there before the page renders, keeping the query string and the card anchor. */
+(function(){var m={"safe-sleep-checklist":"safe-sleep-checklist","safe-sleep":"safe-sleep-checklist","ck-t-safe-sleep":"safe-sleep-checklist","calmer-nights":"calmer-nights","ck-t-calmer-nights":"calmer-nights","vet-first-red-flags":"vet-first-red-flags","vet-first":"vet-first-red-flags","ck-t-vet-first":"vet-first-red-flags","home-alone-calmer":"home-alone-calmer","home-alone":"home-alone-calmer","ck-t-home-alone":"home-alone-calmer"};
+function go(){var h=location.hash.slice(1),q=location.search,i=h.indexOf("?");
+if(i>-1){var extra=h.slice(i+1);h=h.slice(0,i);if(extra)q=q?q+"&"+extra:"?"+extra}
+try{h=decodeURIComponent(h)}catch(e){}
+if(!Object.prototype.hasOwnProperty.call(m,h))return;
+location.replace("/more-guides/"+q+"#"+m[h])}
+go();addEventListener("hashchange",go)})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Printable Home Maintenance Checklists | Casa Scripta</title>
 <meta name="description" content="Get free printable PDF checklists for seasonal home maintenance, main water shutoffs, emergency contacts, small home repairs, and contractor bids.">
@@ -209,46 +219,9 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </div>
 </article>
 
-<article class="card" id="safe-sleep-checklist" role="radio" aria-labelledby="ck-t-safe-sleep" tabindex="0" aria-checked="false" data-ck-value="safe-sleep" data-ck-file="Safe Sleep Checklist">
-<img src="/images/printables/gn-safe-sleep-checklist.webp" alt="Cover of the Safe Sleep Checklist, with a preview of the one-page checklist" width="1000" height="750">
-<div class="body">
-<h3 id="ck-t-safe-sleep">Safe Sleep Checklist</h3>
-<div class="meta">1 page · A4 &amp; US Letter · From Gentler Nights</div>
-<div class="price">Free</div>
-<p>The core safe-sleep rules, for every sleep, day and night, until age 1.</p>
-</div>
-</article>
-<article class="card" id="calmer-nights" role="radio" aria-labelledby="ck-t-calmer-nights" tabindex="0" aria-checked="false" data-ck-value="calmer-nights" data-ck-file="Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist">
-<img src="/images/printables/calmer-nights-start-tonight-checklist.webp" alt="Cover of the Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist, with a preview of the checklist page" width="1000" height="750" loading="lazy">
-<div class="body">
-<h3 id="ck-t-calmer-nights">Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist</h3>
-<div class="meta">2 pages · US Letter · Gentle steps, no cry-it-out</div>
-<div class="price">Free</div>
-<p>For parents of babies from about 4 months.</p>
-</div>
-</article>
-<article class="card" id="vet-first-red-flags" role="radio" aria-labelledby="ck-t-vet-first" tabindex="0" aria-checked="false" data-ck-value="vet-first" data-ck-file="Vet-First Red Flags Checklist">
-<img src="/images/printables/aah-vet-first-red-flags-checklist.webp" alt="Cover of the Vet-First Red Flags Checklist, with a preview of the checklist page" width="1000" height="750">
-<div class="body">
-<h3 id="ck-t-vet-first">Vet-First Red Flags Checklist</h3>
-<div class="meta">2 pages · A4 &amp; US Letter · From Alone at Home, Dog Edition</div>
-<div class="price">Free</div>
-<p>What to check with your vet before any separation-anxiety training plan.</p>
-</div>
-</article>
-<article class="card" id="home-alone-calmer" role="radio" aria-labelledby="ck-t-home-alone" tabindex="0" aria-checked="false" data-ck-value="home-alone" data-ck-file="Home Alone, Calmer: A Start-Tonight Checklist">
-<img src="/images/printables/home-alone-calmer-start-tonight-checklist.webp" alt="Cover of the Home Alone, Calmer: A Start-Tonight Checklist, with a preview of the checklist page" width="1000" height="750" loading="lazy">
-<div class="body">
-<h3 id="ck-t-home-alone">Home Alone, Calmer: A Start-Tonight Checklist</h3>
-<div class="meta">2 pages · US Letter · A calmer starting point, not a deadline</div>
-<div class="price">Free</div>
-<p>For owners whose dog struggles when left alone.</p>
-</div>
-</article>
-
 </div>
 
-<p class="fine">These printables are general information only, not medical or veterinary advice. Talk to your pediatrician or your vet about your own situation.</p>
+<p class="fine">These printables are general information only. They don't replace a licensed tradesperson, and in an emergency call your local emergency number first.</p>
 
 <div class="ckbox gatebox" id="get">
 <p class="ckp">Enter your email address to get the free checklist.</p><!-- SAGA:free-line-above-box (Saga drafted "Enter your email address to get the file you picked."; not in Devid's words, not built) -->

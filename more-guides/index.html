@@ -111,6 +111,21 @@ footer a{color:var(--stone)}footer a{display:inline-block;min-height:24px;line-h
 .card[aria-checked="true"]:before{border:6px solid #1F3D33;background:#fff}
 .card[aria-checked]:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
 .card[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
+/* free baby and dog printables moved from /free/: form, privacy link and needed-selection styles carried over unchanged */
+/* ckbox */.ckbox{margin:28px 0 30px;padding:26px 28px;background:#FBF8F2;border:1px solid #DDD5C6;max-width:620px}.ckbox .cklabel{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin:0 0 8px}.ckbox .ckh{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.15;margin:0 0 8px;color:#1A1C1B}.ckbox .ckp{margin:0 0 16px;color:#565550;font-size:15px;line-height:1.6}.ckbox form{display:flex;gap:10px;flex-wrap:wrap;margin:0}.ckbox .cksr{position:absolute;left:-9999px}.ckbox input{flex:1;min-width:220px;padding:12px 14px;border:1px solid #6B6A64;background:#fff;font:inherit;font-size:15px;color:#1A1C1B}.ckbox button{border:0;cursor:pointer;display:inline-block;background:#5A1A1E;color:#F4F0E8;padding:13px 22px;border-radius:2px;font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.2em;box-shadow:inset 0 0 0 1px #A8834A,inset 0 0 0 4px #5A1A1E,inset 0 0 0 5px rgba(168,131,74,.6)}.ckbox button:hover{background:#461215}.cards .card{cursor:pointer}
+.gatebox{margin:48px auto 0;max-width:560px;text-align:center}
+.gatebox form{flex-direction:column;align-items:stretch;gap:0}
+.gatebox input{width:100%;min-width:0;flex:none}
+.gatebox+.gpriv{display:table;font-size:13px;color:var(--stone);text-decoration-color:var(--brass);text-underline-offset:3px;margin:12px auto 0}
+.gatebox+.gpriv:hover{color:var(--green)}
+#free-printables+p.fine{margin-top:22px}
+#free-printables .card[id]{scroll-margin-top:16px}
+.gatebox button{font-size:18px;letter-spacing:.08em;padding:19px 22px;white-space:nowrap}
+.gatebox .gsmall{margin:12px 0 0;color:var(--stone);font-size:12.5px;line-height:1.6}
+.ckbox button:focus-visible,.gpriv:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+@media(max-width:720px){.gatebox{padding:22px 18px}}
+.ck-need .card[aria-checked]{border-color:#A8834A;box-shadow:inset 0 0 0 1px #A8834A}
+#gate-btn{white-space:normal}
 </style>
 </head>
 <body>
@@ -190,7 +205,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="meta">1 page · A4 &amp; US Letter</div>
 <div class="price">Free</div>
 <p>Every sleep, day and night, until age 1.</p>
-<a class="btn" href="/free/#safe-sleep-checklist" data-slug="gn-safe-sleep-checklist">FREE DOWNLOAD</a><!-- SAGA:printables-button (A "GET IT BY EMAIL" / B "FREE BY EMAIL"; Devid decides) -->
+<a class="btn" href="#safe-sleep-checklist" data-slug="gn-safe-sleep-checklist">FREE DOWNLOAD</a><!-- SAGA:printables-button (A "GET IT BY EMAIL" / B "FREE BY EMAIL"; Devid decides) -->
 </div>
 </article>
 <article class="card" id="gumroad-gn-printable-sleep-kit" role="radio" aria-checked="false" tabindex="0">
@@ -233,7 +248,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="meta">2 pages · A4 &amp; US Letter</div>
 <div class="price">Free</div>
 <p>Check this before any training plan.</p>
-<a class="btn" href="/free/#vet-first-red-flags" data-slug="aah-vet-first-red-flags-checklist">FREE DOWNLOAD</a><!-- SAGA:printables-button (A "GET IT BY EMAIL" / B "FREE BY EMAIL"; Devid decides) -->
+<a class="btn" href="#vet-first-red-flags" data-slug="aah-vet-first-red-flags-checklist">FREE DOWNLOAD</a><!-- SAGA:printables-button (A "GET IT BY EMAIL" / B "FREE BY EMAIL"; Devid decides) -->
 </div>
 </article>
 <article class="card featured" id="gumroad-aah-printable-training-kit" role="radio" aria-checked="false" tabindex="0">
@@ -250,6 +265,62 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
 </section>
 
+<section class="moved-printables cards" id="free-printables">
+<h2>Free printables</h2>
+<p class="pick-hint">Pick a printable: tap the circle on one card, then enter your email below to get it.</p>
+<div class="grid" role="radiogroup" aria-label="Which free printable would you like?">
+<article class="card" id="safe-sleep-checklist" role="radio" aria-labelledby="ck-t-safe-sleep" tabindex="0" aria-checked="false" data-ck-value="safe-sleep" data-ck-file="Safe Sleep Checklist">
+<img src="/images/printables/gn-safe-sleep-checklist.webp" alt="Cover of the Safe Sleep Checklist, with a preview of the one-page checklist" width="1000" height="750">
+<div class="body">
+<h3 id="ck-t-safe-sleep">Safe Sleep Checklist</h3>
+<div class="meta">1 page · A4 &amp; US Letter · From Gentler Nights</div>
+<div class="price">Free</div>
+<p>The core safe-sleep rules, for every sleep, day and night, until age 1.</p>
+</div>
+</article>
+<article class="card" id="calmer-nights" role="radio" aria-labelledby="ck-t-calmer-nights" tabindex="0" aria-checked="false" data-ck-value="calmer-nights" data-ck-file="Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist">
+<img src="/images/printables/calmer-nights-start-tonight-checklist.webp" alt="Cover of the Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist, with a preview of the checklist page" width="1000" height="750" loading="lazy">
+<div class="body">
+<h3 id="ck-t-calmer-nights">Calmer Nights, No Cry-It-Out: A Start-Tonight Checklist</h3>
+<div class="meta">2 pages · US Letter · Gentle steps, no cry-it-out</div>
+<div class="price">Free</div>
+<p>For parents of babies from about 4 months.</p>
+</div>
+</article>
+<article class="card" id="vet-first-red-flags" role="radio" aria-labelledby="ck-t-vet-first" tabindex="0" aria-checked="false" data-ck-value="vet-first" data-ck-file="Vet-First Red Flags Checklist">
+<img src="/images/printables/aah-vet-first-red-flags-checklist.webp" alt="Cover of the Vet-First Red Flags Checklist, with a preview of the checklist page" width="1000" height="750">
+<div class="body">
+<h3 id="ck-t-vet-first">Vet-First Red Flags Checklist</h3>
+<div class="meta">2 pages · A4 &amp; US Letter · From Alone at Home, Dog Edition</div>
+<div class="price">Free</div>
+<p>What to check with your vet before any separation-anxiety training plan.</p>
+</div>
+</article>
+<article class="card" id="home-alone-calmer" role="radio" aria-labelledby="ck-t-home-alone" tabindex="0" aria-checked="false" data-ck-value="home-alone" data-ck-file="Home Alone, Calmer: A Start-Tonight Checklist">
+<img src="/images/printables/home-alone-calmer-start-tonight-checklist.webp" alt="Cover of the Home Alone, Calmer: A Start-Tonight Checklist, with a preview of the checklist page" width="1000" height="750" loading="lazy">
+<div class="body">
+<h3 id="ck-t-home-alone">Home Alone, Calmer: A Start-Tonight Checklist</h3>
+<div class="meta">2 pages · US Letter · A calmer starting point, not a deadline</div>
+<div class="price">Free</div>
+<p>For owners whose dog struggles when left alone.</p>
+</div>
+</article>
+</div>
+
+<div class="ckbox gatebox" id="get">
+<p class="ckp">Enter your email address to get the free checklist.</p><!-- SAGA:free-line-above-box (Saga drafted "Enter your email address to get the file you picked."; not in Devid's words, not built) -->
+<!-- Kit form 10224865: hidden field fields[checklist] is set by selecting a card above (safe-sleep / vet-first / home-alone / calmer-nights / homeowners-year / home-emergency-playbook / the-renovation-playbook / book9-walls / book9-plumbing); a card click only selects, the form sends on submit. Value "homeowners-year" delivers the 6 printable checklists and the tracker in one email. Value "home-emergency-playbook" is the checklist custom-field Huginn must match in Kit automation 2298382 for the Home Shutoff & Emergency Contacts Card (Letter + A4). Value "the-renovation-playbook" is the checklist custom-field for the 1-Page 3-Bid Contractor Comparison Card (Letter + A4, /free/f-20908ee67773/3-bid-contractor-comparison-card-Letter.pdf and -A4.pdf); PENDING (Huginn): dedicated Book 8 Kit branch/sequence with the evergreen subject. Value "shutoff-sheet" is the checklist custom-field for the Main Shutoff &amp; Home Emergency Quick-Reference Sheet (Letter + A4, /free/f-20908ee67773/main-shutoff-home-emergency-quick-reference-sheet-Letter.pdf and -A4.pdf); PENDING (Huginn): Kit branch in sequence 2981583 for value "shutoff-sheet". -->
+<form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
+<label class="cksr" for="ck-email-free">Email address</label>
+<input id="ck-email-free" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
+<input type="hidden" name="fields[checklist]" id="ck-checklist" value="">
+<button type="submit" id="gate-btn">Email me the checklist</button><!-- SAGA:button-unselected (text shown before a file is picked) -->
+<p class="gsmall">We'll email you a confirmation link. Once you confirm, your selected file arrives by email. You'll also receive <span id="ck-promise">occasional tips and new Casa Scripta guides</span>; unsubscribe any time.</p>
+</form>
+</div>
+<a class="gpriv" href="/privacy/">Privacy</a>
+</section>
+
 <p class="fine">These printables are general information only, not medical or veterinary advice. Talk to your pediatrician or your vet about your own situation.</p>
 </main>
 </div>
@@ -260,11 +331,28 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
 </style>
 <!-- site-footer:end -->
+<script>
+/* ckselect (Devid 22:14): a card or option click only selects the file and names it on the button; nothing is sent until the form is submitted with an email address and a selected file. */
+(function(){var f=document.getElementById("gate"),h=document.getElementById("ck-checklist"),b=document.getElementById("gate-btn");if(!f||!h||!b)return;
+var o=document.querySelectorAll("[data-ck-value]"),base=b.textContent,each=function(fn){Array.prototype.forEach.call(o,fn)};
+var pr=document.getElementById("ck-promise"),prBase=pr?pr.textContent:"";
+function sel(v){var n="",custom="",promise="";h.value=v;each(function(x){var on=x.getAttribute("data-ck-value")===v;x.setAttribute("aria-checked",on?"true":"false");if(on){n=x.getAttribute("data-ck-file");custom=x.getAttribute("data-ck-button")||"";promise=x.getAttribute("data-ck-promise")||""}});b.textContent=v?(custom||("Email me the "+n+".")):base;if(pr)pr.textContent=promise||prBase;var g=document.querySelector(".ck-need");if(g)g.classList.remove("ck-need")}
+each(function(x){x.addEventListener("click",function(){sel(x.getAttribute("data-ck-value"))});if(x.tagName!=="BUTTON")x.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "||e.key==="Spacebar"){e.preventDefault();x.click()}})});
+each(function(x,i){x.addEventListener("keydown",function(e){var k=e.key,d=(k==="ArrowRight"||k==="ArrowDown")?1:(k==="ArrowLeft"||k==="ArrowUp")?-1:0;if(!d)return;e.preventDefault();var n=o[(i+d+o.length)%o.length];n.focus();n.click()})});
+f.addEventListener("submit",function(e){if(!h.value){e.preventDefault();var g=document.querySelector(".ckopts")||document.querySelector(".cards .grid");if(g)g.classList.add("ck-need");if(o[0])o[0].focus()}});
+if(o.length===1)sel(o[0].getAttribute("data-ck-value"));
+function fromHash(){var a=location.hash.slice(1);if(a)each(function(x){if((" "+(x.getAttribute("data-ck-anchor")||x.id)+" ").indexOf(" "+a+" ")>-1)sel(x.getAttribute("data-ck-value"))})}
+fromHash();addEventListener("hashchange",fromHash);})();
+</script>
+<script>
+(function(){var g=document.getElementById("get"),e=document.getElementById("ck-email-free");if(!g||!e)return;
+Array.prototype.forEach.call(document.querySelectorAll("#free-printables .card"),function(c){c.addEventListener("click",function(ev){if(!ev.detail)return;/* keyboard select keeps focus on the card */g.scrollIntoView({behavior:"smooth",block:"center"});try{e.focus({preventScroll:true})}catch(x){e.focus()}})});})();
+</script>
 <!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->
 <script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");document.body.appendChild(s)})</script>
 <script>
 /* printables pick circles: clicking a card (or Enter/Space on it) selects it; the card's own button still opens its download or checkout. */
-(function(){var o=document.querySelectorAll('.card[aria-checked]');if(!o.length)return;
+(function(){var o=document.querySelectorAll('.card[aria-checked]:not([data-ck-value])');if(!o.length)return;
 function sel(c){Array.prototype.forEach.call(o,function(x){x.setAttribute('aria-checked',x===c?'true':'false')})}
 Array.prototype.forEach.call(o,function(c){c.addEventListener('click',function(){sel(c)});c.addEventListener('keydown',function(e){if(e.target!==c)return;if(e.key==='Enter'||e.key===' '||e.key==='Spacebar'){e.preventDefault();sel(c)}})});})();
 </script>
