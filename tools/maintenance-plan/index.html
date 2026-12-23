@@ -2,6 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="strict-origin">
+<script>
+/* Visitor counter for the plan tool. The tool writes the visitor's answers into the page address, so this keeps only the source keys (ref, src, source, campaign, utm_*) from the address as it was when the page opened, and sends the fixed page path. */
+(function(){try{
+var keep=[];try{new URLSearchParams(location.search).forEach(function(v,k){var n=k.toLowerCase();if(n==="ref"||n==="src"||n==="source"||n==="campaign"||n.indexOf("utm_")===0)keep.push(encodeURIComponent(k)+"="+encodeURIComponent(v))})}catch(e){}
+var safeQ=keep.length?"?"+keep.join("&"):"";
+function stripOwn(r){try{if(!r)return r;var u=new URL(r,location.href);if(u.hostname==="casascripta.com"||/\.casascripta\.com$/.test(u.hostname)||u.origin===location.origin)return u.origin+u.pathname}catch(e){}return r}
+function send(){try{var g=window.goatcounter;if(!g||typeof g.count!=="function"||typeof g.get_data!=="function")return;
+var orig=g.get_data;g.get_data=function(vars){var d=orig.call(g,vars);d.q=safeQ;d.p="/tools/maintenance-plan/";d.r=stripOwn(d.r);return d};
+g.count()}catch(e){}}
+addEventListener("load",function(){try{var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");s.setAttribute("data-goatcounter-settings",'{"no_onload":true}');s.onload=send;s.onerror=function(){};document.body.appendChild(s)}catch(e){}});
+}catch(e){}})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your Home's Yearly Maintenance Plan: Free 4-Season Tool</title>
 <meta name="description" content="Build a free 4-season home maintenance plan for your climate, home type and age, with the right months for where you live. Print it and tick tasks off.">
