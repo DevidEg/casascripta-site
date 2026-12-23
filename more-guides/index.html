@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>More guides | Casa Scripta</title>
-<meta property="og:title" content="More guides | Casa Scripta">
+<title>More guides and printables | Casa Scripta</title>
+<meta property="og:title" content="More guides and printables | Casa Scripta">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://casascripta.com/more-guides/">
 <meta property="og:image" content="https://casascripta.com/images/og/casascripta-og.png">
@@ -86,6 +86,31 @@ footer a{color:var(--stone)}footer a{display:inline-block;min-height:24px;line-h
 .sample span{font-family:"Cormorant Garamond",Georgia,serif;font-size:11px;letter-spacing:.2em;color:var(--green)}
 .guides{padding:8px 0 80px}
 @media(max-width:480px){.sample{gap:16px;padding:18px}.coverimg{width:80px;height:120px}.sample h3{font-size:21px}}
+
+/* moved printables from /printables/: card rules carried over unchanged */
+.buy-note{margin:6px 0 0;font-size:14px;line-height:1.5;letter-spacing:0;color:var(--stone);max-width:700px}
+.moved-printables .price{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-weight:700;font-size:28px;letter-spacing:0;font-variant-numeric:lining-nums tabular-nums;color:var(--green)}
+.moved-printables .card .btn{align-self:flex-start;padding:13px 22px;font-size:12px}
+.card.featured{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.card.featured .body{padding:28px 32px;justify-content:center}
+.moved-printables{padding:40px 0 0;border-top:0}
+.moved-printables h2{font-size:clamp(26px,3.2vw,32px);margin-bottom:24px}
+@media(max-width:720px){
+  .card.featured{grid-template-columns:1fr}
+  .card.featured .body{padding:22px 24px 26px}
+  .moved-printables .card .btn{width:100%;text-align:center}
+  .moved-printables h2 .rest{display:block}
+}
+/* book card titles: balanced line breaks, slightly smaller on phones */
+.sample h3,.card h3{text-wrap:balance}
+@media(max-width:480px){.card h3{font-size:23px}}
+/* pick circles, same as /printables/ and /free/ */
+.pick-hint{max-width:700px;margin:28px 0 18px;color:var(--ink);font-size:16px}
+.card[aria-checked]{position:relative;cursor:pointer}
+.card[aria-checked]:before{content:"";position:absolute;left:18px;top:18px;margin:0;width:22px;height:22px;z-index:1;border:1px solid #6B6A64;border-radius:50%;background:#fff;box-sizing:border-box}
+.card[aria-checked="true"]:before{border:6px solid #1F3D33;background:#fff}
+.card[aria-checked]:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
+.card[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
 </style>
 </head>
 <body>
@@ -124,7 +149,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <header class="intro">
 <h1>More guides</h1>
-<p class="lead">These guides are still for sale.</p>
+<p class="lead">These guides are still for sale. Their printables are below.</p>
 </header>
 <main class="guides">
 <h3 class="subcat" id="baby">Baby &amp; child</h3>
@@ -133,11 +158,99 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <a class="sample" href="/books/tucked-in/"><img class="coverimg" src="/images/books/tucked-in-final.webp" alt="Cover of Tucked In" width="96" height="144"><div><h3>Tucked In</h3><p>A calm plan for bedtime battles, night waking and early rising, ages 18 months to 4</p><span>SEE THE BOOK →</span></div></a>
 <a class="sample" href="/books/peace-at-the-table/"><img class="coverimg" src="/images/books/peace-at-the-table-final.webp" alt="Cover of Peace at the Table" width="96" height="144"><div><h3>Peace at the Table</h3><p>A no-pressure plan for picky eating and food refusal, ages 1 to 5</p><span>SEE THE BOOK →</span></div></a>
 </div>
+<p class="pick-hint">Pick a printable: tap the circle on one card, then use the button on that card to get it.</p>
+<section class="moved-printables" id="gentler-nights">
+<div class="label">GENTLER NIGHTS</div>
+<h2>Gentler Nights · <span class="rest">Baby Sleep</span></h2>
+<div class="grid">
+<article class="card" id="gumroad-gn-14-night-gentle-sleep-tracker" role="radio" aria-checked="false" tabindex="0">
+<img src="/images/printables/gn-14-night-gentle-sleep-tracker.webp" alt="Cover of the 14-Night Gentle Sleep Tracker, with a preview of the first page" width="1000" height="750">
+<div class="body">
+<h3>14-Night Gentle Sleep&nbsp;Tracker</h3>
+<div class="meta">10 pages · A4 &amp; US Letter</div>
+<div class="price">US$5.49</div>
+<p>Track 14 calm nights, then see what changed.</p>
+<a class="btn" href="https://devideg.gumroad.com/l/qmdnpi" data-slug="gn-14-night-gentle-sleep-tracker">BUY ON GUMROAD</a>
+</div>
+</article>
+<article class="card" id="gumroad-gn-3-day-sleep-diary-partner-plan" role="radio" aria-checked="false" tabindex="0">
+<img src="/images/printables/gn-3-day-sleep-diary-partner-plan.webp" alt="Cover of the 3-Day Sleep Diary and Partner Plan, with a preview of the diary page" width="1000" height="750">
+<div class="body">
+<h3>3-Day Sleep Diary &amp; Partner&nbsp;Plan</h3>
+<div class="meta">6 pages · A4 &amp; US Letter</div>
+<div class="price">US$4.49</div>
+<p>A clear before picture, and a plan you both agree on.</p>
+<a class="btn" href="https://devideg.gumroad.com/l/uyobihe" data-slug="gn-3-day-sleep-diary-partner-plan">BUY ON GUMROAD</a>
+</div>
+</article>
+<article class="card" id="gumroad-gn-safe-sleep-checklist" role="radio" aria-checked="false" tabindex="0">
+<img src="/images/printables/gn-safe-sleep-checklist.webp" alt="Cover of the Safe Sleep Checklist, with a preview of the one-page checklist" width="1000" height="750">
+<div class="body">
+<h3>Safe Sleep Checklist</h3>
+<div class="meta">1 page · A4 &amp; US Letter</div>
+<div class="price">Free</div>
+<p>Every sleep, day and night, until age 1.</p>
+<a class="btn" href="/free/#safe-sleep-checklist" data-slug="gn-safe-sleep-checklist">FREE DOWNLOAD</a><!-- SAGA:printables-button (A "GET IT BY EMAIL" / B "FREE BY EMAIL"; Devid decides) -->
+</div>
+</article>
+<article class="card" id="gumroad-gn-printable-sleep-kit" role="radio" aria-checked="false" tabindex="0">
+<img src="/images/printables/gn-printable-sleep-kit.webp" alt="Cover of the Gentler Nights Printable Sleep Kit, with a preview of the kit contents page" width="1000" height="750">
+<div class="body">
+<h3>Gentler Nights Printable Sleep&nbsp;Kit</h3>
+<div class="meta">18 pages · A4 &amp; US Letter</div>
+<div class="price">US$9.49</div>
+<p>Set up, track and review 14 calm nights.</p>
+<a class="btn" href="https://devideg.gumroad.com/l/jhphin" data-slug="gn-printable-sleep-kit">BUY ON GUMROAD</a>
+</div>
+</article>
+</div>
+<p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
+</section>
+
 <h3 class="subcat" id="dogs">Dogs</h3>
 <div class="samples">
 <a class="sample" href="/books/alone-at-home/"><img class="coverimg" src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="96" height="144"><div><h3>Alone at Home</h3><p>A gentle, force-free plan for apartment dogs who can't be left alone.</p><span>SEE THE BOOK →</span></div></a>
 <a class="sample" href="/books/home-with-a-puppy/"><img class="coverimg" src="/images/books/home-with-a-puppy-final.webp" alt="Cover of Home with a Puppy" width="96" height="144"><div><h3>Home with a Puppy</h3><p>A week-by-week plan for the first 12 weeks, covering potty training, biting, crate and socialization</p><span>SEE THE BOOK →</span></div></a>
 </div>
+<section class="moved-printables" id="alone-at-home">
+<div class="label">ALONE AT HOME</div>
+<h2>Alone at Home · <span class="rest">Dog Separation Anxiety</span></h2>
+<div class="grid">
+<article class="card" id="gumroad-aah-week-one-separation-training-planner" role="radio" aria-checked="false" tabindex="0">
+<img src="/images/printables/aah-week-one-separation-training-planner.webp" alt="Cover of the Week-One Separation Training Planner, with a preview of the five-step plan" width="1000" height="750">
+<div class="body">
+<h3>Week-One Separation Training&nbsp;Planner</h3>
+<div class="meta">8 pages · A4 &amp; US Letter</div>
+<div class="price">US$5.49</div>
+<p>Cover every absence. Log every small step.</p>
+<a class="btn" href="https://devideg.gumroad.com/l/uwgnsv" data-slug="aah-week-one-separation-training-planner">BUY ON GUMROAD</a>
+</div>
+</article>
+<article class="card" id="gumroad-aah-vet-first-red-flags-checklist" role="radio" aria-checked="false" tabindex="0">
+<img src="/images/printables/aah-vet-first-red-flags-checklist.webp" alt="Cover of the Vet-First Red Flags Checklist, with a preview of the checklist page" width="1000" height="750">
+<div class="body">
+<h3>Vet-First Red&nbsp;Flags Checklist</h3>
+<div class="meta">2 pages · A4 &amp; US Letter</div>
+<div class="price">Free</div>
+<p>Check this before any training plan.</p>
+<a class="btn" href="/free/#vet-first-red-flags" data-slug="aah-vet-first-red-flags-checklist">FREE DOWNLOAD</a><!-- SAGA:printables-button (A "GET IT BY EMAIL" / B "FREE BY EMAIL"; Devid decides) -->
+</div>
+</article>
+<article class="card featured" id="gumroad-aah-printable-training-kit" role="radio" aria-checked="false" tabindex="0">
+<img src="/images/printables/aah-printable-training-kit.webp" alt="Cover of the Alone at Home Printable Training Kit, with a preview of the kit contents page" width="1000" height="750">
+<div class="body">
+<h3>Alone at Home Printable Training&nbsp;Kit</h3>
+<div class="meta">11 pages · A4 &amp; US Letter</div>
+<div class="price">US$6.49</div>
+<p>Gentle, force-free, one small step at a time.</p>
+<a class="btn" href="https://devideg.gumroad.com/l/zxlfel" data-slug="aah-printable-training-kit">BUY ON GUMROAD</a>
+</div>
+</article>
+</div>
+<p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
+</section>
+
+<p class="fine">These printables are general information only, not medical or veterinary advice. Talk to your pediatrician or your vet about your own situation.</p>
 </main>
 </div>
 <!-- site-footer:start -->
@@ -149,5 +262,11 @@ footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;pad
 <!-- site-footer:end -->
 <!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->
 <script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");document.body.appendChild(s)})</script>
+<script>
+/* printables pick circles: clicking a card (or Enter/Space on it) selects it; the card's own button still opens its download or checkout. */
+(function(){var o=document.querySelectorAll('.card[aria-checked]');if(!o.length)return;
+function sel(c){Array.prototype.forEach.call(o,function(x){x.setAttribute('aria-checked',x===c?'true':'false')})}
+Array.prototype.forEach.call(o,function(c){c.addEventListener('click',function(){sel(c)});c.addEventListener('keydown',function(e){if(e.target!==c)return;if(e.key==='Enter'||e.key===' '||e.key==='Spacebar'){e.preventDefault();sel(c)}})});})();
+</script>
 </body>
 </html>
