@@ -339,5 +339,22 @@ Array.prototype.forEach.call(document.querySelectorAll("#free-printables .card")
 function sel(c){Array.prototype.forEach.call(o,function(x){x.setAttribute('aria-checked',x===c?'true':'false')})}
 Array.prototype.forEach.call(o,function(c){c.addEventListener('click',function(){sel(c)});c.addEventListener('keydown',function(e){if(e.target!==c)return;if(e.key==='Enter'||e.key===' '||e.key==='Spacebar'){e.preventDefault();sel(c)}})});})();
 </script>
+<script>
+/* card jump (site fixes round 2): with a #anchor in the address, the browser lines the target up before the web fonts arrive, so on phones the target can end up too high. Line it up again once the fonts are ready and the page has loaded, unless the visitor has already scrolled, touched, used the wheel or pressed a key. Later in-page #links are handled the same way, once their scroll has finished. */
+(function(){var used=false,run=0;
+["wheel","touchstart","touchmove","keydown","pointerdown"].forEach(function(t){addEventListener(t,function(){used=true},{passive:true,capture:true})});
+function target(){var h=location.hash.slice(1),i=h.indexOf("?");if(i>-1)h=h.slice(0,i);try{h=decodeURIComponent(h)}catch(e){}if(!h)return null;var el=document.getElementById(h);if(!el){try{el=document.querySelector('[name="'+CSS.escape(h)+'"]')}catch(e){}}return el}
+function fix(){if(used)return;var el=target();if(!el)return;
+var m=parseFloat(getComputedStyle(el).scrollMarginTop)||0,max=document.documentElement.scrollHeight-innerHeight;
+var want=Math.max(0,Math.min(max,scrollY+el.getBoundingClientRect().top-m));
+if(Math.abs(want-scrollY)<1)return;
+var r=document.documentElement,prev=r.style.scrollBehavior;r.style.scrollBehavior="auto";scrollTo(0,want);r.style.scrollBehavior=prev}
+function settled(fn){var last=-1,same=0;(function t(){if(scrollY===last){if(++same>=3)return fn()}else{same=0;last=scrollY}requestAnimationFrame(t)})()}
+function start(){var n=++run;var ready=document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve();
+ready.then(function(){if(n!==run)return;var go=function(){settled(function(){if(n===run)fix()})};if(document.readyState==="complete")go();else addEventListener("load",go,{once:true})})}
+if(location.hash)start();
+addEventListener("hashchange",function(){used=false;start()});
+})();
+</script>
 </body>
 </html>
