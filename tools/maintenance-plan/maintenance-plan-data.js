@@ -1766,7 +1766,7 @@ window.MP_DATA = {
    "season": "winter",
    "group": "context",
    "priority": 35,
-   "title": "Close out the year with your home records",
+   "title": "Update your home records",
    "description": "Gather the year's receipts, warranties and service reports, and record each job with its date. Note the age of the water heater, heating and cooling system and roof, so anything near the end of its typical life goes on your plan list.",
    "time_estimate": "1 hour",
    "applies_to": {
