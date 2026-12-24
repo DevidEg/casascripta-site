@@ -105,15 +105,19 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 .ckbox .ckopts{display:flex;flex-wrap:wrap;gap:10px;flex-basis:100%;width:100%;margin:0 0 6px}
 .ckbox .ckopt{appearance:none;cursor:pointer;background:#fff;border:1px solid #DDD5C6;box-shadow:none;color:#1A1C1B;padding:11px 14px 11px 38px;position:relative;text-align:left;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;letter-spacing:0;line-height:1.25;border-radius:2px}
 .ckbox .ckopt:hover{background:#fff;border-color:#A8834A}
-.ckopt:before,.card[aria-checked]:before{content:"";position:absolute;left:13px;top:50%;width:14px;height:14px;margin-top:-8px;border:1px solid #6B6A64;border-radius:50%;background:#fff;box-sizing:border-box}
+.ckopt:before,.card:has(> [aria-checked]):before{content:"";position:absolute;left:13px;top:50%;width:14px;height:14px;margin-top:-8px;border:1px solid #6B6A64;border-radius:50%;background:#fff;box-sizing:border-box}
 .ckbox .ckopt[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 1px #1F3D33;background:#F1F4F2}
-.ckopt[aria-checked="true"]:before,.card[aria-checked="true"]:before{border:4px solid #1F3D33;background:#fff}
-.ckbox .ckopt:focus-visible,.card[aria-checked]:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
-.ck-need .ckopt,.ck-need .card[aria-checked]{border-color:#A8834A;box-shadow:inset 0 0 0 1px #A8834A}
-.card[aria-checked]{position:relative;cursor:pointer}
-.card[aria-checked]:before{top:18px;left:18px;margin:0;width:22px;height:22px;z-index:1}
-.card[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
-.card[aria-checked="true"]:before{border-width:6px}
+.ckopt[aria-checked="true"]:before,.card:has(> [aria-checked="true"]):before{border:4px solid #1F3D33;background:#fff}
+.ckbox .ckopt:focus-visible,.card:has(> [aria-checked]:focus-visible){outline:2px solid #A8834A;outline-offset:3px}
+.ck-need .ckopt,.ck-need .card:has(> [aria-checked]){border-color:#A8834A;box-shadow:inset 0 0 0 1px #A8834A}
+.card:has(> [aria-checked]){position:relative;cursor:pointer}
+.card:has(> [aria-checked]):before{top:18px;left:18px;margin:0;width:22px;height:22px;z-index:1}
+.card:has(> [aria-checked="true"]){border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
+.card:has(> [aria-checked="true"]):before{border-width:6px}
+/* "Get this by email" on each card: the link sits under the card's radio part, inside the same card frame */
+.card>.cardpick{display:flex;flex-direction:column;flex:1}
+.card>.card-email{align-self:flex-start;margin:-10px 24px 26px}
+.card>.card-email:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
 #gate-btn{white-space:normal}
 /* book card titles: balanced line breaks, slightly smaller on phones */
 .sample h3,.bundle h3,.book h3,.card h3{text-wrap:balance}
@@ -162,7 +166,8 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <section class="cards">
 <p class="pick-hint">Pick a printable: tap the circle on one card, then enter your email below to get it.</p>
 <div class="grid" role="radiogroup" aria-label="Which free printable would you like?">
-<article class="card" id="homeowners-year" role="radio" aria-labelledby="ck-t-homeowners-year" tabindex="0" aria-checked="false" data-ck-value="homeowners-year" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="6 printable checklists + Excel tracker (.xlsx)" data-ck-anchor="homeowners-year homeowners-year-tracker">
+<div class="card" id="homeowners-year">
+<article class="cardpick" role="radio" aria-labelledby="ck-t-homeowners-year" tabindex="0" aria-checked="false" data-ck-value="homeowners-year" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="6 printable checklists + Excel tracker (.xlsx)" data-ck-anchor="homeowners-year homeowners-year-tracker">
 <!-- PREVIEW: card image is a technical stand-in (page 1 of the checklists PDF on paper); Freyja to supply the designed 1000x750 card image. One-line description left out: no approved text yet. -->
 <img src="/images/printables/hy-printable-checklists.webp" alt="Preview of the first page of The Homeowner's Year: Printable Home Binder &amp; Fridge Checklists" width="1000" height="750" fetchpriority="high">
 <div class="body">
@@ -173,7 +178,10 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p>The checklists you are searching for.</p>
 </div>
 </article>
-<article class="card" id="home-emergency-playbook" role="radio" aria-labelledby="ck-t-home-emergency-playbook" tabindex="0" aria-checked="false" data-ck-value="home-emergency-playbook" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="Home Shutoff &amp; Emergency Contacts Card" data-ck-anchor="home-emergency-playbook">
+<a class="btn ghost card-email" href="#get" aria-label="Get this by email: 6 printable checklists + Excel tracker (.xlsx)">Get this by email</a>
+</div>
+<div class="card" id="home-emergency-playbook">
+<article class="cardpick" role="radio" aria-labelledby="ck-t-home-emergency-playbook" tabindex="0" aria-checked="false" data-ck-value="home-emergency-playbook" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="Home Shutoff &amp; Emergency Contacts Card" data-ck-anchor="home-emergency-playbook">
 <img src="/images/printables/hep-home-shutoff-emergency-contacts-card.webp" alt="Preview of the Home Shutoff &amp; Emergency Contacts Card" width="1000" height="750" loading="lazy">
 <div class="body">
 <h3 id="ck-t-home-emergency-playbook">Home Shutoff &amp; Emergency Contacts Card</h3>
@@ -182,7 +190,10 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p>This card is a free 1-page printable from Casa Scripta.</p>
 </div>
 </article>
-<article class="card" id="shutoff-sheet" role="radio" aria-labelledby="ck-t-shutoff-sheet" tabindex="0" aria-checked="false" data-ck-value="shutoff-sheet" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="Main Shutoff &amp; Home Emergency Quick-Reference Sheet" data-ck-anchor="shutoff-sheet">
+<a class="btn ghost card-email" href="#get" aria-label="Get this by email: Home Shutoff &amp; Emergency Contacts Card">Get this by email</a>
+</div>
+<div class="card" id="shutoff-sheet">
+<article class="cardpick" role="radio" aria-labelledby="ck-t-shutoff-sheet" tabindex="0" aria-checked="false" data-ck-value="shutoff-sheet" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="Main Shutoff &amp; Home Emergency Quick-Reference Sheet" data-ck-anchor="shutoff-sheet">
 <img src="/images/printables/main-shutoff-home-emergency-quick-reference-sheet.webp" alt="Preview of the Main Shutoff &amp; Home Emergency Quick-Reference Sheet" width="1000" height="750" loading="lazy">
 <div class="body">
 <h3 id="ck-t-shutoff-sheet">Main Shutoff &amp; Home Emergency Quick-Reference Sheet</h3>
@@ -191,7 +202,10 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p>One blank page in US Letter and A4 for your main water shutoff, gas shutoff, electrical panel and main breaker, emergency contacts, insurance policy numbers and local utility numbers. Fill it in once and keep it on the fridge.</p>
 </div>
 </article>
-<article class="card" id="book9-walls" role="radio" aria-labelledby="ck-t-book9-walls" tabindex="0" aria-checked="false" data-ck-value="book9-walls" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="Door Sticking? Wall Cracked? Window Drafty?" data-ck-button="Email me the free checklist." data-ck-anchor="book9-walls">
+<a class="btn ghost card-email" href="#get" aria-label="Get this by email: Main Shutoff &amp; Home Emergency Quick-Reference Sheet">Get this by email</a>
+</div>
+<div class="card" id="book9-walls">
+<article class="cardpick" role="radio" aria-labelledby="ck-t-book9-walls" tabindex="0" aria-checked="false" data-ck-value="book9-walls" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="Door Sticking? Wall Cracked? Window Drafty?" data-ck-button="Email me the free checklist." data-ck-anchor="book9-walls">
 <img src="/images/printables/book9-walls-checklist.webp" alt="Cover of the Door Sticking? Wall Cracked? Window Drafty?, with a preview of the one-page checklist" width="1000" height="750" loading="lazy">
 <div class="body">
 <h3 id="ck-t-book9-walls">Door Sticking? Wall Cracked? Window Drafty?</h3>
@@ -200,7 +214,10 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p>Eight small fixes you can check and do yourself, and when to stop and call a pro.</p>
 </div>
 </article>
-<article class="card" id="book9-plumbing" role="radio" aria-labelledby="ck-t-book9-plumbing" tabindex="0" aria-checked="false" data-ck-value="book9-plumbing" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="Toilet Running? Tap Dripping? Drain Slow?" data-ck-button="Email me the free checklist." data-ck-anchor="book9-plumbing">
+<a class="btn ghost card-email" href="#get" aria-label="Get this by email: Door Sticking? Wall Cracked? Window Drafty?">Get this by email</a>
+</div>
+<div class="card" id="book9-plumbing">
+<article class="cardpick" role="radio" aria-labelledby="ck-t-book9-plumbing" tabindex="0" aria-checked="false" data-ck-value="book9-plumbing" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="Toilet Running? Tap Dripping? Drain Slow?" data-ck-button="Email me the free checklist." data-ck-anchor="book9-plumbing">
 <img src="/images/printables/book9-plumbing-checklist.webp" alt="Cover of the Toilet Running? Tap Dripping? Drain Slow?, with a preview of the one-page checklist" width="1000" height="750" loading="lazy">
 <div class="body">
 <h3 id="ck-t-book9-plumbing">Toilet Running? Tap Dripping? Drain Slow?</h3>
@@ -209,7 +226,10 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p>Eight small fixes you can check and do yourself, and when to stop and call a pro.</p>
 </div>
 </article>
-<article class="card" id="the-renovation-playbook" role="radio" aria-labelledby="ck-t-the-renovation-playbook" tabindex="0" aria-checked="false" data-ck-value="the-renovation-playbook" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="3-Bid Contractor Comparison Card" data-ck-anchor="the-renovation-playbook">
+<a class="btn ghost card-email" href="#get" aria-label="Get this by email: Toilet Running? Tap Dripping? Drain Slow?">Get this by email</a>
+</div>
+<div class="card" id="the-renovation-playbook">
+<article class="cardpick" role="radio" aria-labelledby="ck-t-the-renovation-playbook" tabindex="0" aria-checked="false" data-ck-value="the-renovation-playbook" data-ck-promise="occasional Homecraft tips and new homeowner guides" data-ck-file="3-Bid Contractor Comparison Card" data-ck-anchor="the-renovation-playbook">
 <img src="/images/printables/trp-3-bid-contractor-comparison-card.webp" alt="Preview of the 1-Page 3-Bid Contractor Comparison Card" width="1000" height="750" loading="lazy">
 <div class="body">
 <h3 id="ck-t-the-renovation-playbook">1-Page 3-Bid Contractor Comparison Card</h3>
@@ -218,6 +238,8 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p>Eight questions to ask every bidder, the allowance and exclusion red flags, and a 3-bid scorecard, on one printable page.</p>
 </div>
 </article>
+<a class="btn ghost card-email" href="#get" aria-label="Get this by email: 1-Page 3-Bid Contractor Comparison Card">Get this by email</a>
+</div>
 
 </div>
 
@@ -264,7 +286,17 @@ var a=location.hash.slice(1);if(a)each(function(x){if((" "+(x.getAttribute("data
 </script>
 <script>
 (function(){var g=document.getElementById("get"),e=document.getElementById("ck-email-free");if(!g||!e)return;
-Array.prototype.forEach.call(document.querySelectorAll(".cards .card"),function(c){c.addEventListener("click",function(ev){if(!ev.detail)return;/* keyboard select keeps focus on the card */g.scrollIntoView({behavior:"smooth",block:"center"});try{e.focus({preventScroll:true})}catch(x){e.focus()}})});})();
+Array.prototype.forEach.call(document.querySelectorAll(".cards .cardpick"),function(c){c.addEventListener("click",function(ev){if(!ev.detail)return;/* keyboard select keeps focus on the card */g.scrollIntoView({behavior:"smooth",block:"center"});try{e.focus({preventScroll:true})}catch(x){e.focus()}})});})();
+</script>
+<script>
+/* "Get this by email" on a card: selects that card's sheet through the card's own click (same path as choosing the card: hidden field, send button text, aria-checked), then goes to #get with its top in view and puts focus on the email field. Space activates the link too. Without JavaScript the link just jumps to #get. */
+(function(){var g=document.getElementById("get"),e=document.getElementById("ck-email-free");if(!g||!e)return;
+function go(a){var c=a.parentNode.querySelector("[data-ck-value]");if(c)c.click();
+var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+g.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});try{e.focus({preventScroll:true})}catch(x){e.focus()}}
+Array.prototype.forEach.call(document.querySelectorAll(".card-email"),function(a){
+a.addEventListener("click",function(ev){ev.preventDefault();go(a)});
+a.addEventListener("keydown",function(ev){if(ev.key===" "||ev.key==="Spacebar"){ev.preventDefault();go(a)}});});})();
 </script>
 <!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->
 <script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://casascripta.goatcounter.com/count");document.body.appendChild(s)})</script>
