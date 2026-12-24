@@ -120,6 +120,7 @@ footer a{color:var(--stone)}footer a{display:inline-block;min-height:24px;line-h
 .gatebox+.gpriv:hover{color:var(--green)}
 #free-printables+p.fine{margin-top:22px}
 #free-printables .card[id]{scroll-margin-top:16px}
+#free-printables .card>span[id]{display:block;scroll-margin-top:16px}
 .gatebox button{font-size:18px;letter-spacing:.08em;padding:19px 22px;white-space:nowrap}
 .gatebox .gsmall{margin:12px 0 0;color:var(--stone);font-size:12.5px;line-height:1.6}
 .ckbox button:focus-visible,.gpriv:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
@@ -198,17 +199,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <a class="btn" href="https://devideg.gumroad.com/l/uyobihe" data-slug="gn-3-day-sleep-diary-partner-plan">BUY ON GUMROAD</a>
 </div>
 </article>
-<article class="card" id="gumroad-gn-safe-sleep-checklist" role="radio" aria-checked="false" tabindex="0">
-<img src="/images/printables/gn-safe-sleep-checklist.webp" alt="Cover of the Safe Sleep Checklist, with a preview of the one-page checklist" width="1000" height="750">
-<div class="body">
-<h3>Safe Sleep Checklist</h3>
-<div class="meta">1 page · A4 &amp; US Letter</div>
-<div class="price">Free</div>
-<p>Every sleep, day and night, until age 1.</p>
-<a class="btn" href="#safe-sleep-checklist" data-slug="gn-safe-sleep-checklist">FREE DOWNLOAD</a><!-- SAGA:printables-button (A "GET IT BY EMAIL" / B "FREE BY EMAIL"; Devid decides) -->
-</div>
-</article>
-<article class="card" id="gumroad-gn-printable-sleep-kit" role="radio" aria-checked="false" tabindex="0">
+<article class="card featured" id="gumroad-gn-printable-sleep-kit" role="radio" aria-checked="false" tabindex="0">
 <img src="/images/printables/gn-printable-sleep-kit.webp" alt="Cover of the Gentler Nights Printable Sleep Kit, with a preview of the kit contents page" width="1000" height="750">
 <div class="body">
 <h3>Gentler Nights Printable Sleep&nbsp;Kit</h3>
@@ -231,7 +222,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="label">ALONE AT HOME</div>
 <h2>Alone at Home · <span class="rest">Dog Separation Anxiety</span></h2>
 <div class="grid">
-<article class="card" id="gumroad-aah-week-one-separation-training-planner" role="radio" aria-checked="false" tabindex="0">
+<article class="card featured" id="gumroad-aah-week-one-separation-training-planner" role="radio" aria-checked="false" tabindex="0">
 <img src="/images/printables/aah-week-one-separation-training-planner.webp" alt="Cover of the Week-One Separation Training Planner, with a preview of the five-step plan" width="1000" height="750">
 <div class="body">
 <h3>Week-One Separation Training&nbsp;Planner</h3>
@@ -239,16 +230,6 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="price">US$5.49</div>
 <p>Cover every absence. Log every small step.</p>
 <a class="btn" href="https://devideg.gumroad.com/l/uwgnsv" data-slug="aah-week-one-separation-training-planner">BUY ON GUMROAD</a>
-</div>
-</article>
-<article class="card" id="gumroad-aah-vet-first-red-flags-checklist" role="radio" aria-checked="false" tabindex="0">
-<img src="/images/printables/aah-vet-first-red-flags-checklist.webp" alt="Cover of the Vet-First Red Flags Checklist, with a preview of the checklist page" width="1000" height="750">
-<div class="body">
-<h3>Vet-First Red&nbsp;Flags Checklist</h3>
-<div class="meta">2 pages · A4 &amp; US Letter</div>
-<div class="price">Free</div>
-<p>Check this before any training plan.</p>
-<a class="btn" href="#vet-first-red-flags" data-slug="aah-vet-first-red-flags-checklist">FREE DOWNLOAD</a><!-- SAGA:printables-button (A "GET IT BY EMAIL" / B "FREE BY EMAIL"; Devid decides) -->
 </div>
 </article>
 <article class="card featured" id="gumroad-aah-printable-training-kit" role="radio" aria-checked="false" tabindex="0">
@@ -269,7 +250,8 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <h2>Free printables</h2>
 <p class="pick-hint">Pick a printable: tap the circle on one card, then enter your email below to get it.</p>
 <div class="grid" role="radiogroup" aria-label="Which free printable would you like?">
-<article class="card" id="safe-sleep-checklist" role="radio" aria-labelledby="ck-t-safe-sleep" tabindex="0" aria-checked="false" data-ck-value="safe-sleep" data-ck-file="Safe Sleep Checklist">
+<article class="card" id="safe-sleep-checklist" role="radio" aria-labelledby="ck-t-safe-sleep" tabindex="0" aria-checked="false" data-ck-value="safe-sleep" data-ck-anchor="safe-sleep-checklist gumroad-gn-safe-sleep-checklist" data-ck-file="Safe Sleep Checklist">
+<span id="gumroad-gn-safe-sleep-checklist"></span>
 <img src="/images/printables/gn-safe-sleep-checklist.webp" alt="Cover of the Safe Sleep Checklist, with a preview of the one-page checklist" width="1000" height="750">
 <div class="body">
 <h3 id="ck-t-safe-sleep">Safe Sleep Checklist</h3>
@@ -287,7 +269,8 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p>For parents of babies from about 4 months.</p>
 </div>
 </article>
-<article class="card" id="vet-first-red-flags" role="radio" aria-labelledby="ck-t-vet-first" tabindex="0" aria-checked="false" data-ck-value="vet-first" data-ck-file="Vet-First Red Flags Checklist">
+<article class="card" id="vet-first-red-flags" role="radio" aria-labelledby="ck-t-vet-first" tabindex="0" aria-checked="false" data-ck-value="vet-first" data-ck-anchor="vet-first-red-flags gumroad-aah-vet-first-red-flags-checklist" data-ck-file="Vet-First Red Flags Checklist">
+<span id="gumroad-aah-vet-first-red-flags-checklist"></span>
 <img src="/images/printables/aah-vet-first-red-flags-checklist.webp" alt="Cover of the Vet-First Red Flags Checklist, with a preview of the checklist page" width="1000" height="750">
 <div class="body">
 <h3 id="ck-t-vet-first">Vet-First Red Flags Checklist</h3>
