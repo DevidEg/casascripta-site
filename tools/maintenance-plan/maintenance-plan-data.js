@@ -647,7 +647,7 @@ window.MP_DATA = {
    "group": "core",
    "priority": 0,
    "title": "Test alarms and {gfci}",
-   "description": "Press the test button on each smoke and carbon monoxide alarm; each should sound loudly. Test each {gfci} too, and call a licensed electrician if one won't trip on TEST or won't reset.",
+   "description": "Press the test button on each smoke and carbon monoxide alarm; each should sound loudly. Test all {gfci} too, and call a licensed electrician if one won't trip on TEST or won't reset.",
    "time_estimate": "20 min",
    "applies_to": {
     "region": [
