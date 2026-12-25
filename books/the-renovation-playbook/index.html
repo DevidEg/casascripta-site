@@ -184,6 +184,23 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 #inside .wi-kit .kit-book{min-width:0}
 #inside .wi-kit .wi-num{margin:0 0 12px}
 @media(max-width:680px){#inside .wi-grid,#inside .wi-items,#inside .wi-kit{grid-template-columns:minmax(0,1fr)}#inside .wi-card{padding:18px 18px 16px;gap:14px}}
+/* what's-inside v2 compact prototype 2026-12-26 (preview only) */
+#inside h2{font-size:clamp(26px,3.2vw,32px);margin-bottom:18px}
+#inside .v2-sub{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin:0 0 10px;line-height:1.3}
+#inside .v2-problems{list-style:none;padding:14px 18px;margin:0 0 26px;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;background:#F4F0E8;border:1px solid var(--line);border-left:2px solid var(--brass)}
+#inside .v2-problems li{margin:0;font-size:14px;line-height:1.45;color:var(--ink);padding-left:14px;position:relative;min-width:0}
+#inside .v2-problems li:before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--brass)}
+#inside .v2-ch{list-style:none;padding:0;margin:0 0 26px;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#inside .v2-ch li{margin:0;display:flex;align-items:baseline;gap:10px;padding:8px 12px;border:1px solid rgba(26,28,27,0.12);background:#FFFFFF;min-width:0}
+#inside .v2-n{flex:0 0 auto;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:11px;letter-spacing:.06em;color:var(--brass);font-variant-numeric:tabular-nums;line-height:1.4}
+#inside .v2-t{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:17px;line-height:1.25;color:var(--ink);min-width:0}
+#inside .v2-dl{list-style:none;padding:0;margin:0;max-width:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid rgba(26,28,27,0.12);background:#F4F0E8}
+#inside .v2-dl li{margin:0;padding:12px 16px;min-width:0}
+#inside .v2-dl li+li{border-left:1px solid rgba(26,28,27,0.12)}
+#inside .v2-dl strong{display:block;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:13.5px;line-height:1.35;color:var(--green);margin:0 0 3px}
+#inside .v2-dl span{display:block;font-size:13.5px;line-height:1.45;color:var(--stone)}
+#inside .v2-note{margin:10px 0 0;font-size:13.5px;line-height:1.5;color:var(--stone);max-width:none}
+@media(max-width:680px){#inside .v2-problems,#inside .v2-ch,#inside .v2-dl{grid-template-columns:minmax(0,1fr)}#inside .v2-dl li+li{border-left:0;border-top:1px solid rgba(26,28,27,0.12)}}
 </style>
 <script type="application/ld+json">
 {
@@ -332,24 +349,30 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </section>
 
 <section class="block" id="inside">
-  <h2>What you get</h2>
-  <ol class="wi-grid">
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">01</span><div class="wi-body"><h3>Before You Call Anyone: Writing One Clear Same-Scope Brief</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">02</span><div class="wi-body"><h3>Finding and Vetting Contractors, and Reading 3 Bids Apples-to-Apples</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">03</span><div class="wi-body"><h3>Spotting Hidden Allowances, Exclusions, and Lowball Traps</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">04</span><div class="wi-body"><h3>Written Change-Order Discipline Before Extra Work Starts</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">05</span><div class="wi-body"><h3>Pacing Staged Payments Against Completed Milestones, and Lien-Waiver Basics</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">06</span><div class="wi-body"><h3>Keeping Budget vs. Actual Honest Past Month 6</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">07</span><div class="wi-body"><h3>The Final Room-by-Room Punch-List Walkthrough Before Final Payment</h3></div></li>
+  <h2>What it solves &amp; what's inside</h2>
+  <h3 class="v2-sub">Problems this solves</h3>
+  <ul class="v2-problems">
+    <li>Comparing three contractor quotes that price completely different scopes, materials, and exclusions.</li>
+    <li>Signing off on vague allowances and lowball bids that swell once demolition starts.</li>
+    <li>Losing track of verbal extras, change orders, and staged payments halfway through.</li>
+    <li>Releasing final payment before walking every room against a written punch list.</li>
+  </ul>
+  <h3 class="v2-sub">7 sections</h3>
+  <ol class="v2-ch">
+    <li><span class="v2-n" aria-hidden="true">01</span><span class="v2-t">Before You Call Anyone: Writing One Clear Same-Scope Brief</span></li>
+    <li><span class="v2-n" aria-hidden="true">02</span><span class="v2-t">Finding and Vetting Contractors, and Reading 3 Bids Apples-to-Apples</span></li>
+    <li><span class="v2-n" aria-hidden="true">03</span><span class="v2-t">Spotting Hidden Allowances, Exclusions, and Lowball Traps</span></li>
+    <li><span class="v2-n" aria-hidden="true">04</span><span class="v2-t">Written Change-Order Discipline Before Extra Work Starts</span></li>
+    <li><span class="v2-n" aria-hidden="true">05</span><span class="v2-t">Pacing Staged Payments Against Completed Milestones, and Lien-Waiver Basics</span></li>
+    <li><span class="v2-n" aria-hidden="true">06</span><span class="v2-t">Keeping Budget vs. Actual Honest Past Month 6</span></li>
+    <li><span class="v2-n" aria-hidden="true">07</span><span class="v2-t">The Final Room-by-Room Punch-List Walkthrough Before Final Payment</span></li>
   </ol>
-  <div class="wi-strip">
-    <h3>Included in the download</h3>
-    <ul class="wi-items">
-      <li><strong>Playbook (PDF):</strong> go from the first plan to the last check, one step at a time.</li>
-      <li><strong>5 printable sheets:</strong> compare three quotes, put changes in writing and check the work before you pay.</li>
-      <li><strong>Excel &amp; Google Sheets tracker:</strong> see your budget next to what you've really spent.</li>
-    </ul>
-  </div>
+  <h3 class="v2-sub">What's in the download</h3>
+  <ul class="v2-dl">
+    <li><strong>Playbook (PDF):</strong><span>Step-by-step renovation guide in both US Letter and A4 formats.</span></li>
+    <li><strong>5 Printable Sheets:</strong><span>Compare three bids, log change orders, and run punch-list checks.</span></li>
+    <li><strong>Spreadsheet Tracker (.xlsx):</strong><span>Track budget versus actual spend across milestones in one workbook.</span></li>
+  </ul>
 </section>
 
 <section class="block" id="not-for">
