@@ -124,6 +124,15 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 .sample>div,.book>div{min-width:0}
 @media(max-width:480px){.sample{gap:16px;padding:18px}.sample .coverimg{width:80px;height:120px}.sample h3{font-size:21px;line-height:1.2}.card h3{font-size:23px}}
 </style>
+<style>
+/* direct link /free/#shutoff-sheet on short screens: the card is about 736px tall, so with its top at the top of the screen its "Get this by email" button sits below the bottom edge (320x640, 390x664). Only while this card is the link target and the screen is short, tighten its vertical spacing and cap its preview picture so the whole card and its button fit on screen. No text change. */
+@media (max-width:860px) and (max-height:780px){
+#shutoff-sheet:target>.cardpick>.body{padding-top:14px;padding-bottom:12px}
+#shutoff-sheet:target>.cardpick>.body>p{margin-bottom:10px}
+#shutoff-sheet:target>.card-email{margin-bottom:16px}
+#shutoff-sheet:target>.cardpick>img{width:auto;max-width:100%;height:auto;max-height:max(96px,calc(100vh - 512px));margin-left:auto;margin-right:auto}
+}
+</style>
 </head>
 <body>
 <div class="wrap">

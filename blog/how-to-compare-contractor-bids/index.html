@@ -44,6 +44,8 @@ article a{color:var(--green);text-decoration-color:var(--brass);text-underline-o
 article blockquote{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brass);padding:18px 22px;margin:26px 0;font-size:15.5px;color:#2c2e2d}
 article blockquote p{margin:0}
 article table{width:100%;border-collapse:collapse;font-size:15.5px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-bottom:18px}
+.table-scroll table{margin-bottom:0}
 article th,article td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
 article th{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.15em;color:var(--green)}
 article hr{border:0;border-top:1px solid var(--line);margin:40px 0}
@@ -176,6 +178,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p>If your home was built before 1978 and the job disturbs painted surfaces, ask each bidder whether they are lead-safe certified and whether the price includes lead-safe work. That work takes time and may add cost.</p>
 <h2 id="a-worked-example-a-1962-kitchen">5. A worked example: a 1962 kitchen</h2>
 <p>Here are three bids for the same kitchen, with the gaps filled in.</p>
+<div class="table-scroll">
 <table>
 <thead>
 <tr>
@@ -212,6 +215,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </tr>
 </tbody>
 </table>
+</div>
 <p>Bid A looked $3,600 cheaper than Bid C. Once the gaps were filled, it was $5,700 more expensive. Bid C had the middle sticker price and the lowest normalized total.</p>
 <p>The table says nothing about quality or schedule. Use price as one column next to license checks, insurance, references, and how clearly each contractor answers questions.</p>
 <h2 id="treat-a-very-low-bid-as-a-question">6. Treat a very low bid as a question</h2>

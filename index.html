@@ -54,7 +54,7 @@ section h2{font-size:clamp(34px,4.6vw,48px);margin-bottom:24px}
 .step .n{font-family:"Cormorant Garamond",Georgia,serif;color:#5A1A1E;font-size:22px;letter-spacing:.1em}
 .step h3{font-size:25px;margin:8px 0 8px}
 .step p{color:var(--stone);font-size:15.5px}
-.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin-top:12px}
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px;margin-top:12px}
 .sample{display:flex;gap:24px;align-items:center;background:#FBF8F2;border:1px solid var(--line);padding:26px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
 .sample:hover{border-color:var(--brass);transform:translateY(-2px)}
 .cover{flex:none;width:96px;height:132px;background:var(--green);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:14px 8px;box-shadow:inset 0 0 0 5px var(--green),inset 0 0 0 6px var(--brass),6px 8px 18px rgba(0,0,0,.18);font-family:"Cormorant Garamond",Georgia,serif;text-align:center}
@@ -290,7 +290,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="label">HOUSE &amp; GARDEN</div>
 <h2>Homecraft</h2>
 <p class="lead hg-intro">Practical playbooks for running, protecting, and improving your home. Clear steps, printable tools and guidance on when to ask a professional.</p>
-<div class="samples" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
+<div class="samples" style="grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))">
 <a class="sample" href="/books/the-homeowners-year/"><img class="coverimg" src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="96" height="144" loading="lazy"><div><h3>The Homeowner's Year</h3><p>A seasonal home maintenance playbook &amp; tracker kit to prevent costly repairs</p><span>SEE THE BOOK →</span></div></a>
 <a class="sample" href="/books/home-emergency-playbook/"><img class="coverimg" src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="96" height="144" loading="lazy"><div><h3>Home Emergency Playbook</h3><p>Shutoffs, 72-hour storm &amp; outage plans, leaks, and home inventory</p><span>SEE THE BOOK →</span></div></a>
 <a class="sample" href="/books/the-renovation-playbook/"><img class="coverimg" src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="96" height="144" loading="lazy"><div><h3>The Renovation Playbook</h3><p>Run a renovation without getting burned on budget or contractors. A bid system, 5 printable sheets, and a 4-tab tracker.</p><span>SEE THE BOOK →</span></div></a>
