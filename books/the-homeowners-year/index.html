@@ -181,6 +181,24 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 #inside .wi-kit .kit-book{min-width:0}
 #inside .wi-kit .wi-num{margin:0 0 12px}
 @media(max-width:680px){#inside .wi-grid,#inside .wi-items,#inside .wi-kit{grid-template-columns:minmax(0,1fr)}#inside .wi-card{padding:18px 18px 16px;gap:14px}}
+
+/* what's-inside v2 compact prototype 2026-12-26 (preview only) */
+#inside h2{font-size:clamp(26px,3.2vw,32px);margin-bottom:18px}
+#inside .v2-sub{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin:0 0 10px;line-height:1.3}
+#inside .v2-problems{list-style:none;padding:14px 18px;margin:0 0 26px;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;background:#F4F0E8;border:1px solid var(--line);border-left:2px solid var(--brass)}
+#inside .v2-problems li{margin:0;font-size:14px;line-height:1.45;color:var(--ink);padding-left:14px;position:relative;min-width:0}
+#inside .v2-problems li:before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--brass)}
+#inside .v2-ch{list-style:none;padding:0;margin:0 0 26px;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#inside .v2-ch li{margin:0;display:flex;align-items:baseline;gap:10px;padding:8px 12px;border:1px solid rgba(26,28,27,0.12);background:#FFFFFF;min-width:0}
+#inside .v2-n{flex:0 0 auto;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:11px;letter-spacing:.06em;color:var(--brass);font-variant-numeric:tabular-nums;line-height:1.4}
+#inside .v2-t{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:17px;line-height:1.25;color:var(--ink);min-width:0}
+#inside .v2-dl{list-style:none;padding:0;margin:0;max-width:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid rgba(26,28,27,0.12);background:#F4F0E8}
+#inside .v2-dl li{margin:0;padding:12px 16px;min-width:0}
+#inside .v2-dl li+li{border-left:1px solid rgba(26,28,27,0.12)}
+#inside .v2-dl strong{display:block;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:13.5px;line-height:1.35;color:var(--green);margin:0 0 3px}
+#inside .v2-dl span{display:block;font-size:13.5px;line-height:1.45;color:var(--stone)}
+#inside .v2-note{margin:10px 0 0;font-size:13.5px;line-height:1.5;color:var(--stone);max-width:none}
+@media(max-width:680px){#inside .v2-problems,#inside .v2-ch,#inside .v2-dl{grid-template-columns:minmax(0,1fr)}#inside .v2-dl li+li{border-left:0;border-top:1px solid rgba(26,28,27,0.12)}}
 </style>
 <script type="application/ld+json">
 {
@@ -327,26 +345,32 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </section>
 
 <section class="block" id="inside">
-  <h2>What you get</h2>
-  <ol class="wi-grid">
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">01</span><div class="wi-body"><h3>How to Use This Kit</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">02</span><div class="wi-body"><h3>The Climate-Flexible Season Map</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">03</span><div class="wi-body"><h3>Spring Walkthrough</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">04</span><div class="wi-body"><h3>Summer Walkthrough</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">05</span><div class="wi-body"><h3>Fall (Autumn) Walkthrough</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">06</span><div class="wi-body"><h3>Winter Walkthrough</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">07</span><div class="wi-body"><h3>DIY vs. Call a Licensed Pro</h3></div></li>
-    <li class="wi-card"><span class="wi-num" aria-hidden="true">08</span><div class="wi-body"><h3>Before You Call a Contractor (One-Page Guide)</h3></div></li>
+  <h2>What it solves &amp; what's inside</h2>
+  <h3 class="v2-sub">Problems this solves</h3>
+  <ul class="v2-problems">
+    <li>Missing seasonal checks across your roof, gutters, HVAC, plumbing, exterior, and appliances.</li>
+    <li>Putting off shutoff checks and alarm tests you can finish in 30 minutes.</li>
+    <li>Guessing which jobs are safe to DIY and which need a licensed pro.</li>
+    <li>Losing track of maintenance dates, repair costs, and warranties across the year.</li>
+  </ul>
+  <h3 class="v2-sub">8 chapters</h3>
+  <ol class="v2-ch">
+    <li><span class="v2-n" aria-hidden="true">01</span><span class="v2-t">How to Use This Kit</span></li>
+    <li><span class="v2-n" aria-hidden="true">02</span><span class="v2-t">The Climate-Flexible Season Map</span></li>
+    <li><span class="v2-n" aria-hidden="true">03</span><span class="v2-t">Spring Walkthrough</span></li>
+    <li><span class="v2-n" aria-hidden="true">04</span><span class="v2-t">Summer Walkthrough</span></li>
+    <li><span class="v2-n" aria-hidden="true">05</span><span class="v2-t">Fall (Autumn) Walkthrough</span></li>
+    <li><span class="v2-n" aria-hidden="true">06</span><span class="v2-t">Winter Walkthrough</span></li>
+    <li><span class="v2-n" aria-hidden="true">07</span><span class="v2-t">DIY vs. Call a Licensed Pro</span></li>
+    <li><span class="v2-n" aria-hidden="true">08</span><span class="v2-t">Before You Call a Contractor (One-Page Guide)</span></li>
   </ol>
-  <div class="wi-strip">
-    <h3>Included in the download</h3>
-    <ul class="wi-items">
-      <li><strong>Playbook (PDF):</strong> know what to check each season, how to do it, and when to call a pro.</li>
-      <li><strong>6 printable sheets:</strong> tick off each season's jobs, map your shutoffs and note your warranties.</li>
-      <li><strong>Excel tracker:</strong> keep repair dates, costs and warranties in one place.</li>
-    </ul>
-  <p>The 6 printable checklists and the Companion Excel tracker (.xlsx) are also free by email on our <a href="/free/#homeowners-year">free checklists page</a>. The kit adds the playbook (PDF): 48 seasonal checks, step by step, with when to DIY or call a licensed pro.</p>
-  </div>
+  <h3 class="v2-sub">What's in the download</h3>
+  <ul class="v2-dl">
+    <li><strong>Playbook (PDF):</strong><span>48 step-by-step seasonal checks and clear DIY vs. pro rules.</span></li>
+    <li><strong>6 Printable Sheets:</strong><span>Four seasonal fridge lists, shutoff map, and annual warranty log.</span></li>
+    <li><strong>Excel Tracker:</strong><span>Log maintenance dates, repair costs, and warranties in one file.</span></li>
+  </ul>
+  <p class="v2-note">The 6 printable sheets and Excel tracker (.xlsx) are also free on our <a href="/free/#homeowners-year">free checklists page</a>; the download adds the full 58-page playbook.</p>
 </section>
 
 <section class="block" id="who">
