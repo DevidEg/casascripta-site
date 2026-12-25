@@ -169,6 +169,25 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 .btn[aria-disabled="true"]{cursor:default;opacity:.72}
 .btn[aria-disabled="true"]:hover{background:#5A1A1E}
 .btn.ghost[aria-disabled="true"]:hover{background:transparent}
+
+/* what's-inside refresh 2026-12-26 (preview only) */
+#inside .wi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:8px 0 0;max-width:none}
+#inside .wi-card{background:#FFFFFF;border:1px solid var(--line);border-top:2px solid var(--brass);padding:22px 22px 20px;display:flex;gap:16px;align-items:flex-start;min-width:0;margin:0}
+#inside .wi-num{flex:0 0 auto;width:38px;height:38px;display:flex;align-items:center;justify-content:center;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:13px;letter-spacing:.06em;color:var(--green);background:var(--paper);border:1px solid var(--brass);border-radius:2px;line-height:1}
+#inside .wi-body{min-width:0}
+#inside .wi-card h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:23px;line-height:1.2;margin:5px 0 0;color:var(--ink);overflow-wrap:anywhere}
+#inside .wi-card p{margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--stone);max-width:none}
+#inside .wi-strip{margin-top:20px;background:#F4F0E8;border:1px solid var(--line);border-left:3px solid #A8834A;padding:18px 22px 20px}
+#inside .wi-strip h3{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:0 0 12px;line-height:1.3}
+#inside .wi-items{list-style:none;padding:0;margin:0;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px}
+#inside .wi-items li{margin:0;font-size:15px;line-height:1.5;min-width:0}
+#inside .wi-sheets{list-style:none;padding:0;margin:14px 0 0;max-width:none;display:flex;flex-wrap:wrap;gap:8px}
+#inside .wi-sheets li{margin:0;background:#FFFFFF;border:1px solid var(--line);border-radius:2px;padding:5px 11px;font-size:14px;line-height:1.4;color:var(--ink)}
+#inside .wi-strip p{margin:14px 0 0;font-size:15px;line-height:1.55;max-width:none}
+#inside .wi-kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+#inside .wi-kit .kit-book{min-width:0}
+#inside .wi-kit .wi-num{margin:0 0 12px}
+@media(max-width:680px){#inside .wi-grid,#inside .wi-items,#inside .wi-kit{grid-template-columns:minmax(0,1fr)}#inside .wi-card{padding:18px 18px 16px;gap:14px}}
 </style>
 <script type="application/ld+json">
 {
@@ -455,10 +474,36 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <section class="block" id="inside">
   <h2>What you get</h2>
-  <ul>
-    <li><strong>Manual (PDF):</strong> find out what's wrong and fix the small jobs yourself, with 32 clear drawings.</li>
-    <li><strong>10 printable sheets:</strong> note the part you need before you go to the store, and keep the quick-fix cards with your tools.</li>
-  </ul>
+  <ol class="wi-grid">
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">01</span><div class="wi-body"><h3>Tools, Parts and How to Match Them</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">02</span><div class="wi-body"><h3>Walls</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">03</span><div class="wi-body"><h3>Doors and Cupboards</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">04</span><div class="wi-body"><h3>Windows, Drafts and Seals</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">05</span><div class="wi-body"><h3>Paint Touch-Ups</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">06</span><div class="wi-body"><h3>Toilets, Bath and Shower Seals</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">07</span><div class="wi-body"><h3>Taps (Faucets), Aerators and Showerheads</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">08</span><div class="wi-body"><h3>Sinks, Drains and Under the Sink</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">09</span><div class="wi-body"><h3>When to Call a Pro, and How to Brief Them</h3></div></li>
+  </ol>
+  <div class="wi-strip">
+    <h3>Included printable sheets</h3>
+    <ul class="wi-items">
+      <li><strong>Manual (PDF):</strong> find out what's wrong and fix the small jobs yourself, with 32 clear drawings.</li>
+      <li><strong>10 printable sheets:</strong> note the part you need before you go to the store, and keep the quick-fix cards with your tools.</li>
+    </ul>
+    <ul class="wi-sheets">
+      <li>Fix It or Call a Pro? Decision Card</li>
+      <li>Red-Flag Stop Page</li>
+      <li>Walls, Doors and Windows Diagnose Sheet</li>
+      <li>Toilets, Taps and Drains Diagnose Sheet</li>
+      <li>Tools and Parts Checklist</li>
+      <li>Part-Matching Card</li>
+      <li>Home Repair Log</li>
+      <li>Before You Call a Pro</li>
+      <li>Words Used in This Book</li>
+      <li>Quick-Fix Cards</li>
+    </ul>
+  </div>
 </section>
 
 <section class="block" id="who">

@@ -162,6 +162,25 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 .card[aria-checked="true"]:before{border-width:6px}
 #gate-btn{white-space:normal}
 .bundle-xlink{margin:18px 0 0;font-size:15px;line-height:1.5}.bundle-xlink a{color:var(--green);text-decoration-color:var(--brass);text-underline-offset:3px}
+
+/* what's-inside refresh 2026-12-26 (preview only) */
+#inside .wi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:8px 0 0;max-width:none}
+#inside .wi-card{background:#FFFFFF;border:1px solid var(--line);border-top:2px solid var(--brass);padding:22px 22px 20px;display:flex;gap:16px;align-items:flex-start;min-width:0;margin:0}
+#inside .wi-num{flex:0 0 auto;width:38px;height:38px;display:flex;align-items:center;justify-content:center;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:13px;letter-spacing:.06em;color:var(--green);background:var(--paper);border:1px solid var(--brass);border-radius:2px;line-height:1}
+#inside .wi-body{min-width:0}
+#inside .wi-card h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:23px;line-height:1.2;margin:5px 0 0;color:var(--ink);overflow-wrap:anywhere}
+#inside .wi-card p{margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--stone);max-width:none}
+#inside .wi-strip{margin-top:20px;background:#F4F0E8;border:1px solid var(--line);border-left:3px solid #A8834A;padding:18px 22px 20px}
+#inside .wi-strip h3{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:0 0 12px;line-height:1.3}
+#inside .wi-items{list-style:none;padding:0;margin:0;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px}
+#inside .wi-items li{margin:0;font-size:15px;line-height:1.5;min-width:0}
+#inside .wi-sheets{list-style:none;padding:0;margin:14px 0 0;max-width:none;display:flex;flex-wrap:wrap;gap:8px}
+#inside .wi-sheets li{margin:0;background:#FFFFFF;border:1px solid var(--line);border-radius:2px;padding:5px 11px;font-size:14px;line-height:1.4;color:var(--ink)}
+#inside .wi-strip p{margin:14px 0 0;font-size:15px;line-height:1.55;max-width:none}
+#inside .wi-kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+#inside .wi-kit .kit-book{min-width:0}
+#inside .wi-kit .wi-num{margin:0 0 12px}
+@media(max-width:680px){#inside .wi-grid,#inside .wi-items,#inside .wi-kit{grid-template-columns:minmax(0,1fr)}#inside .wi-card{padding:18px 18px 16px;gap:14px}}
 </style>
 <script type="application/ld+json">
 {
@@ -309,12 +328,25 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <section class="block" id="inside">
   <h2>What you get</h2>
-  <ul>
-    <li><strong>Playbook (PDF):</strong> know what to check each season, how to do it, and when to call a pro.</li>
-    <li><strong>6 printable sheets:</strong> tick off each season's jobs, map your shutoffs and note your warranties.</li>
-    <li><strong>Excel tracker:</strong> keep repair dates, costs and warranties in one place.</li>
-  </ul>
+  <ol class="wi-grid">
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">01</span><div class="wi-body"><h3>How to Use This Kit</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">02</span><div class="wi-body"><h3>The Climate-Flexible Season Map</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">03</span><div class="wi-body"><h3>Spring Walkthrough</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">04</span><div class="wi-body"><h3>Summer Walkthrough</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">05</span><div class="wi-body"><h3>Fall (Autumn) Walkthrough</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">06</span><div class="wi-body"><h3>Winter Walkthrough</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">07</span><div class="wi-body"><h3>DIY vs. Call a Licensed Pro</h3></div></li>
+    <li class="wi-card"><span class="wi-num" aria-hidden="true">08</span><div class="wi-body"><h3>Before You Call a Contractor (One-Page Guide)</h3></div></li>
+  </ol>
+  <div class="wi-strip">
+    <h3>Included printable sheets</h3>
+    <ul class="wi-items">
+      <li><strong>Playbook (PDF):</strong> know what to check each season, how to do it, and when to call a pro.</li>
+      <li><strong>6 printable sheets:</strong> tick off each season's jobs, map your shutoffs and note your warranties.</li>
+      <li><strong>Excel tracker:</strong> keep repair dates, costs and warranties in one place.</li>
+    </ul>
   <p>The 6 printable checklists and the Companion Excel tracker (.xlsx) are also free by email on our <a href="/free/#homeowners-year">free checklists page</a>. The kit adds the playbook (PDF): 48 seasonal checks, step by step, with when to DIY or call a licensed pro.</p>
+  </div>
 </section>
 
 <section class="block" id="who">
