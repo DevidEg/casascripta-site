@@ -255,6 +255,21 @@ details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
 .safety-box p.safety-fine{margin:0;font-size:14px;color:var(--stone);line-height:1.55}
 
 
+/* v6 360 showcase in the left hero slot (2026-12-26) */
+.hero-book{grid-template-columns:minmax(280px,400px) 1fr;gap:40px;align-items:center}
+.hero-book .hero-showcase{position:relative;display:block;width:100%;aspect-ratio:1/1;overflow:hidden;background:#F3F0E9;border:1px solid #D8D1C4;border-radius:6px;box-shadow:0 10px 28px rgba(32,40,34,.10)}
+.hero-book .hero-showcase picture{position:absolute;inset:0;z-index:1;display:block;width:100%;height:100%}
+.hero-book .hero-showcase .hero-poster{display:block;width:100%;height:100%;object-fit:cover}
+.hero-book .hero-showcase .hero-video{position:absolute;inset:0;z-index:2;display:block;width:100%;height:100%;object-fit:cover;opacity:1;background:transparent;cursor:pointer}
+.hero-book .hero-showcase .hero-play{position:absolute;left:50%;top:50%;z-index:3;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:68px;height:68px;padding:0;border:1px solid rgba(255,252,247,.72);border-radius:50%;background:rgba(31,61,51,.34);color:#FFFCF7;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 2px 14px rgba(32,40,34,.16);cursor:pointer;transition:background .18s}
+.hero-book .hero-showcase .hero-play[hidden]{display:none}
+.hero-book .hero-showcase .hero-play:hover{background:rgba(31,61,51,.52)}
+.hero-book .hero-showcase .hero-play:focus-visible{outline:2px solid #A58A55;outline-offset:3px}
+.hero-book .hero-showcase .hero-play svg{display:block;width:22px;height:26px;margin-left:4px;fill:currentColor}
+@media(max-width:720px){
+  .hero-book{grid-template-columns:1fr}
+  .hero-book .hero-showcase{width:min(100%,340px);margin:0 auto}
+}
 /* Paid-first value line directly below the hero purchase box (2026-12-26) */
 .hero-book .paid-first{margin:14px 0 0;font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.55;color:#505852;max-width:60ch;font-variant-numeric:lining-nums tabular-nums}
 .hero-book .paid-first + .bundle-xlink{margin-top:10px}
@@ -423,7 +438,12 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <!-- site-header:end -->
 
 <div class="hero-book">
-  <img class="cover" src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="440" height="569">
+  <div class="hero-showcase">
+    <picture><img class="hero-poster" src="/images/books/the-renovation-playbook-360-poster.jpg" alt="The Renovation Playbook cover and interior pages" width="800" height="800" fetchpriority="high" decoding="sync"></picture>
+    <video class="hero-video" poster="/images/books/the-renovation-playbook-360-poster.jpg" autoplay muted playsinline webkit-playsinline preload="auto" width="800" height="800" aria-label="360-degree showcase of The Renovation Playbook showing the cover and interior pages"><source src="/videos/the-renovation-playbook-360-hevc.mp4?v=1" type='video/mp4; codecs="hvc1.1.6.L120.B0"'><source src="/videos/the-renovation-playbook-360.mp4?v=1" type='video/mp4; codecs="avc1.4D4028"'></video>
+    <button type="button" class="hero-play" hidden aria-label="Play 360-degree book preview"><svg viewBox="0 0 22 26" aria-hidden="true" focusable="false"><path d="M0 0l22 13-22 13z"/></svg></button>
+    <script>(function(){var box=document.querySelector(".hero-showcase");var v=box&&box.querySelector("video.hero-video");var b=box&&box.querySelector(".hero-play");if(!v){return}v.muted=true;v.defaultMuted=true;v.playsInline=true;v.loop=false;v.removeAttribute("loop");v.setAttribute("muted","");v.setAttribute("playsinline","");v.setAttribute("webkit-playsinline","");var reduce=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);function hideBtn(){if(b){b.hidden=true}}function showBtn(){if(b){b.hidden=false}}function atEnd(){return v.ended||(v.duration&&isFinite(v.duration)&&v.currentTime>=v.duration-0.1)}function start(){v.muted=true;v.defaultMuted=true;v.playsInline=true;if(atEnd()){try{v.currentTime=0}catch(e){}}if(v.readyState===0){try{v.load()}catch(e){}}hideBtn();var p=v.play();if(p&&p.then){p.then(function(){hideBtn()}).catch(function(){showBtn()})}else if(v.paused){showBtn()}}["play","playing"].forEach(function(ev){v.addEventListener(ev,hideBtn)});v.addEventListener("ended",showBtn);v.addEventListener("pause",function(){if(!v.seeking){showBtn()}});v.addEventListener("error",showBtn);v.addEventListener("loadeddata",function(){if(!v.videoWidth||!v.videoHeight){v.style.opacity="0";showBtn()}});box.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();if(!v.paused&&!v.ended){v.pause();showBtn();return}start()});if(reduce){v.autoplay=false;v.removeAttribute("autoplay");try{v.pause()}catch(e){}showBtn();return}if(v.ended){showBtn();return}if(!v.paused&&v.currentTime>0){hideBtn();return}start()})();</script>
+  </div>
   <div>
     <div class="label">DIGITAL GUIDE</div>
     <h1>The Renovation Playbook</h1>
