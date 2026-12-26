@@ -259,10 +259,10 @@ details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
 /* v6 360 showcase in the left hero slot (2026-12-26) */
 .hero-book{grid-template-columns:minmax(280px,400px) 1fr;gap:40px;align-items:center}
 .hero-book .hero-showcase{position:relative;display:block;width:100%;aspect-ratio:1/1;overflow:hidden;background:#F3F0E9;border:1px solid #D8D1C4;border-radius:6px;box-shadow:0 10px 28px rgba(32,40,34,.10)}
-.hero-book .hero-showcase picture{display:block;width:100%;height:100%}
+.hero-book .hero-showcase picture{position:absolute;inset:0;z-index:1;display:block;width:100%;height:100%}
 .hero-book .hero-showcase .hero-poster{display:block;width:100%;height:100%;object-fit:cover}
-.hero-book .hero-showcase .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.01;transition:opacity .25s ease;pointer-events:none;background:transparent}
-.hero-book .hero-showcase .hero-play{position:absolute;left:50%;top:50%;z-index:2;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:68px;height:68px;padding:0;border:1px solid rgba(255,252,247,.72);border-radius:50%;background:rgba(31,61,51,.34);color:#FFFCF7;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 2px 14px rgba(32,40,34,.16);cursor:pointer;transition:background .18s}
+.hero-book .hero-showcase .hero-video{position:absolute;inset:0;z-index:2;display:block;width:100%;height:100%;object-fit:cover;opacity:1;background:transparent;cursor:pointer}
+.hero-book .hero-showcase .hero-play{position:absolute;left:50%;top:50%;z-index:3;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:68px;height:68px;padding:0;border:1px solid rgba(255,252,247,.72);border-radius:50%;background:rgba(31,61,51,.34);color:#FFFCF7;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 2px 14px rgba(32,40,34,.16);cursor:pointer;transition:background .18s}
 .hero-book .hero-showcase .hero-play[hidden]{display:none}
 .hero-book .hero-showcase .hero-play:hover{background:rgba(31,61,51,.52)}
 .hero-book .hero-showcase .hero-play:focus-visible{outline:2px solid #A58A55;outline-offset:3px}
@@ -286,7 +286,7 @@ a.btn.buy-btn,.btn.buy-btn{letter-spacing:.01em}
 .hero-book .buy-secondary a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
 .hero-book .buy-paperback-note{font-size:12.5px;color:var(--stone);margin:8px 0 0}
 .hero-book .free-starter-line{margin:14px 0 0;font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.5;color:#505852}
-.hero-book .free-starter-line + .bundle-xlink{margin-top:6px}
+.hero-book .bundle-xlink + .free-starter-line{margin-top:6px}
 @media(max-width:720px){
   a.btn.buy-btn,.btn.buy-btn{letter-spacing:.01em}
   .hero-book .free-starter-line{margin-left:auto;margin-right:auto}
@@ -294,6 +294,7 @@ a.btn.buy-btn,.btn.buy-btn{letter-spacing:.01em}
   .hero-book .buy-secondary > span{text-align:center}
   .hero-book .buy-paperback-note{text-align:center}
 }
+.buy-repeat .buy-delivery{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--ink)}
 </style>
 <script type="application/ld+json">
 {
@@ -437,29 +438,29 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="hero-book">
   <div class="hero-showcase">
     <picture><source srcset="/images/books/the-homeowners-year-360-poster.webp" type="image/webp"><img class="hero-poster" src="/images/books/the-homeowners-year-360-poster.jpg" alt="The Homeowner's Year cover and interior pages" width="800" height="800" fetchpriority="high" decoding="sync"></picture>
-    <video class="hero-video" autoplay muted playsinline webkit-playsinline preload="auto" width="800" height="800" aria-label="360-degree showcase of The Homeowner's Year showing the cover and interior pages"><source src="/videos/the-homeowners-year-360.mp4?v=2" type="video/mp4"></video>
+    <video class="hero-video" src="/videos/the-homeowners-year-360.mp4?v=3" poster="/images/books/the-homeowners-year-360-poster.jpg" autoplay muted playsinline webkit-playsinline preload="auto" width="800" height="800" aria-label="360-degree showcase of The Homeowner's Year showing the cover and interior pages"></video>
     <button type="button" class="hero-play" hidden aria-label="Play 360-degree book preview"><svg viewBox="0 0 22 26" aria-hidden="true" focusable="false"><path d="M0 0l22 13-22 13z"/></svg></button>
-    <script>(function(){var box=document.querySelector(".hero-showcase");var v=box&&box.querySelector("video.hero-video");var b=box&&box.querySelector(".hero-play");if(!v){return}v.muted=true;v.defaultMuted=true;v.playsInline=true;v.loop=false;v.removeAttribute("loop");v.setAttribute("muted","");v.setAttribute("playsinline","");v.setAttribute("webkit-playsinline","");var reduce=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);function reveal(){if(v.readyState>=2){v.style.opacity="1"}}function hideBtn(){if(b){b.hidden=true}}function showBtn(){if(b){b.hidden=false}}["loadeddata","canplay","playing","timeupdate"].forEach(function(ev){v.addEventListener(ev,function(){reveal();if(!v.paused&&!v.ended){hideBtn()}})});v.addEventListener("ended",function(){reveal();showBtn()});function start(){v.muted=true;if(v.ended){try{v.currentTime=0}catch(e){}}hideBtn();var p=v.play();if(p&&p.then){p.then(function(){reveal()}).catch(function(){showBtn()})}else{showBtn()}}if(b){b.addEventListener("click",function(e){e.stopPropagation();if(v.paused||v.ended){start()}})}box.addEventListener("click",function(){if(v.paused||v.ended){start()}});if(reduce){v.autoplay=false;v.removeAttribute("autoplay");try{v.pause()}catch(e){}showBtn();return}if(v.ended){reveal();showBtn();return}if(v.readyState>=2&&!v.paused&&v.currentTime>0){reveal();hideBtn()}start()})();</script>
+    <script>(function(){var box=document.querySelector(".hero-showcase");var v=box&&box.querySelector("video.hero-video");var b=box&&box.querySelector(".hero-play");if(!v){return}v.muted=true;v.defaultMuted=true;v.playsInline=true;v.loop=false;v.removeAttribute("loop");v.setAttribute("muted","");v.setAttribute("playsinline","");v.setAttribute("webkit-playsinline","");var reduce=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);function hideBtn(){if(b){b.hidden=true}}function showBtn(){if(b){b.hidden=false}}function atEnd(){return v.ended||(v.duration&&isFinite(v.duration)&&v.currentTime>=v.duration-0.1)}function start(){v.muted=true;v.defaultMuted=true;v.playsInline=true;if(atEnd()){try{v.currentTime=0}catch(e){}}if(v.readyState===0){try{v.load()}catch(e){}}hideBtn();var p=v.play();if(p&&p.then){p.then(function(){hideBtn()}).catch(function(){showBtn()})}else if(v.paused){showBtn()}}["play","playing"].forEach(function(ev){v.addEventListener(ev,hideBtn)});v.addEventListener("ended",showBtn);v.addEventListener("pause",function(){if(!v.seeking){showBtn()}});v.addEventListener("error",showBtn);box.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();if(!v.paused&&!v.ended){v.pause();showBtn();return}start()});if(reduce){v.autoplay=false;v.removeAttribute("autoplay");try{v.pause()}catch(e){}showBtn();return}if(v.ended){showBtn();return}if(!v.paused&&v.currentTime>0){hideBtn();return}start()})();</script>
   </div>
   <div>
     <div class="label">DIGITAL GUIDE</div>
     <h1>The Homeowner's Year</h1>
-    <p class="hook">Know what to check each season, and which jobs to leave to a pro.</p>
+    <p class="hook">Know what to check each season, how to spot small problems early, and which jobs to leave to a pro. Forty-eight step-by-step home checks laid out by season so you stay ahead of costly repairs all year.</p>
     <div class="buy">
       <div class="buy-stack">
         <a class="btn buy-btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">Get the digital edition · US$24.99</a>
-        <p class="buy-delivery">Instant download · 58-page playbook + 6 printable sheets + Excel tracker · <span class="nw">30-day refund</span></p>
+        <p class="buy-delivery">Instant download · 58-page playbook + 6 printable sheets + Excel tracker</p>
       </div>
-      <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
+      <p class="buy-note">30-day refund. Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
       <div class="buy-secondary">
         <span>Prefer a printed book or Kindle edition?</span>
         <a href="https://www.amazon.com/dp/B0HV1V3J11" target="_blank" rel="noopener">Paperback on Amazon</a>
         <a href="https://www.amazon.com/dp/B0HTWC3CX8" target="_blank" rel="noopener">Kindle on Amazon</a>
       </div>
-      <p class="buy-paperback-note">The paperback is the book only (no fill-in sheets or Excel tracker).</p>
+      <p class="buy-paperback-note">The paperback is the book only (no printable sheets or Excel tracker).</p>
     </div>
-    <p class="free-starter-line">Free starter checklists at the bottom of the page.</p>
     <p class="bundle-xlink"><a href="/books/homecraft-homeowner-kit/">Save US$19.98 in the 3-book Homecraft Homeowner Kit →</a></p>
+    <p class="free-starter-line">Free starter checklists at the bottom of the page.</p>
   </div>
 </div>
 
@@ -554,11 +555,10 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <div class="buy-row">
     <div class="buy-cta">
       <a class="btn buy-btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">Get the digital edition · US$24.99</a>
-      <p class="buy-refund">30-day refund</p>
+      <p class="buy-delivery">Instant download · Playbook (PDF) + 6 printable checklists + Companion Excel tracker (.xlsx)</p>
     </div>
   </div>
-  <p class="buy-formats">Instant download · Playbook (PDF) + 6 printable checklists + Companion Excel tracker (.xlsx)</p>
-  <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
+  <p class="buy-note">30-day refund. Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
 </div>
 
 <section class="block" id="faq">
@@ -583,11 +583,10 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <div class="buy-row">
     <div class="buy-cta">
       <a class="btn buy-btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">Get the digital edition · US$24.99</a>
-      <p class="buy-refund">30-day refund</p>
+      <p class="buy-delivery">Instant download · Playbook (PDF) + 6 printable checklists + Companion Excel tracker (.xlsx)</p>
     </div>
   </div>
-  <p class="buy-formats">Instant download · Playbook (PDF) + 6 printable checklists + Companion Excel tracker (.xlsx)</p>
-  <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
+  <p class="buy-note">30-day refund. Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
 </div>
 
 <section class="block" id="free-vs-paid">
