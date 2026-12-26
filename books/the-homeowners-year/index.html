@@ -255,6 +255,14 @@ details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
 .safety-box p.safety-fine{margin:0;font-size:14px;color:var(--stone);line-height:1.55}
 
 
+
+/* v6 360 showcase in the left hero slot (2026-12-26) */
+.hero-book{grid-template-columns:minmax(280px,400px) 1fr;gap:40px;align-items:center}
+.hero-book .hero-showcase{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#F3F0E9;border:1px solid #D8D1C4;border-radius:6px;box-shadow:0 10px 28px rgba(32,40,34,.10)}
+@media(max-width:720px){
+  .hero-book{grid-template-columns:1fr}
+  .hero-book .hero-showcase{width:min(100%,340px);margin:0 auto}
+}
 /* Paid-first value line directly below the hero purchase box (2026-12-26) */
 .hero-book .paid-first{margin:14px 0 0;font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.55;color:#505852;max-width:60ch;font-variant-numeric:lining-nums tabular-nums}
 .hero-book .paid-first + .bundle-xlink{margin-top:10px}
@@ -400,7 +408,10 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <!-- site-header:end -->
 
 <div class="hero-book">
-  <img class="cover" src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="440" height="704">
+  <video class="hero-showcase" autoplay muted loop playsinline preload="metadata" poster="/images/books/the-homeowners-year-360-poster.webp" width="800" height="800" aria-label="360-degree showcase of The Homeowner's Year showing the cover and interior pages">
+    <source src="/videos/the-homeowners-year-360.mp4" type="video/mp4">
+    <img src="/images/books/the-homeowners-year-360-poster.webp" alt="Cover of The Homeowner's Year" width="800" height="800">
+  </video>
   <div>
     <div class="label">DIGITAL GUIDE</div>
     <h1>The Homeowner's Year</h1>
