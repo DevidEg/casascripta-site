@@ -1,0 +1,14 @@
+# Keep binary media out of any text/EOL conversion.
+*.mp4 binary
+*.m4v binary
+*.mov binary
+*.webm binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.gif binary
+*.woff binary
+*.woff2 binary
+*.xlsx binary
+*.pdf binary
