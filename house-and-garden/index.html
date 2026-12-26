@@ -170,6 +170,21 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 .sample h3,.bundle h3,.book h3,.card h3{text-wrap:balance}
 .sample>div,.book>div{min-width:0}
 @media(max-width:480px){.sample{gap:16px;padding:18px}.sample .coverimg{width:80px;height:120px}.sample h3{font-size:21px;line-height:1.2}.card h3{font-size:23px}}
+
+.hg-tight{padding:30px 0 22px}
+.hg-guides{padding:24px 0 48px;border-top:1px solid var(--line)}
+.hg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.hg-card{display:flex;gap:18px;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:3px;padding:20px;text-decoration:none;color:var(--ink);transition:border-color .18s,transform .18s}
+.hg-card:hover{border-color:var(--brass);transform:translateY(-2px)}
+.hg-card img{width:92px;height:auto;aspect-ratio:2/3;object-fit:cover;align-self:flex-start;flex-shrink:0;border:1px solid var(--line);border-radius:2px}
+.hg-card>div{display:flex;flex-direction:column;flex:1;min-width:0}
+.hg-card h3{font-size:23px;line-height:1.2;color:var(--green);margin:0 0 8px}
+.hg-card p{font-size:14.5px;line-height:1.55;color:var(--stone);margin:0 0 14px}
+.hg-foot{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hg-price{font-weight:600;font-size:15px;color:var(--ink)}
+.hg-link{font-size:14px;font-weight:500;color:var(--green)}
+@media(max-width:780px){.hg-grid{grid-template-columns:1fr}}
+
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "House & Garden", "description": "Practical playbooks for running, protecting, and improving your home, with free printable checklists.", "url": "https://casascripta.com/house-and-garden/", "isPartOf": {"@type": "WebSite", "name": "Casa Scripta", "url": "https://casascripta.com/"}, "publisher": {"@type": "Organization", "name": "Casa Scripta", "url": "https://casascripta.com/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Homeowner's Year", "url": "https://casascripta.com/books/the-homeowners-year/"}, {"@type": "ListItem", "position": 2, "name": "Home Emergency Playbook", "url": "https://casascripta.com/books/home-emergency-playbook/"}, {"@type": "ListItem", "position": 3, "name": "The Renovation Playbook", "url": "https://casascripta.com/books/the-renovation-playbook/"}, {"@type": "ListItem", "position": 4, "name": "The Homeowner's Fix-It Manual", "url": "https://casascripta.com/books/the-homeowners-fix-it-manual/"}, {"@type": "ListItem", "position": 5, "name": "The Homecraft Homeowner Kit", "url": "https://casascripta.com/books/homecraft-homeowner-kit/"}]}}</script>
 </head>
@@ -182,26 +197,29 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 :root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
 body{background:var(--paper);color:var(--ink)}
 h1,h2,h3{color:var(--green)}
+/* Crisp upright roman text on sales descriptions */
+.hook,.fulltitle,.benefit,.lead,.sdesc,.bundle p{font-style:normal !important}
 /* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
-.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none !important;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
 .btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
 .btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
 .btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
 .btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
 .btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
+.buy-row{flex-wrap:wrap}
+.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
 /* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
 .label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
 footer{color:var(--stone)}
 footer .cinzel{color:var(--green)}
-.btn,a.btn,button.btn,.fbtn{text-transform:none !important}
-del{color:var(--stone) !important}
-.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
-.buy-row{flex-wrap:wrap}
 nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
 nav.site-nav .brand{color:var(--green)}
-nav.site-nav .links a{color:var(--stone);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500}
-nav.site-nav .links a:hover{color:var(--green)}
+nav.site-nav .links a{color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500;padding-bottom:4px;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+nav.site-nav .links a:hover{color:var(--green);border-bottom-color:var(--line)}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{color:var(--green);font-weight:600;border-bottom-color:var(--brass)}
 nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
 nav.site-nav .nav-toggle[hidden]{display:none}
 nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
@@ -215,11 +233,14 @@ nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
 nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
 nav.site-nav.is-open .links{display:flex}
 nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
-nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap;border-bottom:0}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{background:rgba(31,61,51,.06)}
 }
 </style>
 <script>
 (function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+var p=location.pathname.replace(/index\.html$/,"");
+Array.prototype.forEach.call(m.querySelectorAll("a"),function(a){var h=a.getAttribute("href")||"";if((h==="/"&&p==="/")||(h==="/house-and-garden/"&&(p.indexOf("/house-and-garden/")===0||p.indexOf("/books/")===0))||(h==="/free/"&&(p.indexOf("/free/")===0||p.indexOf("/tools/")===0))||(h==="/printables/"&&p.indexOf("/printables/")===0)||(h==="/blog/"&&p.indexOf("/blog/")===0)){a.setAttribute("aria-current","page");a.classList.add("active")}});
 function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
 b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
@@ -227,25 +248,59 @@ document.addEventListener("click",function(e){if(n.classList.contains("is-open")
 if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(q.matches)set(false)};q.addEventListener?q.addEventListener("change",f):q.addListener(f)}})();
 </script>
 <!-- site-header:end -->
-<header class="pagehead">
-<div class="label">HOUSE &amp; GARDEN</div>
-<h1>House &amp; Garden</h1>
-<p class="lead">Practical playbooks for running, protecting, and improving your home.</p>
-<p class="sub">Clear steps, printable tools and guidance on when to ask a professional.</p>
-<p style="margin-top:22px"><a class="btn" href="#free" >Choose a free home checklist</a></p>
+<header class="pagehead hg-tight">
+  <div class="label">HOMECRAFT GUIDES</div>
+  <h1>House &amp; Garden</h1>
+  <p class="lead">Four practical guides for seasonal maintenance, emergencies, renovations, and everyday home repairs.</p>
 </header>
-<section id="guides">
-<div class="label">THE GUIDES</div>
-<h2>Homecraft</h2>
-<div class="samples" style="grid-template-columns:1fr">
-<a class="sample" href="/books/the-homeowners-year/"><img class="coverimg" src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner&#x27;s Year" width="96" height="144" loading="lazy"><div><h3>The Homeowner's Year</h3><p>A seasonal home maintenance playbook &amp; tracker kit to prevent costly repairs</p><p class="price">US$24.99</p><span>View the guide →</span></div></a>
-<a class="sample" href="/books/home-emergency-playbook/"><img class="coverimg" src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="96" height="144" loading="lazy"><div><h3>Home Emergency Playbook</h3><p>Shutoffs, 72-hour storm &amp; outage plans, leaks, and home inventory</p><p class="price">US$21.99</p><span>View the guide →</span></div></a>
-<a class="sample" href="/books/the-renovation-playbook/"><img class="coverimg" src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="96" height="144" loading="lazy"><div><h3>The Renovation Playbook</h3><p>Run a renovation without getting burned on budget or contractors. A bid system, 5 printable sheets, and a 4-tab tracker.</p><p class="price">US$22.99</p><span>View the guide →</span></div></a>
-<a class="sample" href="/books/the-homeowners-fix-it-manual/"><img class="coverimg" src="/images/books/the-homeowners-fix-it-manual-final.webp" alt="Cover of The Homeowner&#x27;s Fix-It Manual" width="96" height="144" loading="lazy"><div><h3>The Homeowner&#x27;s Fix-It Manual</h3><p>A diagnose-first repair manual for walls, doors, windows, toilets, taps and drains, with 32 drawings and 10 printable sheets. Know when to call a licensed pro.</p><p class="price">US$21.99</p><span>View the guide →</span></div></a></div>
-<a class="bundle" href="/books/homecraft-homeowner-kit/"><img src="/images/books/homecraft-homeowner-kit.webp" alt="The Homecraft Homeowner Kit: covers of the three Homecraft books" width="1280" height="720" loading="lazy"><div><h3>The Homecraft Homeowner Kit</h3><p>Three practical playbooks for running, protecting, and improving your home.</p><p class="bprice"><span class="bnow">US$49.99</span> <del>US$69.97</del></p><p class="bseparately">Bought separately: The Homeowner's Year <span class="nw">US$24.99</span>, Home Emergency Playbook <span class="nw">US$21.99</span>, The Renovation Playbook <span class="nw">US$22.99</span></p><span>View the 3-book bundle →</span></div></a>
+<section id="guides" class="hg-guides">
+  <div class="hg-grid">
+    <a class="hg-card" href="/books/the-homeowners-year/">
+      <img src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="96" height="144" fetchpriority="high">
+      <div>
+        <h3>The Homeowner's Year</h3>
+        <p>48 seasonal checks, 6 printable fridge sheets, and a companion Excel tracker.</p>
+        <div class="hg-foot"><span class="hg-price">US$24.99</span><span class="hg-link">View the guide →</span></div>
+      </div>
+    </a>
+    <a class="hg-card" href="/books/home-emergency-playbook/">
+      <img src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="96" height="144" fetchpriority="high">
+      <div>
+        <h3>Home Emergency Playbook</h3>
+        <p>Shutoff maps, 15-minute setup walk, 72-hour storm and outage plans, and 13 fill-in sheets.</p>
+        <div class="hg-foot"><span class="hg-price">US$21.99</span><span class="hg-link">View the guide →</span></div>
+      </div>
+    </a>
+    <a class="hg-card" href="/books/the-renovation-playbook/">
+      <img src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="96" height="144" loading="lazy">
+      <div>
+        <h3>The Renovation Playbook</h3>
+        <p>Compare renovation quotes with confidence. A bid system, 5 printable sheets, and a 4-tab tracker.</p>
+        <div class="hg-foot"><span class="hg-price">US$22.99</span><span class="hg-link">View the guide →</span></div>
+      </div>
+    </a>
+    <a class="hg-card" href="/books/the-homeowners-fix-it-manual/">
+      <img src="/images/books/the-homeowners-fix-it-manual-final.webp" alt="Cover of The Homeowner's Fix-It Manual" width="96" height="144" loading="lazy">
+      <div>
+        <h3>The Homeowner's Fix-It Manual</h3>
+        <p>Diagnose-first repairs for walls, doors, windows, toilets, taps, and drains, with 32 drawings and 10 sheets.</p>
+        <div class="hg-foot"><span class="hg-price">US$21.99</span><span class="hg-link">View the guide →</span></div>
+      </div>
+    </a>
+  </div>
+  <a class="bundle" href="/books/homecraft-homeowner-kit/" style="margin-top:24px">
+    <img src="/images/books/homecraft-homeowner-kit.webp" alt="The Homecraft Homeowner Kit: three Homecraft guides" width="1280" height="720" loading="lazy">
+    <div>
+      <h3>The Homecraft Homeowner Kit (3-book bundle)</h3>
+      <p>The Homeowner's Year, Home Emergency Playbook, and The Renovation Playbook in one download.</p>
+      <p class="bprice"><span class="bnow" style="color:var(--green);font-weight:600">US$49.99</span> <del>US$69.97</del> <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:2px;background:rgba(31,61,51,.08);color:var(--green);font-size:13px;font-weight:600">Save US$19.98</span></p>
+      <span style="display:inline-block;margin-top:8px;font-size:14px;font-weight:500;color:var(--green)">View the 3-book bundle →</span>
+    </div>
+  </a>
 </section>
+
 <section id="free">
-<div class="label">FREE PRINTABLES</div>
+<div class="label">Free printables</div>
 <h2>Start with a free checklist.</h2>
 <div class="samples" style="grid-template-columns:1fr">
 <a class="sample" href="/free/#the-renovation-playbook"><img class="freeimg" src="/images/printables/trp-3-bid-contractor-comparison-card.webp" alt="Preview of the 1-Page 3-Bid Contractor Comparison Card" width="1000" height="750" loading="lazy"><div><p class="kind">Renovation</p><h3>1-Page 3-Bid Contractor Comparison Card</h3><p class="meta">1 page · A4 &amp; US Letter · From The Renovation Playbook</p><p class="price">Free</p><span>GET IT FREE →</span></div></a>
@@ -263,7 +318,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="label">PRINTABLES</div>
 <h2>Printables</h2>
 <p class="lead">Printable planners, trackers and checklists from Casa Scripta, in A4 and US Letter.</p>
-<div class="btnrow"><a class="btn" href="/printables/">SEE THE PRINTABLES</a><a class="btn ghost" href="https://www.etsy.com/shop/CasaScripta" rel="noopener">CASA SCRIPTA ON ETSY</a></div>
+<div class="btnrow"><a class="btn" href="/printables/">See the printables</a><a class="btn ghost" href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Casa Scripta on Etsy</a></div>
 </section>
 </div>
 <!-- site-footer:start -->

@@ -249,6 +249,15 @@ details.sources-details[open] summary:after{content:"-"}
 details.sources-details ol{margin:14px 0 6px;padding-left:22px;font-size:14px;line-height:1.6;color:var(--stone)}
 details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
 
+
+.look-inside.look-inside-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:640px){.look-inside.look-inside-3{grid-template-columns:1fr;gap:16px}}
+.safety-box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:3px;padding:18px 22px;margin-top:12px}
+.safety-box p.safety-lead{font-weight:600;color:var(--green);margin:0 0 10px}
+.safety-box ul{margin:0 0 12px;padding-left:20px;color:var(--ink)}
+.safety-box li{margin-bottom:6px;line-height:1.55}
+.safety-box p.safety-fine{margin:0;font-size:14px;color:var(--stone);line-height:1.55}
+
 </style>
 <script type="application/ld+json">
 {
@@ -472,26 +481,29 @@ details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
 :root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
 body{background:var(--paper);color:var(--ink)}
 h1,h2,h3{color:var(--green)}
+/* Crisp upright roman text on sales descriptions */
+.hook,.fulltitle,.benefit,.lead,.sdesc,.bundle p{font-style:normal !important}
 /* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
-.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none !important;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
 .btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
 .btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
 .btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
 .btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
 .btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
+.buy-row{flex-wrap:wrap}
+.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
 /* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
 .label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
 footer{color:var(--stone)}
 footer .cinzel{color:var(--green)}
-.btn,a.btn,button.btn,.fbtn{text-transform:none !important}
-del{color:var(--stone) !important}
-.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
-.buy-row{flex-wrap:wrap}
 nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
 nav.site-nav .brand{color:var(--green)}
-nav.site-nav .links a{color:var(--stone);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500}
-nav.site-nav .links a:hover{color:var(--green)}
+nav.site-nav .links a{color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500;padding-bottom:4px;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+nav.site-nav .links a:hover{color:var(--green);border-bottom-color:var(--line)}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{color:var(--green);font-weight:600;border-bottom-color:var(--brass)}
 nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
 nav.site-nav .nav-toggle[hidden]{display:none}
 nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
@@ -505,11 +517,14 @@ nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
 nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
 nav.site-nav.is-open .links{display:flex}
 nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
-nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap;border-bottom:0}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{background:rgba(31,61,51,.06)}
 }
 </style>
 <script>
 (function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+var p=location.pathname.replace(/index\.html$/,"");
+Array.prototype.forEach.call(m.querySelectorAll("a"),function(a){var h=a.getAttribute("href")||"";if((h==="/"&&p==="/")||(h==="/house-and-garden/"&&(p.indexOf("/house-and-garden/")===0||p.indexOf("/books/")===0))||(h==="/free/"&&(p.indexOf("/free/")===0||p.indexOf("/tools/")===0))||(h==="/printables/"&&p.indexOf("/printables/")===0)||(h==="/blog/"&&p.indexOf("/blog/")===0)){a.setAttribute("aria-current","page");a.classList.add("active")}});
 function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
 b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
@@ -542,13 +557,10 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <section class="block" id="look-inside">
   <h2>See what's inside</h2>
   <p class="look-cue">Select a page to enlarge</p>
-  <div class="look-inside look-inside-5">
-    <figure><button type="button" data-full="/images/look-inside/the-homeowners-fix-it-manual/overview-fix-it-manual-white.webp"><img src="/images/look-inside/the-homeowners-fix-it-manual/overview-fix-it-manual-white-600.webp" srcset="/images/look-inside/the-homeowners-fix-it-manual/overview-fix-it-manual-white-600.webp 600w, /images/look-inside/the-homeowners-fix-it-manual/overview-fix-it-manual-white.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1553" loading="lazy" decoding="async" alt="The 9 chapters at a glance: 1. Tools, Parts and How to Match Them; 2. Walls; 3. Doors and Cupboards; 4. Windows, Drafts and Seals; 5. Paint Touch-Ups; 6. Toilets, Bath and Shower Seals; 7. Taps (Faucets), Aerators and Showerheads; 8. Sinks, Drains and Under the Sink; 9. When to Call a Pro, and How to Brief Them"></button><figcaption>The 9 chapters at a glance</figcaption></figure>
-    <figure><button type="button" data-full="/images/look-inside/the-homeowners-fix-it-manual/cover.webp"><img src="/images/look-inside/the-homeowners-fix-it-manual/cover-600.webp" srcset="/images/look-inside/the-homeowners-fix-it-manual/cover-600.webp 600w, /images/look-inside/the-homeowners-fix-it-manual/cover.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1553" loading="lazy" decoding="async" alt="Cover of The Homeowner&#x27;s Fix-It Manual"></button><figcaption>Cover</figcaption></figure>
-    <figure><button type="button" data-full="/images/look-inside/the-homeowners-fix-it-manual/p06-start-here-chooser.webp"><img src="/images/look-inside/the-homeowners-fix-it-manual/p06-start-here-chooser-600.webp" srcset="/images/look-inside/the-homeowners-fix-it-manual/p06-start-here-chooser-600.webp 600w, /images/look-inside/the-homeowners-fix-it-manual/p06-start-here-chooser.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1800" loading="lazy" decoding="async" alt="Start Here: Find your problem chooser"></button><figcaption>Start Here: Find your problem</figcaption></figure>
-    <figure><button type="button" data-full="/images/look-inside/the-homeowners-fix-it-manual/p07-fixture-shutoff-valves.webp"><img src="/images/look-inside/the-homeowners-fix-it-manual/p07-fixture-shutoff-valves-600.webp" srcset="/images/look-inside/the-homeowners-fix-it-manual/p07-fixture-shutoff-valves-600.webp 600w, /images/look-inside/the-homeowners-fix-it-manual/p07-fixture-shutoff-valves.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1800" loading="lazy" decoding="async" alt="How to find and test a fixture shutoff, with a drawing of the shutoff valves under a sink and behind a toilet"></button><figcaption>Find and test a fixture shutoff</figcaption></figure>
-    <figure><button type="button" data-full="/images/look-inside/the-homeowners-fix-it-manual/p31-replace-a-flapper.webp"><img src="/images/look-inside/the-homeowners-fix-it-manual/p31-replace-a-flapper-600.webp" srcset="/images/look-inside/the-homeowners-fix-it-manual/p31-replace-a-flapper-600.webp 600w, /images/look-inside/the-homeowners-fix-it-manual/p31-replace-a-flapper.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1800" loading="lazy" decoding="async" alt="6.2 Replace a flapper"></button><figcaption>6.2 Replace a flapper</figcaption></figure>
-    <figure><button type="button" data-full="/images/look-inside/the-homeowners-fix-it-manual/p52-sheet-1-decision-card.webp"><img src="/images/look-inside/the-homeowners-fix-it-manual/p52-sheet-1-decision-card-600.webp" srcset="/images/look-inside/the-homeowners-fix-it-manual/p52-sheet-1-decision-card-600.webp 600w, /images/look-inside/the-homeowners-fix-it-manual/p52-sheet-1-decision-card.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1800" loading="lazy" decoding="async" alt="Sheet 1. Fix It or Call a Pro? Decision Card"></button><figcaption>Sheet 1: Fix It or Call a Pro?</figcaption></figure>
+  <div class="look-inside look-inside-3">
+    <figure><button type="button" data-full="/images/look-inside/the-homeowners-fix-it-manual/overview-fix-it-manual-white.webp"><img src="/images/look-inside/the-homeowners-fix-it-manual/overview-fix-it-manual-white-600.webp" srcset="/images/look-inside/the-homeowners-fix-it-manual/overview-fix-it-manual-white-600.webp 600w, /images/look-inside/the-homeowners-fix-it-manual/overview-fix-it-manual-white.webp 1200w" sizes="(max-width: 720px) 92vw, 290px" width="1200" height="1553" loading="lazy" decoding="async" alt="Full chapter overview of The Homeowner's Fix-It Manual"></button><figcaption>1. Full chapter overview</figcaption></figure>
+    <figure><button type="button" data-full="/images/look-inside/the-homeowners-fix-it-manual/p31-replace-a-flapper.webp"><img src="/images/look-inside/the-homeowners-fix-it-manual/p31-replace-a-flapper-600.webp" srcset="/images/look-inside/the-homeowners-fix-it-manual/p31-replace-a-flapper-600.webp 600w, /images/look-inside/the-homeowners-fix-it-manual/p31-replace-a-flapper.webp 1200w" sizes="(max-width: 720px) 92vw, 290px" width="1200" height="1800" loading="lazy" decoding="async" alt="Diagnostic drawing from The Homeowner's Fix-It Manual: 6.2 Replace a flapper"></button><figcaption>2. Diagnostic drawing · Toilet flapper</figcaption></figure>
+    <figure><button type="button" data-full="/images/look-inside/the-homeowners-fix-it-manual/p07-fixture-shutoff-valves.webp"><img src="/images/look-inside/the-homeowners-fix-it-manual/p07-fixture-shutoff-valves-600.webp" srcset="/images/look-inside/the-homeowners-fix-it-manual/p07-fixture-shutoff-valves-600.webp 600w, /images/look-inside/the-homeowners-fix-it-manual/p07-fixture-shutoff-valves.webp 1200w" sizes="(max-width: 720px) 92vw, 290px" width="1200" height="1800" loading="lazy" decoding="async" alt="Diagnostic drawing from The Homeowner's Fix-It Manual: Fixture shutoff valves"></button><figcaption>3. Diagnostic drawing · Shutoff valves</figcaption></figure>
   </div>
 </section>
 
@@ -621,7 +633,16 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <section class="block" id="safety">
   <h2>Safety and limits</h2>
-  <p>This manual gives general home repair information only. It is not an inspection or an engineering assessment, and it is not legal, engineering, insurance or medical advice. Jobs that belong to a licensed professional are flagged in the manual. Your local building codes, your local laws and your manufacturers' manuals always come first. Stop and get help if you smell gas, a carbon monoxide alarm sounds, you notice a burning electrical smell or sparks, a crack in a wall, ceiling or foundation is growing, or material may contain asbestos; do not try to fix these yourself. In an older home, don't sand, scrape, drill or cut old paint or old materials until a pro has tested them. Gas, electrical, structural and roof work, and replacing toilets, taps or shutoff valves, always go to a licensed professional. Sources are listed on this page. Not lawyer-reviewed, engineer-reviewed or reviewed by a licensed tradesperson.</p>
+  <div class="safety-box">
+    <p class="safety-lead">Stop and call a licensed pro if:</p>
+    <ul>
+      <li>You smell gas, a carbon monoxide alarm sounds, or you notice a burning electrical smell, warm outlet, or sparks.</li>
+      <li>A leak comes from inside a wall, under a slab, or a pressurized supply line you cannot shut off cleanly.</li>
+      <li>You see a growing structural crack, sagging framing, or suspected asbestos or lead paint before sanding or cutting.</li>
+      <li>A repair requires opening the main electrical panel, modifying gas lines, or licensed plumbing work under local rules.</li>
+    </ul>
+    <p class="safety-fine">General home repair information only, not an inspection or legal, engineering, insurance, or medical advice. Local codes and manufacturers' manuals come first. Not lawyer-reviewed, engineer-reviewed, or reviewed by a licensed tradesperson.</p>
+  </div>
 </section>
 
 <section class="block" id="author">
@@ -685,7 +706,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <p class="cksmall">Get the free Fix It or Call a Pro? Decision Card by email.</p>
   <div class="ckbox ckgen" id="get">
   <!-- Kit form 10224865 (general, same as /free/): hidden field fields[checklist] is set by the option button (book9-decision-card); an option click only selects, the form sends on submit. -->
-  <p class="ckp">We'll email you a confirmation link. Once you confirm, your selected file arrives by email. You'll also receive occasional Homecraft tips and new homeowner guides; unsubscribe any time.</p>
+  <p class="ckp">We'll email you a confirmation link. Once you confirm, your selected file arrives by email. You'll also receive occasional Homecraft notes and new homeowner guides; unsubscribe any time.</p>
   <form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
   <div class="ckopts" role="radiogroup" aria-label="Which checklist would you like?">
   <button type="button" class="ckopt" role="radio" aria-checked="false" data-ck-value="book9-decision-card" data-ck-file="Fix It or Call a Pro? Decision Card">Fix It or Call a Pro? Decision Card</button>

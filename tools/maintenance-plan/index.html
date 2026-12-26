@@ -176,6 +176,13 @@ h1{font-size:22pt;margin:0 0 4px;color:#000}
 .mp-callout a:after{content:" (" attr(href) ")";font-size:8.5pt}
 /* print footer is drawn by the @page bottom-center margin box so it never overlaps content */
 }
+
+.mp-step-badge{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--green);background:rgba(31,61,51,.08);padding:3px 8px;border-radius:2px;margin-bottom:8px}
+.mp-bridge{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:4px;padding:24px 26px;margin:28px 0 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.mp-bridge h2{font-size:26px;margin:0 0 8px;color:var(--green)}
+.mp-bridge p{margin:0;max-width:580px;font-size:15px;color:var(--stone);line-height:1.6}
+@media print{.mp-bridge{display:none}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -211,26 +218,29 @@ h1{font-size:22pt;margin:0 0 4px;color:#000}
 :root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
 body{background:var(--paper);color:var(--ink)}
 h1,h2,h3{color:var(--green)}
+/* Crisp upright roman text on sales descriptions */
+.hook,.fulltitle,.benefit,.lead,.sdesc,.bundle p{font-style:normal !important}
 /* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
-.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none !important;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
 .btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
 .btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
 .btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
 .btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
 .btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
+.buy-row{flex-wrap:wrap}
+.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
 /* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
 .label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
 footer{color:var(--stone)}
 footer .cinzel{color:var(--green)}
-.btn,a.btn,button.btn,.fbtn{text-transform:none !important}
-del{color:var(--stone) !important}
-.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
-.buy-row{flex-wrap:wrap}
 nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
 nav.site-nav .brand{color:var(--green)}
-nav.site-nav .links a{color:var(--stone);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500}
-nav.site-nav .links a:hover{color:var(--green)}
+nav.site-nav .links a{color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500;padding-bottom:4px;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+nav.site-nav .links a:hover{color:var(--green);border-bottom-color:var(--line)}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{color:var(--green);font-weight:600;border-bottom-color:var(--brass)}
 nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
 nav.site-nav .nav-toggle[hidden]{display:none}
 nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
@@ -244,11 +254,14 @@ nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
 nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
 nav.site-nav.is-open .links{display:flex}
 nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
-nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap;border-bottom:0}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{background:rgba(31,61,51,.06)}
 }
 </style>
 <script>
 (function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+var p=location.pathname.replace(/index\.html$/,"");
+Array.prototype.forEach.call(m.querySelectorAll("a"),function(a){var h=a.getAttribute("href")||"";if((h==="/"&&p==="/")||(h==="/house-and-garden/"&&(p.indexOf("/house-and-garden/")===0||p.indexOf("/books/")===0))||(h==="/free/"&&(p.indexOf("/free/")===0||p.indexOf("/tools/")===0))||(h==="/printables/"&&p.indexOf("/printables/")===0)||(h==="/blog/"&&p.indexOf("/blog/")===0)){a.setAttribute("aria-current","page");a.classList.add("active")}});
 function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
 b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
@@ -275,7 +288,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="mp-layout">
 <form class="mp-inputs" id="mp-form" autocomplete="off" onsubmit="return false">
 <fieldset class="mp-q">
-<legend id="mp-region-legend">Where do you live?</legend>
+<span class="mp-step-badge">Step 1 of 3</span><legend id="mp-region-legend">Where do you live?</legend>
 <p class="mp-help" id="mp-region-help">Pick Cold Winter if your area gets freezing nights. This decides whether the plan includes freeze and pipe protection tasks.</p>
 <div class="mp-opts" role="radiogroup" aria-labelledby="mp-region-legend" aria-describedby="mp-region-help">
 <button type="button" class="mp-opt" role="radio" aria-checked="false" data-mp-group="region" data-mp-value="au"><span>Australia</span><span class="mp-opt-help">Southern Hemisphere seasons</span></button>
@@ -286,7 +299,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </fieldset>
 
 <fieldset class="mp-q">
-<legend id="mp-type-legend">What kind of home?</legend>
+<span class="mp-step-badge">Step 2 of 3</span><legend id="mp-type-legend">What kind of home?</legend>
 <div class="mp-opts" role="radiogroup" aria-labelledby="mp-type-legend">
 <button type="button" class="mp-opt" role="radio" aria-checked="false" data-mp-group="type" data-mp-value="detached">Detached House</button>
 <button type="button" class="mp-opt" role="radio" aria-checked="false" data-mp-group="type" data-mp-value="townhouse">Townhouse / Duplex</button>
@@ -296,7 +309,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </fieldset>
 
 <fieldset class="mp-q">
-<legend id="mp-age-legend">How old is your home?</legend>
+<span class="mp-step-badge">Step 3 of 3</span><legend id="mp-age-legend">How old is your home?</legend>
 <p class="mp-help" id="mp-age-help">A rough guess is fine.</p>
 <div class="mp-opts" role="radiogroup" aria-labelledby="mp-age-legend" aria-describedby="mp-age-help">
 <button type="button" class="mp-opt" role="radio" aria-checked="false" data-mp-group="age" data-mp-value="newer">Newer (under 10 years)</button>
@@ -359,6 +372,16 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <blockquote class="mp-disclaimer"><strong>General information only.</strong> This plan gives general home maintenance information. It is not an inspection, and it is not professional, legal or safety advice. Follow your appliance manuals and your local rules. Use a licensed tradesperson for gas, electrical, structural and roof work. If you smell gas or a carbon monoxide alarm sounds, get everyone outside to fresh air and call for help.</blockquote>
 
 <div class="mp-print-foot" aria-hidden="true">casascripta.com/tools/maintenance-plan/ · Casa Scripta</div>
+
+
+<section class="mp-bridge" aria-label="Full seasonal maintenance guide">
+  <div>
+    <div class="label" style="margin-bottom:6px">GO DEEPER</div>
+    <h2>Want the full 48-check walkthrough?</h2>
+    <p>This free planner lists the headline tasks for each season. <strong>The Homeowner's Year</strong> gives you all 48 step-by-step checks, clear DIY vs. licensed pro stop lines, 6 printable fridge sheets, and the companion Excel tracker.</p>
+  </div>
+  <a class="btn" href="/books/the-homeowners-year/">See The Homeowner's Year (US$24.99) →</a>
+</section>
 
 <!-- site-footer:start -->
 <footer><span class="cinzel">CASA SCRIPTA</span>© 2026 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/editorial-standards/">Editorial standards</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Researched from the listed public sources, drafted with AI assistance, and directed, edited, and approved by Devid Egli. <a href="/editorial-standards/">Editorial standards</a>.</footer>

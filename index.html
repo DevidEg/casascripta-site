@@ -284,6 +284,20 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 .spread-tile span{display:block;padding:6px 8px;font-size:11.5px;font-weight:500;color:var(--stone);background:var(--card);border-top:1px solid var(--line);line-height:1.3}
 @media(max-width:860px){.hero-spread{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}}
 
+
+/* Additive Polish Pass: tighter section rhythm, consistent divider width, compact email card, inline contact */
+.hero{padding:32px 0 40px}
+section{padding:52px 0;border-top:1px solid var(--line)}
+section h2{margin-bottom:14px}
+.nlcard{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--green);border-radius:4px;padding:26px 28px;max-width:740px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:16px}
+.nlcard h2{font-size:clamp(24px,3vw,30px);margin:0 0 6px;color:var(--green)}
+.nlcard p{margin:0;font-size:15px;color:var(--stone);line-height:1.55}
+.nlcard-form{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.nlcard-form input[type=email]{flex:1 1 240px;padding:12px 14px;border:1px solid var(--line);border-radius:3px;font-size:15px;background:#fff;color:var(--ink)}
+.contact-inline{padding:30px 0;text-align:center}
+.contact-inline p{margin:0;font-size:16px;color:var(--stone)}
+.contact-inline a{color:var(--green);font-weight:500;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px}
+
 </style>
 </head>
 <body>
@@ -295,26 +309,29 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 :root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
 body{background:var(--paper);color:var(--ink)}
 h1,h2,h3{color:var(--green)}
+/* Crisp upright roman text on sales descriptions */
+.hook,.fulltitle,.benefit,.lead,.sdesc,.bundle p{font-style:normal !important}
 /* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
-.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none !important;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
 .btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
 .btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
 .btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
 .btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
 .btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
+.buy-row{flex-wrap:wrap}
+.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
 /* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
 .label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
 footer{color:var(--stone)}
 footer .cinzel{color:var(--green)}
-.btn,a.btn,button.btn,.fbtn{text-transform:none !important}
-del{color:var(--stone) !important}
-.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
-.buy-row{flex-wrap:wrap}
 nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
 nav.site-nav .brand{color:var(--green)}
-nav.site-nav .links a{color:var(--stone);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500}
-nav.site-nav .links a:hover{color:var(--green)}
+nav.site-nav .links a{color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500;padding-bottom:4px;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+nav.site-nav .links a:hover{color:var(--green);border-bottom-color:var(--line)}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{color:var(--green);font-weight:600;border-bottom-color:var(--brass)}
 nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
 nav.site-nav .nav-toggle[hidden]{display:none}
 nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
@@ -328,11 +345,14 @@ nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
 nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
 nav.site-nav.is-open .links{display:flex}
 nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
-nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap;border-bottom:0}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{background:rgba(31,61,51,.06)}
 }
 </style>
 <script>
 (function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+var p=location.pathname.replace(/index\.html$/,"");
+Array.prototype.forEach.call(m.querySelectorAll("a"),function(a){var h=a.getAttribute("href")||"";if((h==="/"&&p==="/")||(h==="/house-and-garden/"&&(p.indexOf("/house-and-garden/")===0||p.indexOf("/books/")===0))||(h==="/free/"&&(p.indexOf("/free/")===0||p.indexOf("/tools/")===0))||(h==="/printables/"&&p.indexOf("/printables/")===0)||(h==="/blog/"&&p.indexOf("/blog/")===0)){a.setAttribute("aria-current","page");a.classList.add("active")}});
 function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
 b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
@@ -397,7 +417,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <img class="coverimg" src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="96" height="144" loading="lazy">
     <div>
       <h3>The Renovation Playbook</h3>
-      <p class="sdesc">Run a renovation without getting burned on budget or contractors. A bid system, 5 printable sheets, and a 4-tab tracker.</p>
+      <p class="sdesc">Compare renovation quotes with confidence. A bid system, 5 printable sheets, and a 4-tab tracker.</p>
       <div class="sfoot"><span class="sprice">US$22.99</span><span class="slink">View the guide →</span></div>
     </div>
   </a>
@@ -486,24 +506,24 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </div>
 </section>
 
-<section id="newsletter" class="newsletter">
-<div class="nlbox">
-<div class="label">EMAIL LIST</div>
-<h2>Get seasonal home checklists and new guides</h2>
-<p>You'll receive occasional Homecraft notes and new homeowner guides. Unsubscribe any time.</p>
-<form id="nl-gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
-<label class="cksr" for="nl-email">Email address</label>
-<input id="nl-email" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
-<button type="submit" class="btn">Send me the free checklists</button>
-</form>
-</div>
+<section id="newsletter" class="newsletter-compact">
+  <div class="nlcard">
+    <div class="nlcard-text">
+      <div class="label">FREE CHECKLIST BY EMAIL</div>
+      <h2>Get a free seasonal home checklist</h2>
+      <p>Sign up to receive our 6 printable seasonal maintenance checklists plus occasional Homecraft notes and new guides. Unsubscribe any time.</p>
+    </div>
+    <form id="nl-gate" class="nlcard-form" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
+      <label class="cksr" for="nl-email">Email address</label>
+      <input id="nl-email" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
+      <input type="hidden" name="fields[checklist]" value="homeowners-year">
+      <button type="submit" class="btn">Send me the free checklists</button>
+    </form>
+  </div>
 </section>
 
-<section id="contact" class="contact">
-<div class="label">CONTACT</div>
-<h2>Questions about a guide?</h2>
-<p>Email me directly.</p>
-<a class="btn ghost" href="mailto:devid@casascripta.com">Email devid@casascripta.com</a>
+<section id="contact" class="contact-inline">
+  <p>Questions about a guide? <a href="mailto:devid@casascripta.com">Email devid@casascripta.com</a>.</p>
 </section>
 </div>
 <!-- site-footer:start -->

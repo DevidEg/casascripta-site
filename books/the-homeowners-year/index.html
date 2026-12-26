@@ -245,6 +245,15 @@ details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
 
 .look-inside.look-inside-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 @media(max-width:640px){.look-inside.look-inside-3{grid-template-columns:1fr;gap:16px}}
+
+.look-inside.look-inside-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:640px){.look-inside.look-inside-3{grid-template-columns:1fr;gap:16px}}
+.safety-box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:3px;padding:18px 22px;margin-top:12px}
+.safety-box p.safety-lead{font-weight:600;color:var(--green);margin:0 0 10px}
+.safety-box ul{margin:0 0 12px;padding-left:20px;color:var(--ink)}
+.safety-box li{margin-bottom:6px;line-height:1.55}
+.safety-box p.safety-fine{margin:0;font-size:14px;color:var(--stone);line-height:1.55}
+
 </style>
 <script type="application/ld+json">
 {
@@ -303,7 +312,7 @@ details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
     },
     "hasMerchantReturnPolicy": {
       "@type": "MerchantReturnPolicy",
-      "description": "If this kit didn't help, email devid@casascripta.com within 30 days of purchase for a full refund.",
+      "description": "If this guide didn't help, email devid@casascripta.com within 30 days of purchase for a full refund.",
       "applicableCountry": ["US", "GB", "CA", "AU", "NZ", "IE", "DE", "FR", "IT", "ES", "NL", "SE", "NO", "DK", "CH", "AT", "BE", "FI", "PT", "PL", "JP", "SG", "KR", "HK", "MX", "BR", "IN", "ZA"],
       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
       "merchantReturnDays": 30,
@@ -329,26 +338,29 @@ details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
 :root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
 body{background:var(--paper);color:var(--ink)}
 h1,h2,h3{color:var(--green)}
+/* Crisp upright roman text on sales descriptions */
+.hook,.fulltitle,.benefit,.lead,.sdesc,.bundle p{font-style:normal !important}
 /* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
-.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none !important;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
 .btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
 .btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
 .btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
 .btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
 .btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
+.buy-row{flex-wrap:wrap}
+.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
 /* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
 .label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
 footer{color:var(--stone)}
 footer .cinzel{color:var(--green)}
-.btn,a.btn,button.btn,.fbtn{text-transform:none !important}
-del{color:var(--stone) !important}
-.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
-.buy-row{flex-wrap:wrap}
 nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
 nav.site-nav .brand{color:var(--green)}
-nav.site-nav .links a{color:var(--stone);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500}
-nav.site-nav .links a:hover{color:var(--green)}
+nav.site-nav .links a{color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500;padding-bottom:4px;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+nav.site-nav .links a:hover{color:var(--green);border-bottom-color:var(--line)}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{color:var(--green);font-weight:600;border-bottom-color:var(--brass)}
 nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
 nav.site-nav .nav-toggle[hidden]{display:none}
 nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
@@ -362,11 +374,14 @@ nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
 nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
 nav.site-nav.is-open .links{display:flex}
 nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
-nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap;border-bottom:0}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{background:rgba(31,61,51,.06)}
 }
 </style>
 <script>
 (function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+var p=location.pathname.replace(/index\.html$/,"");
+Array.prototype.forEach.call(m.querySelectorAll("a"),function(a){var h=a.getAttribute("href")||"";if((h==="/"&&p==="/")||(h==="/house-and-garden/"&&(p.indexOf("/house-and-garden/")===0||p.indexOf("/books/")===0))||(h==="/free/"&&(p.indexOf("/free/")===0||p.indexOf("/tools/")===0))||(h==="/printables/"&&p.indexOf("/printables/")===0)||(h==="/blog/"&&p.indexOf("/blog/")===0)){a.setAttribute("aria-current","page");a.classList.add("active")}});
 function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
 b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
@@ -452,15 +467,24 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <section class="block" id="not-for">
   <h2>Who this is not for</h2>
   <ul>
-    <li>People looking for renovation or remodeling instructions. This kit is about upkeep and early warning.</li>
-    <li>Anyone hoping to do gas, main-panel electrical, structural or roof work themselves. The kit sends those jobs to licensed pros.</li>
+    <li>People looking for renovation or remodeling instructions. This guide is about upkeep and early warning.</li>
+    <li>Anyone hoping to do gas, main-panel electrical, structural or roof work themselves. The guide sends those jobs to licensed pros.</li>
     <li>Anyone who needs a formal home inspection, legal advice or an insurance assessment.</li>
   </ul>
 </section>
 
 <section class="block" id="safety">
   <h2>Safety and limits</h2>
-  <p>This is general home maintenance information only. It is not an inspection or an engineering assessment, and it is not legal, engineering, insurance or medical advice. Jobs that belong to a licensed professional are flagged in the playbook. Local codes, local laws and manufacturers' manuals come first. Stop and get help if you smell gas, a carbon monoxide alarm sounds, you notice a burning electrical smell or sparks, a growing structural crack, or material that may contain asbestos; do not try to fix these yourself. Gas, electrical and structural work always goes to a licensed professional; stop and call one if you find a split pipe or water inside the wall. Sources are listed on this page. Not lawyer-reviewed or engineer-reviewed.</p>
+  <div class="safety-box">
+    <p class="safety-lead">Stop and call a licensed pro (or emergency services) if:</p>
+    <ul>
+      <li>You smell gas, or a carbon monoxide alarm sounds (leave the house first and call emergency services or your utility).</li>
+      <li>You notice a burning electrical smell, sparks, or anything involving the main electrical panel.</li>
+      <li>You find a split pipe, active water inside a wall, a growing structural crack, roof work, or material that may contain asbestos.</li>
+      <li>A job involves gas lines, main-panel electrical, structural changes, or local permit requirements.</li>
+    </ul>
+    <p class="safety-fine">General home maintenance information only, not a formal inspection or legal, engineering, insurance, or medical advice. Local codes, laws, and manufacturers' manuals come first. Not lawyer-reviewed or engineer-reviewed.</p>
+  </div>
 </section>
 
 <section class="block" id="author">
@@ -478,7 +502,6 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <div class="buy buy-repeat">
   <div class="buy-row">
-    <p class="buy-price">US$24.99</p>
     <div class="buy-cta">
       <a class="btn buy-btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">Get the digital edition · US$24.99</a>
       <p class="buy-refund">30-day refund</p>
@@ -503,12 +526,11 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <h3>Where does the information come from?</h3>
   <p>Key sources for the facts in the playbook are listed <a href="#sources">right on this page</a>. Sources include NFPA, the U.S. Department of Energy, ENERGY STAR, the EPA, the FTC, InterNACHI, the UK Health and Safety Executive and Energy Safe Victoria.</p>
   <h3>What if it doesn't help?</h3>
-  <p>If this kit didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
+  <p>If this guide didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
 </section>
 
 <div class="buy buy-repeat">
   <div class="buy-row">
-    <p class="buy-price">US$24.99</p>
     <div class="buy-cta">
       <a class="btn buy-btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">Get the digital edition · US$24.99</a>
       <p class="buy-refund">30-day refund</p>
@@ -541,7 +563,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <p class="cksmall">Get the free Homeowner's Year printable checklists by email.</p>
 <div class="ckbox ckgen" id="get">
 <!-- Kit form 10224865 (general, same as /free/): hidden field fields[checklist] is set by the option buttons (homeowners-year); an option click only selects, the form sends on submit. -->
-<p class="ckp">We'll email you a confirmation link. Once you confirm, your selected file arrives by email. You'll also receive occasional Homecraft tips and new homeowner guides; unsubscribe any time.</p>
+<p class="ckp">We'll email you a confirmation link. Once you confirm, your selected file arrives by email. You'll also receive occasional Homecraft notes and new homeowner guides; unsubscribe any time.</p>
 <form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post">
 <div class="ckopts" role="radiogroup" aria-label="Which checklist would you like?">
 <button type="button" class="ckopt" role="radio" aria-checked="false" data-ck-value="homeowners-year" data-ck-file="6 printable checklists + Excel tracker (.xlsx)">6 printable checklists + Excel tracker (.xlsx)</button>
@@ -573,9 +595,9 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <li><strong>(NFPA CO)</strong> National Fire Protection Association. <em>Carbon Monoxide Safety.</em> <a href="https://www.nfpa.org/education%20and%20research/home%20fire%20safety/carbon%20monoxide">https://www.nfpa.org/education%20and%20research/home%20fire%20safety/carbon%20monoxide</a> (accessed 2026-11-28)</li>
     <li><strong>(NFPA Alarms)</strong> National Fire Protection Association. <em>Smoke and CO Alarms</em> tip sheet (2021). <a href="https://www.nfpa.org/-/media/project/storefront/catalog/files/fire-prevention-week/2024/fpw24-smoke-and-co-alarms-tip-sheet.pdf">https://www.nfpa.org/-/media/project/storefront/catalog/files/fire-prevention-week/2024/fpw24-smoke-and-co-alarms-tip-sheet.pdf</a> (accessed 2026-11-28)</li>
     <li><strong>(NFPA Heating)</strong> National Fire Protection Association. <em>Heating Safety</em> tip sheet. <a href="https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/heatingsafetytips.pdf">https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/heatingsafetytips.pdf</a> (accessed 2026-11-28)</li>
-    <li><strong>(NFPA Dryer Tips)</strong> National Fire Protection Association. <em>Clothes Dryer</em> safety tip sheet. <a href="https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/dryersafetytips.pdf">https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/dryersafetytips.pdf</a> (accessed 2026-11-28)</li>
+    <li><strong>(NFPA Dryer Notes)</strong> National Fire Protection Association. <em>Clothes Dryer</em> safety tip sheet. <a href="https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/dryersafetytips.pdf">https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/dryersafetytips.pdf</a> (accessed 2026-11-28)</li>
     <li><strong>(NFPA Dryer Report)</strong> Ahrens, M. <em>Home Dryer Fires.</em> NFPA Research, June 2020. <a href="https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/osdryer.pdf">https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/osdryer.pdf</a> (accessed 2026-11-28)</li>
-    <li><strong>(DOE Guide)</strong> U.S. Department of Energy. <em>Energy Saver: Tips on Saving Money &amp; Energy at Home</em> (brochure, via OSTI). <a href="https://www.osti.gov/servlets/purl/1134089">https://www.osti.gov/servlets/purl/1134089</a> (accessed 2026-11-28)</li>
+    <li><strong>(DOE Guide)</strong> U.S. Department of Energy. <em>Energy Saver: Notes on Saving Money &amp; Energy at Home</em> (brochure, via OSTI). <a href="https://www.osti.gov/servlets/purl/1134089">https://www.osti.gov/servlets/purl/1134089</a> (accessed 2026-11-28)</li>
     <li><strong>(DOE Checklist)</strong> U.S. Department of Energy, Federal Energy Management Program. <em>Home Energy Checklist.</em> <a href="https://www.energy.gov/cmei/femp/home-energy-checklist">https://www.energy.gov/cmei/femp/home-energy-checklist</a> (accessed 2026-11-28)</li>
     <li><strong>(DOE Cooling 101)</strong> U.S. Department of Energy. <em>Energy Saver 101: Everything You Need to Know About Home Cooling.</em> <a href="https://www.energy.gov/sites/default/files/2016/11/f34/HomeCooling101.pdf">https://www.energy.gov/sites/default/files/2016/11/f34/HomeCooling101.pdf</a> (accessed 2026-11-28)</li>
     <li><strong>(DOE Air Sealing)</strong> U.S. Department of Energy. <em>Consumer Guide to Air Sealing the Home.</em> <a href="https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf">https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf</a> (accessed 2026-11-28)</li>
