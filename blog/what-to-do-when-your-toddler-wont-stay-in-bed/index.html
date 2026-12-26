@@ -120,6 +120,10 @@ del{color:var(--stone) !important}
 .label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
 footer{color:var(--stone)}
 footer .cinzel{color:var(--green)}
+/* Lining numerals sitewide: no bouncy oldstyle figures in Cormorant Garamond headings or anywhere else */
+html,body,h1,h2,h3,h4,h5,h6,.cinzel{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+/* Prices, strikethrough prices and savings badges: clean sans-serif with lining tabular numerals */
+.price,.bprice,.bnow,.sprice,.hg-price,.buy-price,.buy-was,.buy-save,.save-badge,.bsave,.bundle .bprice span,.bundle .bprice del,del{font-family:Inter,system-ui,sans-serif !important;font-variant-numeric:lining-nums tabular-nums !important;font-feature-settings:"lnum" 1, "tnum" 1 !important;letter-spacing:0 !important}
 nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
 nav.site-nav .brand{color:var(--green)}

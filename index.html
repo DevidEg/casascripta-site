@@ -285,6 +285,17 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 @media(max-width:860px){.hero-spread{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}}
 
 
+/* Hero 2x2: all 4 Homecraft covers, centered and uncropped (object-fit: contain) */
+.hero-covers4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--card);border:1px solid var(--line);border-top:2px solid var(--brass);border-radius:4px;padding:16px;box-shadow:0 12px 28px rgba(32,40,34,.06)}
+.hero-covers4 .cover-tile{display:flex;flex-direction:column;min-width:0;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden;transition:transform .18s,border-color .18s}
+.hero-covers4 .cover-tile:hover{transform:translateY(-2px);border-color:var(--brass)}
+.hero-covers4 .cover-tile:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.hero-covers4 .cover-stage{display:flex;align-items:center;justify-content:center;aspect-ratio:4/5;padding:12px;background:var(--card);overflow:hidden}
+.hero-covers4 .cover-stage img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:center;box-shadow:0 6px 16px rgba(32,40,34,.14)}
+.hero-covers4 .cover-cap{display:block;padding:7px 8px 8px;text-align:center;font-family:Inter,system-ui,sans-serif;font-size:12.5px;font-weight:500;line-height:1.3;color:var(--green);background:var(--card);border-top:1px solid var(--line)}
+@media(max-width:860px){.hero-covers4{gap:10px;padding:12px}.hero-covers4 .cover-stage{padding:10px}}
+@media(max-width:520px){.hero-covers4 .cover-stage{padding:8px}.hero-covers4 .cover-cap{font-size:11.5px;padding:6px 5px 7px}}
+
 /* Additive Polish Pass: tighter section rhythm, consistent divider width, compact email card, inline contact */
 .hero{padding:32px 0 40px}
 section{padding:52px 0;border-top:1px solid var(--line)}
@@ -326,6 +337,10 @@ del{color:var(--stone) !important}
 .label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
 footer{color:var(--stone)}
 footer .cinzel{color:var(--green)}
+/* Lining numerals sitewide: no bouncy oldstyle figures in Cormorant Garamond headings or anywhere else */
+html,body,h1,h2,h3,h4,h5,h6,.cinzel{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+/* Prices, strikethrough prices and savings badges: clean sans-serif with lining tabular numerals */
+.price,.bprice,.bnow,.sprice,.hg-price,.buy-price,.buy-was,.buy-save,.save-badge,.bsave,.bundle .bprice span,.bundle .bprice del,del{font-family:Inter,system-ui,sans-serif !important;font-variant-numeric:lining-nums tabular-nums !important;font-feature-settings:"lnum" 1, "tnum" 1 !important;letter-spacing:0 !important}
 nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
 nav.site-nav .brand{color:var(--green)}
@@ -371,22 +386,22 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
         <a class="btn ghost" href="/tools/maintenance-plan/">Build your free maintenance plan</a>
       </div>
     </div>
-    <div class="hero-spread" aria-label="Inside The Homeowner's Year: cover, DIY vs. Pro page, printable checklist, and Excel tracker">
-      <a class="spread-tile" href="/books/the-homeowners-year/">
-        <img src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="440" height="704" fetchpriority="high">
-        <span>Cover · The Homeowner's Year</span>
+    <div class="hero-covers4" aria-label="The four Homecraft guides">
+      <a class="cover-tile" href="/books/the-homeowners-year/">
+        <span class="cover-stage"><img src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="440" height="704" fetchpriority="high"></span>
+        <span class="cover-cap">The Homeowner's Year</span>
       </a>
-      <a class="spread-tile" href="/books/the-homeowners-year/#look-inside">
-        <img src="/images/look-inside/the-homeowners-year/p49-diy-vs-licensed-pro-600.webp" alt="Interior page: DIY vs. Call a Licensed Pro" width="600" height="776" fetchpriority="high">
-        <span>Interior · DIY vs. Licensed Pro</span>
+      <a class="cover-tile" href="/books/home-emergency-playbook/">
+        <span class="cover-stage"><img src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="440" height="569" fetchpriority="high"></span>
+        <span class="cover-cap">Home Emergency Playbook</span>
       </a>
-      <a class="spread-tile" href="/books/the-homeowners-year/#look-inside">
-        <img src="/images/look-inside/the-homeowners-year/p01-spring-fridge-checklist-600.webp" alt="Printable Spring Fridge Checklist" width="600" height="776" loading="lazy">
-        <span>Printable · Spring Checklist</span>
+      <a class="cover-tile" href="/books/the-renovation-playbook/">
+        <span class="cover-stage"><img src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="440" height="569"></span>
+        <span class="cover-cap">The Renovation Playbook</span>
       </a>
-      <a class="spread-tile" href="/books/the-homeowners-year/#look-inside">
-        <img src="/images/look-inside/the-homeowners-year/tracker-screenshot-600.webp" alt="Companion Excel maintenance tracker preview" width="600" height="450" loading="lazy">
-        <span>Tracker · Excel Workbook</span>
+      <a class="cover-tile" href="/books/the-homeowners-fix-it-manual/">
+        <span class="cover-stage"><img src="/images/books/the-homeowners-fix-it-manual-final.webp" alt="Cover of The Homeowner's Fix-It Manual" width="440" height="569"></span>
+        <span class="cover-cap">The Homeowner's Fix-It Manual</span>
       </a>
     </div>
   </div>
