@@ -252,6 +252,13 @@ section.block.fine-note#general-information{padding:26px 0 30px;border-top:1px s
 }
 .buy-repeat .buy-delivery{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--ink)}
 .buy .buy-note.buy-refund-line{margin-top:2px}
+/* Kit buy box polish (2026-12-26): smaller price + included books list */
+.hero-kit-2col .buy .buy-price,.buy-repeat .buy-price{font-size:27px}
+.buy .buy-books{list-style:disc;margin:8px 0 0;padding:0 0 0 18px;font-size:13.5px;line-height:1.4;color:var(--ink)}
+.buy .buy-books li{margin:0 0 1px;padding:0}
+.buy .buy-books li:last-child{margin-bottom:0}
+.buy .buy-books li::marker{color:var(--green)}
+@media(max-width:720px){.hero-kit .buy .buy-books{width:max-content;max-width:100%;margin-left:auto;margin-right:auto;text-align:left}}
 </style>
 <script type="application/ld+json">
 {
@@ -396,6 +403,11 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
         <a class="btn buy-btn" href="https://devideg.gumroad.com/l/geymor" target="_blank" rel="noopener">Get the 3-Book Bundle</a>
         <p class="buy-delivery">Instant download · 3 PDF guides + printable sheets &amp; trackers</p>
       </div>
+      <ul class="buy-books">
+        <li>The Homeowner's Year</li>
+        <li>Home Emergency Playbook</li>
+        <li>The Renovation Playbook</li>
+      </ul>
       <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
       <p class="buy-note buy-refund-line">30-day refund.</p>
     </div>
@@ -462,6 +474,11 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <a class="btn buy-btn" href="https://devideg.gumroad.com/l/geymor" target="_blank" rel="noopener">Get the 3-Book Bundle · US$49.99</a>
     <p class="buy-delivery">Instant download · 3 PDF guides + 24 printable sheets + 2 Excel trackers</p>
   </div>
+  <ul class="buy-books">
+    <li>The Homeowner's Year</li>
+    <li>Home Emergency Playbook</li>
+    <li>The Renovation Playbook</li>
+  </ul>
   <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
   <p class="buy-note buy-refund-line">30-day refund.</p>
 </div>
