@@ -19,7 +19,7 @@
 @font-face{font-family:Inter;src:url("/fonts/inter.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant-italic.woff2") format("woff2");font-weight:500 600;font-style:italic;font-display:swap}
-:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--maroon:#5A1A1E;--maroon-dark:#461215;--stone:#565550;--line:#DDD5C6;--card:#FBF8F2}
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
@@ -42,8 +42,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offs
 .jumps{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:26px}
 .jumps a{display:inline-flex;align-items:center;min-height:44px;font-family:"Cormorant Garamond",Georgia,serif;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--green);text-decoration:none;border-bottom:1px solid var(--brass)}
 .jumps a:hover{color:var(--maroon)}
-.btn{display:inline-block;background:#5A1A1E;color:var(--paper);padding:15px 30px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:.2em;transition:background .2s;box-shadow:inset 0 0 0 1px #A8834A, inset 0 0 0 4px #5A1A1E, inset 0 0 0 5px rgba(168,131,74,.6);margin-top:28px}
-.btn:hover{background:#461215}
+.btn{display:inline-block;background:var(--green);color:var(--paper);padding:15px 30px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:.2em;transition:background .2s;box-shadow:none;margin-top:28px}
+.btn:hover{background:var(--green-hover)}
 section{padding:72px 0;border-top:1px solid var(--line);scroll-margin-top:16px}
 section h2{font-size:clamp(32px,4.2vw,44px);margin-bottom:24px}
 .sec-lead{max-width:720px;color:#2c2e2d}
@@ -64,7 +64,7 @@ section h2{font-size:clamp(32px,4.2vw,44px);margin-bottom:24px}
 .built h3{font-size:28px;margin-bottom:22px}
 .built ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;counter-reset:built}
 .built li{counter-increment:built;color:var(--stone);font-size:15.5px}
-.built li:before{content:counter(built);display:block;font-family:"Cormorant Garamond",Georgia,serif;color:#5A1A1E;font-size:22px;letter-spacing:.1em;margin-bottom:4px}
+.built li:before{content:counter(built);display:block;font-family:"Cormorant Garamond",Georgia,serif;color:var(--green);font-size:22px;letter-spacing:.1em;margin-bottom:4px}
 .built li strong{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:23px;line-height:1.2;color:var(--ink);margin-bottom:6px}
 .tool-note{margin:30px 0 0;font-size:16px;color:#2c2e2d}
 .terms-link{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:14.5px;color:var(--stone)}
@@ -90,7 +90,7 @@ section h2{font-size:clamp(32px,4.2vw,44px);margin-bottom:24px}
 .pros h3{font-size:27px;margin:30px 0 8px}
 .pros p{color:#2c2e2d}
 .pros .cobrand{background:var(--card);border:1px solid var(--line);padding:14px 18px;margin:14px 0;font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;letter-spacing:.04em;color:var(--green)}
-.privacy-box{background:#FBF8F2;border:1px solid #DDD5C6;border-left:3px solid var(--brass);padding:16px 20px}
+.privacy-box{background:#FFFCF7;border:1px solid #D8D1C4;border-left:3px solid var(--brass);padding:16px 20px}
 .card-preview{margin:0}
 .card-preview img{display:block;width:100%;height:auto;border:1px solid var(--line);box-shadow:6px 8px 18px rgba(0,0,0,.12)}
 .card-preview figcaption{font-size:14px;color:var(--stone);margin-top:12px;text-align:center}
@@ -144,12 +144,31 @@ footer a{color:var(--stone)}footer a{display:inline-block;min-height:24px;line-h
 <body>
 <div class="wrap">
 <!-- site-header:start -->
-<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">House &amp; Garden</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="/for-creators/">For creators</a></div></nav>
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">Guides</a><a href="/free/">Free Tools</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/#about">About</a></div></nav>
 <style>
-/* shared header (partials/header.html): one menu on every page, compact toggle menu on phones */
-nav.site-nav{position:relative}
+/* shared header + permanent color-role discipline (partials/header.html) */
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
+body{background:var(--paper);color:var(--ink)}
+h1,h2,h3{color:var(--green)}
+/* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
+.btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
+.btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
+.btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
+.btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+/* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
+.label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
+footer{color:var(--stone)}
+footer .cinzel{color:var(--green)}
+.btn,a.btn,button.btn,.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
+nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
-nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;padding:8px 12px;min-height:40px;cursor:pointer}
+nav.site-nav .brand{color:var(--green)}
+nav.site-nav .links a{color:var(--stone);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500}
+nav.site-nav .links a:hover{color:var(--green)}
+nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
 nav.site-nav .nav-toggle[hidden]{display:none}
 nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
 nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{content:"";position:absolute;left:0}
@@ -159,7 +178,7 @@ nav.site-nav .nav-toggle:focus-visible,nav.site-nav .links a:focus-visible{outli
 @media(max-width:860px){
 nav.site-nav{flex-wrap:nowrap;gap:12px;padding:14px 0}
 nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
-nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FBF8F2);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(26,28,27,.12);padding:6px 0;flex-direction:column;gap:0}
+nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
 nav.site-nav.is-open .links{display:flex}
 nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
 nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
@@ -189,7 +208,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <section id="books">
 <h2>Look Inside the Books</h2>
-<p class="sec-lead">Three of our Homecraft books are finished, in print and on sale. The pages below are real pages from the books, so you can judge the writing, the drawings and the printable sheets for yourself.</p>
+<p class="sec-lead">Four of our Homecraft books are finished and on sale. The pages below are real pages from the books, so you can judge the writing, the drawings and the printable sheets for yourself.</p>
 
 <article class="book-row">
 <a href="/books/the-homeowners-year/" tabindex="-1" aria-hidden="true"><img class="cover" src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="440" height="704" loading="lazy" decoding="async"></a>
@@ -233,6 +252,21 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </div>
 </article>
 
+
+<article class="book-row">
+<a href="/books/the-renovation-playbook/" tabindex="-1" aria-hidden="true"><img class="cover" src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="440" height="569" loading="lazy" decoding="async"></a>
+<div class="book-text">
+<h3>The Renovation Playbook</h3>
+<p class="pages">PDF (US Letter &amp; A4) · 5 printable sheets · 4-tab tracker</p>
+<p class="desc">A practical renovation planner and contractor bid system for writing one clear brief, comparing three quotes side by side, tying payments to finished work, and keeping the budget honest from start to finish.</p>
+<a class="more" href="/books/the-renovation-playbook/">See The Renovation Playbook</a>
+</div>
+<div class="looks">
+<a href="/books/the-renovation-playbook/"><img src="/images/look-inside/the-renovation-playbook/gallery-02-spread.webp" srcset="/images/look-inside/the-renovation-playbook/gallery-02-spread-600.webp 600w, /images/look-inside/the-renovation-playbook/gallery-02-spread.webp 1280w" sizes="(max-width: 480px) 45vw, (max-width: 860px) 250px, 143px" alt="Open spread of The Renovation Playbook showing the renovation planning system" width="1280" height="720" loading="lazy" decoding="async"></a>
+<a href="/books/the-renovation-playbook/"><img src="/images/look-inside/the-renovation-playbook/gallery-03-sheets.webp" srcset="/images/look-inside/the-renovation-playbook/gallery-03-sheets-600.webp 600w, /images/look-inside/the-renovation-playbook/gallery-03-sheets.webp 1280w" sizes="(max-width: 480px) 45vw, (max-width: 860px) 250px, 143px" alt="Printable contractor bid comparison and budget sheets from The Renovation Playbook" width="1280" height="720" loading="lazy" decoding="async"></a>
+</div>
+</article>
+
 <div class="built">
 <h3>How our books are built</h3>
 <ol>
@@ -250,7 +284,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="cards">
 <article class="pcard">
 <h3>A free review copy.</h3>
-<p>Ask for any of the three books and we will send you the full PDF. There is no cost and nothing to sign.</p>
+<p>Ask for any of the four books and we will send you the full PDF. There is no cost and nothing to sign.</p>
 </article>
 <article class="pcard">
 <h3>A 60 percent affiliate share.</h3>
@@ -312,10 +346,11 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 </div>
 <!-- site-footer:start -->
-<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/more-guides/">More guides</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<footer><span class="cinzel">CASA SCRIPTA</span>© 2026 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Researched from the listed public sources, drafted with AI assistance, and directed, edited, and approved by Devid Egli.</footer>
 <style>
 /* shared footer (partials/footer.html) */
 footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
+footer a:hover{color:var(--green)}
 </style>
 <!-- site-footer:end -->
 <!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->

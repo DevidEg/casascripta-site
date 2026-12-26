@@ -21,7 +21,7 @@
 @font-face{font-family:Inter;src:url("/fonts/inter.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant-italic.woff2") format("woff2");font-weight:500 600;font-style:italic;font-display:swap}
-:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--maroon:#5A1A1E;--maroon-dark:#461215;--stone:#565550;--line:#DDD5C6;--card:#FBF8F2}
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
 *{box-sizing:border-box;margin:0}
 body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.75;font-size:17.5px;-webkit-font-smoothing:antialiased}
 .wrap{max-width:980px;margin:0 auto;padding:0 28px}
@@ -63,7 +63,7 @@ footer a{color:var(--stone)}footer a{display:inline-block;min-height:24px;line-h
 .book-cover{width:280px;max-width:100%;height:auto;display:block;box-shadow:6px 8px 18px rgba(0,0,0,.18)}
 .pin-wrap{margin:36px 0 8px}
 .pin-img{width:100%;height:auto;display:block;border:1px solid var(--line)}
-/* ckbox */.ckbox{margin:28px 0 30px;padding:26px 28px;background:#FBF8F2;border:1px solid #DDD5C6;max-width:620px}.ckbox .cklabel{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin:0 0 8px}.ckbox .ckh{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.15;margin:0 0 8px;color:#1A1C1B}.ckbox .ckp{margin:0 0 16px;color:#565550;font-size:15px;line-height:1.6}.ckbox form{display:flex;gap:10px;flex-wrap:wrap;margin:0}.ckbox .cksr{position:absolute;left:-9999px}.ckbox input{flex:1;min-width:220px;padding:12px 14px;border:1px solid #6B6A64;background:#fff;font:inherit;font-size:15px;color:#1A1C1B}.ckbox button{border:0;cursor:pointer;display:inline-block;background:#5A1A1E;color:#F4F0E8;padding:13px 22px;border-radius:2px;font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.2em;box-shadow:inset 0 0 0 1px #A8834A,inset 0 0 0 4px #5A1A1E,inset 0 0 0 5px rgba(168,131,74,.6)}.ckbox button:hover{background:#461215}
+/* ckbox */.ckbox{margin:28px 0 30px;padding:26px 28px;background:#FFFCF7;border:1px solid #D8D1C4;max-width:620px}.ckbox .cklabel{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin:0 0 8px}.ckbox .ckh{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.15;margin:0 0 8px;color:#202822}.ckbox .ckp{margin:0 0 16px;color:#505852;font-size:15px;line-height:1.6}.ckbox form{display:flex;gap:10px;flex-wrap:wrap;margin:0}.ckbox .cksr{position:absolute;left:-9999px}.ckbox input{flex:1;min-width:220px;padding:12px 14px;border:1px solid #6B6A64;background:#fff;font:inherit;font-size:15px;color:#202822}.ckbox button{border:0;cursor:pointer;display:inline-block;background:var(--green);color:#F3F0E9;padding:13px 22px;border-radius:2px;font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.2em;box-shadow:none;}.ckbox button:hover{background:var(--green-hover)}
 /* ckgen: general checklist box + pick pop-up (copied from /free/) */
 .cksmall{margin:0;color:var(--stone);font-size:15px;line-height:1.6}
 .ckbox button:focus-visible,.dopt:focus-visible,.dclose:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
@@ -84,8 +84,8 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 .ckgen+.gpriv:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
 #pick h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.15}
 #sources+ul,#sources-list>ul{overflow-wrap:anywhere}
-.btn{display:inline-block;background:#5A1A1E;color:var(--paper);padding:15px 30px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:.2em;transition:background .2s;box-shadow:inset 0 0 0 1px #A8834A, inset 0 0 0 4px #5A1A1E, inset 0 0 0 5px rgba(168,131,74,.6)}
-.btn:hover{background:#461215}
+.btn{display:inline-block;background:var(--green);color:var(--paper);padding:15px 30px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:.2em;transition:background .2s;box-shadow:none;}
+.btn:hover{background:var(--green-hover)}
 .btn.ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
 .srctoggle[hidden]{display:none}
 .srctoggle{border:0;cursor:pointer;margin-top:4px}
@@ -93,13 +93,13 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 #sources-list{padding-top:18px}
 /* ckselect (Devid 22:14): a card or option click only selects the file; the form button names it and sends */
 .ckbox .ckopts{display:flex;flex-wrap:wrap;gap:10px;flex-basis:100%;width:100%;margin:0 0 6px}
-.ckbox .ckopt{appearance:none;cursor:pointer;background:#fff;border:1px solid #DDD5C6;box-shadow:none;color:#1A1C1B;padding:11px 14px 11px 38px;position:relative;text-align:left;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;letter-spacing:0;line-height:1.25;border-radius:2px}
-.ckbox .ckopt:hover{background:#fff;border-color:#A8834A}
+.ckbox .ckopt{appearance:none;cursor:pointer;background:#fff;border:1px solid #D8D1C4;box-shadow:none;color:#202822;padding:11px 14px 11px 38px;position:relative;text-align:left;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;letter-spacing:0;line-height:1.25;border-radius:2px}
+.ckbox .ckopt:hover{background:#fff;border-color:#A58A55}
 .ckopt:before,.card[aria-checked]:before{content:"";position:absolute;left:13px;top:50%;width:14px;height:14px;margin-top:-8px;border:1px solid #6B6A64;border-radius:50%;background:#fff;box-sizing:border-box}
 .ckbox .ckopt[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 1px #1F3D33;background:#F1F4F2}
 .ckopt[aria-checked="true"]:before,.card[aria-checked="true"]:before{border:4px solid #1F3D33;background:#fff}
-.ckbox .ckopt:focus-visible,.card[aria-checked]:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
-.ck-need .ckopt,.ck-need .card[aria-checked]{border-color:#A8834A;box-shadow:inset 0 0 0 1px #A8834A}
+.ckbox .ckopt:focus-visible,.card[aria-checked]:focus-visible{outline:2px solid #A58A55;outline-offset:3px}
+.ck-need .ckopt,.ck-need .card[aria-checked]{border-color:#A58A55;box-shadow:inset 0 0 0 1px #A58A55}
 .card[aria-checked]{position:relative;cursor:pointer}
 .card[aria-checked]:before{top:18px;left:18px;margin:0;width:22px;height:22px;z-index:1}
 .card[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
@@ -111,12 +111,31 @@ dialog#pick::backdrop{background:rgba(26,28,27,.55)}
 <body>
 <div class="wrap">
 <!-- site-header:start -->
-<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">House &amp; Garden</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="/for-creators/">For creators</a></div></nav>
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">Guides</a><a href="/free/">Free Tools</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/#about">About</a></div></nav>
 <style>
-/* shared header (partials/header.html): one menu on every page, compact toggle menu on phones */
-nav.site-nav{position:relative}
+/* shared header + permanent color-role discipline (partials/header.html) */
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
+body{background:var(--paper);color:var(--ink)}
+h1,h2,h3{color:var(--green)}
+/* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
+.btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
+.btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
+.btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
+.btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+/* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
+.label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
+footer{color:var(--stone)}
+footer .cinzel{color:var(--green)}
+.btn,a.btn,button.btn,.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
+nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
-nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;padding:8px 12px;min-height:40px;cursor:pointer}
+nav.site-nav .brand{color:var(--green)}
+nav.site-nav .links a{color:var(--stone);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500}
+nav.site-nav .links a:hover{color:var(--green)}
+nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
 nav.site-nav .nav-toggle[hidden]{display:none}
 nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
 nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{content:"";position:absolute;left:0}
@@ -126,7 +145,7 @@ nav.site-nav .nav-toggle:focus-visible,nav.site-nav .links a:focus-visible{outli
 @media(max-width:860px){
 nav.site-nav{flex-wrap:nowrap;gap:12px;padding:14px 0}
 nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
-nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FBF8F2);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(26,28,27,.12);padding:6px 0;flex-direction:column;gap:0}
+nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
 nav.site-nav.is-open .links{display:flex}
 nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
 nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
@@ -146,7 +165,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <h1>Why does my dog bark when I leave? How to tell what's behind it</h1>
 <p class="byline">By <a href="/#about">Devid Egli</a>, Casa Scripta</p>
 <p class="updated">Last updated 21 November 2026</p>
-<p class="how"><strong>How this was written:</strong> researched from the sources listed below and drafted with AI assistance and reviewed by Devid. Not reviewed by a vet.</p>
+<p class="how"><strong>How this was written:</strong> Researched from the listed public sources, drafted with AI assistance, and directed, edited, and approved by Devid Egli. Not reviewed by a vet.</p>
 <p class="book-link"><a href="/books/alone-at-home/"><img class="book-cover" fetchpriority="high" src="/images/books/alone-at-home-final.webp" alt="Cover of Alone at Home, Dog Edition" width="440" height="660"></a></p>
 <p>You pick up your keys, step outside, and before the door clicks shut, it starts. Barking. Maybe howling. Your neighbor mentions it, or you catch it on a doorbell camera. So you wonder: why does my dog bark when I leave? The answer matters. Barking when you go and barking at the mail carrier are two different problems. They need different fixes. Here's how to work out which one you have, and what to do next.</p>
 <blockquote>
@@ -278,10 +297,11 @@ The aim is to come back before your dog gets upset. Keep your absences shorter t
 </article>
 </div>
 <!-- site-footer:start -->
-<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/more-guides/">More guides</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<footer><span class="cinzel">CASA SCRIPTA</span>© 2026 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Researched from the listed public sources, drafted with AI assistance, and directed, edited, and approved by Devid Egli.</footer>
 <style>
 /* shared footer (partials/footer.html) */
 footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
+footer a:hover{color:var(--green)}
 </style>
 <!-- site-footer:end -->
 <script>

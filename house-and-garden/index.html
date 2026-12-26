@@ -19,7 +19,7 @@
 @font-face{font-family:Inter;src:url("/fonts/inter.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant-italic.woff2") format("woff2");font-weight:500 600;font-style:italic;font-display:swap}
-:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--maroon:#5A1A1E;--maroon-dark:#461215;--stone:#565550;--line:#DDD5C6}
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
@@ -38,8 +38,8 @@ nav .links a:hover{color:var(--green)}
 .hero .year{font-family:"Cormorant Garamond",Georgia,serif;color:#1F3D33;letter-spacing:.5em;font-size:13px;margin-top:16px}
 .rule{width:64px;height:1px;background:var(--brass);margin:30px auto}
 .hero h1{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:400;font-size:clamp(22px,2.8vw,27px);color:var(--stone);margin:0 0 40px;letter-spacing:0;line-height:1.7}
-.btn{display:inline-block;background:#5A1A1E;color:var(--paper);padding:15px 30px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:.2em;transition:background .2s}
-.btn:hover{background:#461215}.btn{box-shadow:inset 0 0 0 1px #A8834A, inset 0 0 0 4px #5A1A1E, inset 0 0 0 5px rgba(168,131,74,.6)}
+.btn{display:inline-block;background:var(--green);color:var(--paper);padding:15px 30px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:.2em;transition:background .2s}
+.btn:hover{background:var(--green-hover)}
 .btn.ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
 section{padding:96px 0;border-top:1px solid var(--line)}
 .label{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin-bottom:16px}
@@ -48,16 +48,16 @@ section h2{font-size:clamp(34px,4.6vw,48px);margin-bottom:24px}
 .lead{max-width:660px;font-size:19px;color:#2c2e2d}
 .lead a{color:var(--green);text-decoration-color:var(--brass);text-underline-offset:3px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:56px}
-.step .n{font-family:"Cormorant Garamond",Georgia,serif;color:#5A1A1E;font-size:22px;letter-spacing:.1em}
+.step .n{font-family:"Cormorant Garamond",Georgia,serif;color:var(--green);font-size:22px;letter-spacing:.1em}
 .step h3{font-size:25px;margin:8px 0 8px}
 .step p{color:var(--stone);font-size:15.5px}
 .samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin-top:12px}
-.sample{display:flex;gap:24px;align-items:center;background:#FBF8F2;border:1px solid var(--line);padding:26px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.sample{display:flex;gap:24px;align-items:center;background:#FFFCF7;border:1px solid var(--line);padding:26px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
 .sample:hover{border-color:var(--brass);transform:translateY(-2px)}
 .cover{flex:none;width:96px;height:132px;background:var(--green);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:14px 8px;box-shadow:inset 0 0 0 5px var(--green),inset 0 0 0 6px var(--brass),6px 8px 18px rgba(0,0,0,.18);font-family:"Cormorant Garamond",Georgia,serif;text-align:center}
 .cover.alt{background:#2A2622;box-shadow:inset 0 0 0 5px #2A2622,inset 0 0 0 6px var(--brass),6px 8px 18px rgba(0,0,0,.18)}
 .coverimg{flex:none;width:96px;height:144px;object-fit:cover;display:block;box-shadow:6px 8px 18px rgba(0,0,0,.18)}
-.cover i{font-style:normal;font-size:8px;letter-spacing:.25em;color:#F4F0E8}
+.cover i{font-style:normal;font-size:8px;letter-spacing:.25em;color:#F3F0E9}
 .cover b{font-weight:500;font-size:11px;letter-spacing:.12em;line-height:1.4}
 .sample h3{font-size:24px}
 .subcat{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:26px;color:var(--green);margin:40px 0 16px}
@@ -116,7 +116,7 @@ footer .cinzel{font-size:12px;color:var(--ink);display:block;margin-bottom:6px}
   }
   .hero-free {
     display: block;
-    background: #FBF8F2;
+    background: #FFFCF7;
     border: 1px solid var(--line);
     padding: 14px 16px 16px;
     text-align: center;
@@ -144,7 +144,7 @@ footer .cinzel{font-size:12px;color:var(--ink);display:block;margin-bottom:6px}
 .topic ul{list-style:none;margin:0;padding:0}.topic li{margin:6px 0}.topic a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px}
 @media(max-width:720px){.topics{grid-template-columns:1fr;gap:12px}#topics{padding:0 0 44px}.topic{padding:16px 18px}.hero .hero-sub{font-size:15px;margin:-6px auto 14px;padding:0 8px}}
 footer a{display:inline-block;min-height:24px;line-height:24px}
-.bundle{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center;margin-top:28px;padding:22px 26px;background:#FBF8F2;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s}
+.bundle{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center;margin-top:28px;padding:22px 26px;background:#FFFCF7;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s}
 .bundle:hover{border-color:var(--brass)}
 .bundle img{width:100%;height:auto;display:block;border:1px solid var(--line)}
 .bundle h3{font-size:26px;margin:0}
@@ -176,12 +176,31 @@ footer a{display:inline-block;min-height:24px;line-height:24px}
 <body>
 <div class="wrap">
 <!-- site-header:start -->
-<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">House &amp; Garden</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="/for-creators/">For creators</a></div></nav>
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">Guides</a><a href="/free/">Free Tools</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/#about">About</a></div></nav>
 <style>
-/* shared header (partials/header.html): one menu on every page, compact toggle menu on phones */
-nav.site-nav{position:relative}
+/* shared header + permanent color-role discipline (partials/header.html) */
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
+body{background:var(--paper);color:var(--ink)}
+h1,h2,h3{color:var(--green)}
+/* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
+.btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
+.btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
+.btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
+.btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+/* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
+.label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
+footer{color:var(--stone)}
+footer .cinzel{color:var(--green)}
+.btn,a.btn,button.btn,.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
+nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
-nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;padding:8px 12px;min-height:40px;cursor:pointer}
+nav.site-nav .brand{color:var(--green)}
+nav.site-nav .links a{color:var(--stone);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500}
+nav.site-nav .links a:hover{color:var(--green)}
+nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
 nav.site-nav .nav-toggle[hidden]{display:none}
 nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
 nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{content:"";position:absolute;left:0}
@@ -191,7 +210,7 @@ nav.site-nav .nav-toggle:focus-visible,nav.site-nav .links a:focus-visible{outli
 @media(max-width:860px){
 nav.site-nav{flex-wrap:nowrap;gap:12px;padding:14px 0}
 nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
-nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FBF8F2);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(26,28,27,.12);padding:6px 0;flex-direction:column;gap:0}
+nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
 nav.site-nav.is-open .links{display:flex}
 nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
 nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
@@ -211,17 +230,17 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <h1>House &amp; Garden</h1>
 <p class="lead">Practical playbooks for running, protecting, and improving your home.</p>
 <p class="sub">Clear steps, printable tools and guidance on when to ask a professional.</p>
-<p style="margin-top:22px"><a class="btn" href="#free" style="text-transform:uppercase">Choose a free home checklist</a></p>
+<p style="margin-top:22px"><a class="btn" href="#free" >Choose a free home checklist</a></p>
 </header>
 <section id="guides">
 <div class="label">THE GUIDES</div>
 <h2>Homecraft</h2>
 <div class="samples" style="grid-template-columns:1fr">
-<a class="sample" href="/books/the-homeowners-year/"><img class="coverimg" src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner&#x27;s Year" width="96" height="144" loading="lazy"><div><h3>The Homeowner's Year</h3><p>A seasonal home maintenance playbook &amp; tracker kit to prevent costly repairs</p><p class="price">US$24.99</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/home-emergency-playbook/"><img class="coverimg" src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="96" height="144" loading="lazy"><div><h3>Home Emergency Playbook</h3><p>Shutoffs, 72-hour storm &amp; outage plans, leaks, and home inventory</p><p class="price">US$21.99</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/the-renovation-playbook/"><img class="coverimg" src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="96" height="144" loading="lazy"><div><h3>The Renovation Playbook</h3><p>Run a renovation without getting burned on budget or contractors. A bid system, 5 printable sheets, and a 4-tab tracker.</p><p class="price">US$22.99</p><span>SEE THE BOOK →</span></div></a>
-<a class="sample" href="/books/the-homeowners-fix-it-manual/"><img class="coverimg" src="/images/books/the-homeowners-fix-it-manual-final.webp" alt="Cover of The Homeowner&#x27;s Fix-It Manual" width="96" height="144" loading="lazy"><div><h3>The Homeowner&#x27;s Fix-It Manual</h3><p>A diagnose-first repair manual for walls, doors, windows, toilets, taps and drains, with 32 drawings and 10 printable sheets. Know when to call a licensed pro.</p><p class="price">US$21.99</p><span>SEE THE BOOK →</span></div></a></div>
-<a class="bundle" href="/books/homecraft-homeowner-kit/"><img src="/images/books/homecraft-homeowner-kit.webp" alt="The Homecraft Homeowner Kit: covers of the three Homecraft books" width="1280" height="720" loading="lazy"><div><h3>The Homecraft Homeowner Kit</h3><p>Three practical playbooks for running, protecting, and improving your home.</p><p class="bprice"><span class="bnow">US$49.99</span> <del>US$69.97</del></p><p class="bseparately">Bought separately: The Homeowner's Year <span class="nw">US$24.99</span>, Home Emergency Playbook <span class="nw">US$21.99</span>, The Renovation Playbook <span class="nw">US$22.99</span></p><span>SEE THE KIT →</span></div></a>
+<a class="sample" href="/books/the-homeowners-year/"><img class="coverimg" src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner&#x27;s Year" width="96" height="144" loading="lazy"><div><h3>The Homeowner's Year</h3><p>A seasonal home maintenance playbook &amp; tracker kit to prevent costly repairs</p><p class="price">US$24.99</p><span>View the guide →</span></div></a>
+<a class="sample" href="/books/home-emergency-playbook/"><img class="coverimg" src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="96" height="144" loading="lazy"><div><h3>Home Emergency Playbook</h3><p>Shutoffs, 72-hour storm &amp; outage plans, leaks, and home inventory</p><p class="price">US$21.99</p><span>View the guide →</span></div></a>
+<a class="sample" href="/books/the-renovation-playbook/"><img class="coverimg" src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="96" height="144" loading="lazy"><div><h3>The Renovation Playbook</h3><p>Run a renovation without getting burned on budget or contractors. A bid system, 5 printable sheets, and a 4-tab tracker.</p><p class="price">US$22.99</p><span>View the guide →</span></div></a>
+<a class="sample" href="/books/the-homeowners-fix-it-manual/"><img class="coverimg" src="/images/books/the-homeowners-fix-it-manual-final.webp" alt="Cover of The Homeowner&#x27;s Fix-It Manual" width="96" height="144" loading="lazy"><div><h3>The Homeowner&#x27;s Fix-It Manual</h3><p>A diagnose-first repair manual for walls, doors, windows, toilets, taps and drains, with 32 drawings and 10 printable sheets. Know when to call a licensed pro.</p><p class="price">US$21.99</p><span>View the guide →</span></div></a></div>
+<a class="bundle" href="/books/homecraft-homeowner-kit/"><img src="/images/books/homecraft-homeowner-kit.webp" alt="The Homecraft Homeowner Kit: covers of the three Homecraft books" width="1280" height="720" loading="lazy"><div><h3>The Homecraft Homeowner Kit</h3><p>Three practical playbooks for running, protecting, and improving your home.</p><p class="bprice"><span class="bnow">US$49.99</span> <del>US$69.97</del></p><p class="bseparately">Bought separately: The Homeowner's Year <span class="nw">US$24.99</span>, Home Emergency Playbook <span class="nw">US$21.99</span>, The Renovation Playbook <span class="nw">US$22.99</span></p><span>View the 3-book bundle →</span></div></a>
 </section>
 <section id="free">
 <div class="label">FREE PRINTABLES</div>
@@ -246,10 +265,11 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </section>
 </div>
 <!-- site-footer:start -->
-<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/more-guides/">More guides</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<footer><span class="cinzel">CASA SCRIPTA</span>© 2026 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Researched from the listed public sources, drafted with AI assistance, and directed, edited, and approved by Devid Egli.</footer>
 <style>
 /* shared footer (partials/footer.html) */
 footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
+footer a:hover{color:var(--green)}
 </style>
 <!-- site-footer:end -->
 <!-- GoatCounter visit counter (no cookies, no banner); account casascripta. Loaded after the page load event so it stays off the LCP path. -->

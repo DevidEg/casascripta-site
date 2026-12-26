@@ -23,7 +23,7 @@
 @font-face{font-family:Inter;src:url("/fonts/inter.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant-italic.woff2") format("woff2");font-weight:500 600;font-style:italic;font-display:swap}
-:root{--ink:#1A1C1B;--paper:#F4F0E8;--green:#1F3D33;--brass:#A8834A;--maroon:#5A1A1E;--maroon-dark:#461215;--stone:#565550;--line:#DDD5C6;--card:#FBF8F2}
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
@@ -36,8 +36,8 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0
 .brand b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:15px;letter-spacing:.2em}
 nav .links a{color:var(--stone);text-decoration:none;font-size:14px;margin-left:26px;letter-spacing:.04em}
 nav .links a:hover{color:var(--green)}
-.btn{display:inline-block;background:#5A1A1E;color:var(--paper);padding:15px 30px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:.2em;transition:background .2s;box-shadow:inset 0 0 0 1px #A8834A, inset 0 0 0 4px #5A1A1E, inset 0 0 0 5px rgba(168,131,74,.6)}
-.btn:hover{background:#461215}
+.btn{display:inline-block;background:var(--green);color:var(--paper);padding:15px 30px;border-radius:2px;text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:.2em;transition:background .2s;box-shadow:none;}
+.btn:hover{background:var(--green-hover)}
 .label{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin-bottom:16px}
 .label:before{content:"";display:inline-block;width:28px;height:1px;background:var(--brass);vertical-align:middle;margin-right:12px}
 .hero-book{display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:center;padding:64px 0 72px}
@@ -70,7 +70,7 @@ footer a{color:var(--stone)}footer a{display:inline-block;min-height:24px;line-h
   .author{grid-template-columns:1fr;text-align:center}
   .author img{margin:0 auto}
 }
-/* ckbox */.ckbox{margin:28px 0 30px;padding:26px 28px;background:#FBF8F2;border:1px solid #DDD5C6;max-width:620px}.ckbox .cklabel{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin:0 0 8px}.ckbox .ckh{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.15;margin:0 0 8px;color:#1A1C1B}.ckbox .ckp{margin:0 0 16px;color:#565550;font-size:15px;line-height:1.6}.ckbox form{display:flex;gap:10px;flex-wrap:wrap;margin:0}.ckbox .cksr{position:absolute;left:-9999px}.ckbox input{flex:1;min-width:220px;padding:12px 14px;border:1px solid #6B6A64;background:#fff;font:inherit;font-size:15px;color:#1A1C1B}.ckbox button{border:0;cursor:pointer;display:inline-block;background:#5A1A1E;color:#F4F0E8;padding:13px 22px;border-radius:2px;font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.2em;box-shadow:inset 0 0 0 1px #A8834A,inset 0 0 0 4px #5A1A1E,inset 0 0 0 5px rgba(168,131,74,.6)}.ckbox button:hover{background:#461215}
+/* ckbox */.ckbox{margin:28px 0 30px;padding:26px 28px;background:#FFFCF7;border:1px solid #D8D1C4;max-width:620px}.ckbox .cklabel{font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.3em;color:#1F3D33;margin:0 0 8px}.ckbox .ckh{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;line-height:1.15;margin:0 0 8px;color:#202822}.ckbox .ckp{margin:0 0 16px;color:#505852;font-size:15px;line-height:1.6}.ckbox form{display:flex;gap:10px;flex-wrap:wrap;margin:0}.ckbox .cksr{position:absolute;left:-9999px}.ckbox input{flex:1;min-width:220px;padding:12px 14px;border:1px solid #6B6A64;background:#fff;font:inherit;font-size:15px;color:#202822}.ckbox button{border:0;cursor:pointer;display:inline-block;background:var(--green);color:#F3F0E9;padding:13px 22px;border-radius:2px;font-family:"Cormorant Garamond",Georgia,serif;font-size:12px;letter-spacing:.2em;box-shadow:none;}.ckbox button:hover{background:var(--green-hover)}
 /* ckgen: general checklist box + pick pop-up (copied from /free/) */
 .cksmall{margin:0;color:var(--stone);font-size:15px;line-height:1.6}
 .ckbox button:focus-visible,.dopt:focus-visible,.dclose:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
@@ -148,13 +148,13 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 }
 /* ckselect (Devid 22:14): a card or option click only selects the file; the form button names it and sends */
 .ckbox .ckopts{display:flex;flex-wrap:wrap;gap:10px;flex-basis:100%;width:100%;margin:0 0 6px}
-.ckbox .ckopt{appearance:none;cursor:pointer;background:#fff;border:1px solid #DDD5C6;box-shadow:none;color:#1A1C1B;padding:11px 14px 11px 38px;position:relative;text-align:left;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;letter-spacing:0;line-height:1.25;border-radius:2px}
-.ckbox .ckopt:hover{background:#fff;border-color:#A8834A}
+.ckbox .ckopt{appearance:none;cursor:pointer;background:#fff;border:1px solid #D8D1C4;box-shadow:none;color:#202822;padding:11px 14px 11px 38px;position:relative;text-align:left;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;letter-spacing:0;line-height:1.25;border-radius:2px}
+.ckbox .ckopt:hover{background:#fff;border-color:#A58A55}
 .ckopt:before,.card[aria-checked]:before{content:"";position:absolute;left:13px;top:50%;width:14px;height:14px;margin-top:-8px;border:1px solid #6B6A64;border-radius:50%;background:#fff;box-sizing:border-box}
 .ckbox .ckopt[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 1px #1F3D33;background:#F1F4F2}
 .ckopt[aria-checked="true"]:before,.card[aria-checked="true"]:before{border:4px solid #1F3D33;background:#fff}
-.ckbox .ckopt:focus-visible,.card[aria-checked]:focus-visible{outline:2px solid #A8834A;outline-offset:3px}
-.ck-need .ckopt,.ck-need .card[aria-checked]{border-color:#A8834A;box-shadow:inset 0 0 0 1px #A8834A}
+.ckbox .ckopt:focus-visible,.card[aria-checked]:focus-visible{outline:2px solid #A58A55;outline-offset:3px}
+.ck-need .ckopt,.ck-need .card[aria-checked]{border-color:#A58A55;box-shadow:inset 0 0 0 1px #A58A55}
 .card[aria-checked]{position:relative;cursor:pointer}
 .card[aria-checked]:before{top:18px;left:18px;margin:0;width:22px;height:22px;z-index:1}
 .card[aria-checked="true"]{border-color:#1F3D33;box-shadow:inset 0 0 0 2px #1F3D33}
@@ -170,7 +170,7 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 #inside .wi-body{min-width:0}
 #inside .wi-card h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:23px;line-height:1.2;margin:5px 0 0;color:var(--ink);overflow-wrap:anywhere}
 #inside .wi-card p{margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--stone);max-width:none}
-#inside .wi-strip{margin-top:20px;background:#F4F0E8;border:1px solid var(--line);border-left:3px solid #A8834A;padding:18px 22px 20px}
+#inside .wi-strip{margin-top:20px;background:#F3F0E9;border:1px solid var(--line);border-left:3px solid #A58A55;padding:18px 22px 20px}
 #inside .wi-strip h3{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:0 0 12px;line-height:1.3}
 #inside .wi-items{list-style:none;padding:0;margin:0;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px}
 #inside .wi-items li{margin:0;font-size:15px;line-height:1.5;min-width:0}
@@ -184,20 +184,64 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 /* what's-inside v2 compact prototype 2026-12-26 (preview only) */
 #inside h2{font-size:clamp(26px,3.2vw,32px);margin-bottom:18px}
 #inside .v2-sub{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin:0 0 10px;line-height:1.3}
-#inside .v2-problems{list-style:none;padding:14px 18px;margin:0 0 26px;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;background:#F4F0E8;border:1px solid var(--line);border-left:2px solid var(--brass)}
+#inside .v2-problems{list-style:none;padding:14px 18px;margin:0 0 26px;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;background:#F3F0E9;border:1px solid var(--line);border-left:2px solid var(--brass)}
 #inside .v2-problems li{margin:0;font-size:14px;line-height:1.45;color:var(--ink);padding-left:14px;position:relative;min-width:0}
 #inside .v2-problems li:before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--brass)}
 #inside .v2-ch{list-style:none;padding:0;margin:0 0 26px;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 #inside .v2-ch li{margin:0;display:flex;align-items:baseline;gap:10px;padding:8px 12px;border:1px solid rgba(26,28,27,0.12);background:#FFFFFF;min-width:0}
-#inside .v2-n{flex:0 0 auto;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:11px;letter-spacing:.06em;color:var(--brass);font-variant-numeric:tabular-nums;line-height:1.4}
+#inside .v2-n{flex:0 0 auto;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:11px;letter-spacing:.06em;color:var(--stone);font-variant-numeric:tabular-nums;line-height:1.4}
 #inside .v2-t{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:17px;line-height:1.25;color:var(--ink);min-width:0}
-#inside .v2-dl{list-style:none;padding:0;margin:0;max-width:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid rgba(26,28,27,0.12);background:#F4F0E8}
+#inside .v2-dl{list-style:none;padding:0;margin:0;max-width:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid rgba(26,28,27,0.12);background:#F3F0E9}
 #inside .v2-dl li{margin:0;padding:12px 16px;min-width:0}
 #inside .v2-dl li+li{border-left:1px solid rgba(26,28,27,0.12)}
 #inside .v2-dl strong{display:block;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:13.5px;line-height:1.35;color:var(--green);margin:0 0 3px}
 #inside .v2-dl span{display:block;font-size:13.5px;line-height:1.45;color:var(--stone)}
 #inside .v2-note{margin:10px 0 0;font-size:13.5px;line-height:1.5;color:var(--stone);max-width:none}
 @media(max-width:680px){#inside .v2-problems,#inside .v2-ch,#inside .v2-dl{grid-template-columns:minmax(0,1fr)}#inside .v2-dl li+li{border-left:0;border-top:1px solid rgba(26,28,27,0.12)}}
+
+/* Tier 2 Book Page Refresh: Buy hierarchy, balanced Look Inside, Free vs Paid comparison, <details> sources */
+.buy{background:var(--card);border:1px solid var(--line);border-top:2px solid var(--brass);border-radius:4px;padding:20px 22px;margin:20px 0 14px}
+.buy-stack{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.buy-price-line{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0}
+.buy-price{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;font-weight:600;line-height:1;color:var(--green);margin:0}
+.buy-was{font-size:16px;color:var(--stone);margin:0}
+.buy-save{display:inline-block;padding:3px 9px;border-radius:2px;background:rgba(31,61,51,.09);color:var(--green);font-size:13px;font-weight:600;letter-spacing:.01em}
+.buy-btn{padding:14px 28px;font-size:15px;font-weight:600;min-width:220px}
+.buy-delivery{font-size:13.5px;color:var(--stone);margin:2px 0 0;line-height:1.5}
+.buy-note{font-size:12.5px;color:var(--stone);margin:6px 0 0;line-height:1.45}
+.buy-secondary{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;color:var(--stone)}
+.buy-secondary a{color:var(--green);text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px;font-weight:500}
+.buy-secondary a:hover{color:var(--green-hover)}
+.buy-paperback-note{font-size:12.5px;color:var(--stone);margin:6px 0 0}
+.look-cue{font-size:13.5px;color:var(--stone);margin:-10px 0 14px}
+.look-inside{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.look-inside:has(> figure:nth-child(5):last-child){grid-template-columns:repeat(5,minmax(0,1fr))}
+.look-inside:has(> figure:nth-child(6):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){
+  .look-inside:has(> figure:nth-child(5):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .look-inside,.look-inside:has(> figure:nth-child(5):last-child),.look-inside:has(> figure:nth-child(6):last-child){grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+}
+/* Free Starter vs Paid Playbook comparison table */
+.compare-wrap{overflow-x:auto;margin-top:14px}
+.compare-tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:3px;font-size:15px}
+.compare-tbl th,.compare-tbl td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.compare-tbl thead th{background:rgba(31,61,51,.05);color:var(--green);font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;font-weight:600}
+.compare-tbl tbody tr:last-child td{border-bottom:0}
+.compare-tbl td.c-item{font-weight:500;color:var(--ink);width:46%}
+.compare-tbl td.c-free{color:var(--stone);width:27%}
+.compare-tbl td.c-paid{color:var(--green);font-weight:500;width:27%}
+.compare-note{font-size:14px;color:var(--stone);margin-top:12px}
+/* Collapsible <details> sources */
+details.sources-details{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:3px;padding:12px 18px}
+details.sources-details summary{cursor:pointer;font-weight:600;font-size:15px;color:var(--green);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 0}
+details.sources-details summary::-webkit-details-marker{display:none}
+details.sources-details summary:after{content:"+";font-size:20px;line-height:1;color:var(--green);font-weight:400}
+details.sources-details[open] summary:after{content:"-"}
+details.sources-details ol{margin:14px 0 6px;padding-left:22px;font-size:14px;line-height:1.6;color:var(--stone)}
+details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
+
 </style>
 <script type="application/ld+json">
 {
@@ -276,12 +320,31 @@ section.block ol{max-width:700px;padding-left:24px;margin:8px 0 0}
 <body>
 <div class="wrap">
 <!-- site-header:start -->
-<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">House &amp; Garden</a><a href="/free/">Free printables</a><a href="/printables/">Shop printables</a><a href="/blog/">Blog</a><a href="/for-creators/">For creators</a></div></nav>
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">Guides</a><a href="/free/">Free Tools</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/#about">About</a></div></nav>
 <style>
-/* shared header (partials/header.html): one menu on every page, compact toggle menu on phones */
-nav.site-nav{position:relative}
+/* shared header + permanent color-role discipline (partials/header.html) */
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
+body{background:var(--paper);color:var(--ink)}
+h1,h2,h3{color:var(--green)}
+/* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
+.btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
+.btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
+.btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
+.btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+/* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
+.label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
+footer{color:var(--stone)}
+footer .cinzel{color:var(--green)}
+.btn,a.btn,button.btn,.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
+nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
-nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;padding:8px 12px;min-height:40px;cursor:pointer}
+nav.site-nav .brand{color:var(--green)}
+nav.site-nav .links a{color:var(--stone);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500}
+nav.site-nav .links a:hover{color:var(--green)}
+nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
 nav.site-nav .nav-toggle[hidden]{display:none}
 nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
 nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{content:"";position:absolute;left:0}
@@ -291,7 +354,7 @@ nav.site-nav .nav-toggle:focus-visible,nav.site-nav .links a:focus-visible{outli
 @media(max-width:860px){
 nav.site-nav{flex-wrap:nowrap;gap:12px;padding:14px 0}
 nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
-nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FBF8F2);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(26,28,27,.12);padding:6px 0;flex-direction:column;gap:0}
+nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
 nav.site-nav.is-open .links{display:flex}
 nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
 nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap}
@@ -313,26 +376,25 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <div class="label">THE PLAYBOOK</div>
     <h1>Home Emergency Playbook</h1>
     <p class="hook">Set up your shutoffs and contacts before a burst pipe or power outage, starting with a 15-minute setup walk.</p>
-    <p class="buy-formats">PDF binder · 13 printable fill-in sheets · 6 quick-action pages</p>
-<div class="buy">
-  <div class="buy-row">
-    <p class="buy-price">US$21.99</p>
-    <div class="buy-cta">
-      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tzvyki" target="_blank" rel="noopener">BUY THE PLAYBOOK</a>
-      <p class="buy-refund">Instant download · <span class="nw">30-day refund</span></p>
+    <div class="buy">
+      <div class="buy-stack">
+        <div class="buy-price-line"><p class="buy-price">US$21.99</p></div>
+        <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tzvyki" target="_blank" rel="noopener">Get the digital kit</a>
+        <p class="buy-delivery">PDF binder + 13 printable fill-in sheets + shutoff card · Instant download · <span class="nw">30-day refund</span></p>
+      </div>
+      <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
+      <div class="buy-secondary">
+        <span>Also on Amazon:</span>
+        <a href="https://www.amazon.com/dp/B0HV1TWYJ8" target="_blank" rel="noopener">Paperback on Amazon</a>
+      </div>
     </div>
-  </div>
-  <p class="buy-formats">The Home Shutoff &amp; Emergency Contacts Card is also free by email; the binder adds the full plans and 13 sheets.</p>
-  <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
-  <p class="buy-formats"><a class="btn ghost" href="https://www.amazon.com/dp/B0HV1TWYJ8" target="_blank" rel="noopener">PAPERBACK ON AMAZON</a></p>
-</div>
     <p class="bundle-xlink"><a href="/books/homecraft-homeowner-kit/">Save US$19.98 in the 3-book Homecraft Homeowner Kit →</a></p>
   </div>
 </div>
 
-
 <section class="block" id="look-inside">
   <h2>Look inside</h2>
+  <p class="look-cue">Select a page to enlarge</p>
   <div class="look-inside">
     <figure><button type="button" data-full="/images/look-inside/home-emergency-playbook/overview-7-sections-white.webp"><img src="/images/look-inside/home-emergency-playbook/overview-7-sections-white-600.webp" srcset="/images/look-inside/home-emergency-playbook/overview-7-sections-white-600.webp 600w, /images/look-inside/home-emergency-playbook/overview-7-sections-white.webp 1200w" sizes="(max-width: 720px) 45vw, 219px" width="1200" height="1553" loading="lazy" decoding="async" alt="The 7 sections at a glance"></button><figcaption>The 7 sections at a glance</figcaption></figure>
     <figure><button type="button" data-full="/images/look-inside/home-emergency-playbook/gallery-01-cover.webp"><img src="/images/look-inside/home-emergency-playbook/gallery-01-cover-600.webp" srcset="/images/look-inside/home-emergency-playbook/gallery-01-cover-600.webp 640w, /images/look-inside/home-emergency-playbook/gallery-01-cover.webp 1280w" sizes="(max-width: 720px) 45vw, 219px" width="1280" height="720" loading="lazy" decoding="async" alt="Cover of Home Emergency Playbook"></button><figcaption>Cover</figcaption></figure>
@@ -369,6 +431,24 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <li><strong>Shutoff &amp; Contacts Card:</strong><span>One-page fridge sheet for main shutoffs and urgent phone numbers.</span></li>
   </ul>
   <p class="v2-note">The Home Shutoff &amp; Emergency Contacts Card is also free on our <a href="/free/#home-emergency-playbook">free checklists page</a>; the download adds the full 57-page playbook and 13 fill-in sheets.</p>
+</section>
+
+
+<section class="block" id="free-vs-paid">
+  <h2>Free starter vs. paid playbook</h2>
+  <p>You can start with the 1-page Home Shutoff &amp; Emergency Contacts Card free by email. The paid binder adds the full 72-hour storm, outage, and leak action plans plus all 13 printable fill-in sheets.</p>
+  <div class="compare-wrap">
+    <table class="compare-tbl">
+      <thead><tr><th>What's included</th><th>Free starter (by email)</th><th>Paid playbook (US$21.99)</th></tr></thead>
+      <tbody>
+        <tr><td class="c-item">1-page Home Shutoff &amp; Emergency Contacts Card</td><td class="c-free">Included</td><td class="c-paid">Included</td></tr>
+        <tr><td class="c-item">Full 57-page PDF emergency binder</td><td class="c-free">Not included</td><td class="c-paid">Included</td></tr>
+        <tr><td class="c-item">13 printable fill-in binder sheets (shutoffs, meds, inventory)</td><td class="c-free">Not included</td><td class="c-paid">Included</td></tr>
+        <tr><td class="c-item">6 one-page quick-action plans (burst pipe, gas, outage, storm)</td><td class="c-free">Not included</td><td class="c-paid">Included</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="compare-note"><a href="/free/#home-emergency-playbook">Get the free shutoff &amp; contacts card by email →</a></p>
 </section>
 
 <section class="block" id="who">
@@ -410,7 +490,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <div class="buy-row">
     <p class="buy-price">US$21.99</p>
     <div class="buy-cta">
-      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tzvyki" target="_blank" rel="noopener">BUY THE PLAYBOOK</a>
+      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tzvyki" target="_blank" rel="noopener">Get the digital kit</a>
       <p class="buy-refund">30-day refund</p>
     </div>
   </div>
@@ -434,7 +514,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <div class="buy-row">
     <p class="buy-price">US$21.99</p>
     <div class="buy-cta">
-      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tzvyki" target="_blank" rel="noopener">BUY THE PLAYBOOK</a>
+      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tzvyki" target="_blank" rel="noopener">Get the digital kit</a>
       <p class="buy-refund">30-day refund</p>
     </div>
   </div>
@@ -455,7 +535,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <label class="cksr" for="ck-email-book">Email address</label>
 <input id="ck-email-book" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
 <input type="hidden" name="fields[checklist]" id="ck-checklist" value="">
-<button type="submit" id="gate-btn">Email me the checklist</button><!-- SAGA:button-unselected (text shown before a file is picked) -->
+<button type="submit" id="gate-btn">Send me the free checklists</button><!-- SAGA:button-unselected (text shown before a file is picked) -->
 </form>
 </div>
 <a class="gpriv" href="/privacy/">Privacy</a>
@@ -464,7 +544,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <section class="block" id="how-made">
   <div class="how-made" style="margin-top:0">
     <h3>How this book was made</h3>
-    <p><strong>Written:</strong> For Casa Scripta, with the help of AI, from Devid Egli's brief and from publicly available guidance by safety agencies and governments. He chose the direction and approved the finished book.</p>
+    <p><strong>Written:</strong> Researched from the listed public sources, drafted with AI assistance, and directed, edited, and approved by Devid Egli.</p>
     <p><strong>Sources:</strong> Every source was opened and read on 1 December 2026 and is listed below.</p>
     <p><strong>Last updated:</strong> December 2026</p>
     <p><strong>Reviewed:</strong> Not lawyer-reviewed or engineer-reviewed.</p>
@@ -474,18 +554,18 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <section class="block sources" id="sources">
   <h2>Sources</h2>
-  <button type="button" class="btn ghost srctoggle" id="sources-toggle" aria-expanded="true" aria-controls="sources-list" hidden>Hide sources</button>
-  <div id="sources-list">
   <p>The facts in this book come from the sources listed here. Every source below was opened and read on 1 December 2026 (Australia/Sydney).</p>
-  <ol>
+  <details class="sources-details">
+    <summary>See all sources (16)</summary>
+    <ol>
     <li>Ready.gov, "Water," U.S. Department of Homeland Security / FEMA, last updated 22 February 2021, <a href="https://www.ready.gov/water">https://www.ready.gov/water</a></li>
     <li>Ready.gov, "Build A Kit," last updated 1 July 2026, <a href="https://www.ready.gov/kit">https://www.ready.gov/kit</a></li>
     <li>Ready.gov, "Power Outages," last updated 4 June 2026, <a href="https://www.ready.gov/power-outages">https://www.ready.gov/power-outages</a></li>
     <li>Ready.gov / FEMA, "Document and Insure Your Property," FEMA P-1097, July 2018, <a href="https://www.ready.gov/sites/default/files/2020-03/ready_document-and-insure-your-property.pdf">https://www.ready.gov/sites/default/files/2020-03/ready_document-and-insure-your-property.pdf</a> (this binder uses only the documentation habit from that publication, not its insurance-coverage discussion)</li>
     <li>Centers for Disease Control and Prevention (CDC), "How to Create an Emergency Water Supply," 27 June 2025, <a href="https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html">https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html</a></li>
     <li>CDC, "How to Make Water Safe in an Emergency," 19 September 2024, <a href="https://www.cdc.gov/water-emergency/about/index.html">https://www.cdc.gov/water-emergency/about/index.html</a></li>
-    <li>CDC, "What to Do to Protect Yourself During a Power Outage," page dated 26 August 2026 (published 15 May 2024; updated 26 January 2024 on the page's own stamp), <a href="https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html">https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html</a></li>
-    <li>CDC, "What to Do to Protect Yourself From Electrical Hazards," page dated 26 August 2026 (published 15 May 2024; updated 25 January 2024 on the page's own stamp), <a href="https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html">https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html</a></li>
+    <li>CDC, "What to Do to Protect Yourself During a Power Outage," <a href="https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html">https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html</a></li>
+    <li>CDC, "What to Do to Protect Yourself From Electrical Hazards," <a href="https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html">https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html</a></li>
     <li>FoodSafety.gov, "Food Safety During Power Outage," date last reviewed 8 August 2024, <a href="https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage">https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage</a> (cites U.S. Department of Agriculture guidance)</li>
     <li>USDA Food Safety and Inspection Service, "A Consumer's Guide to Food Safety" (severe storms, hurricanes, and power outages), slightly revised January 2020, <a href="https://www.fsis.usda.gov/sites/default/files/media_file/2021-04/Severe-Storms-5-Panel-Brochure-ENGLISH.pdf">https://www.fsis.usda.gov/sites/default/files/media_file/2021-04/Severe-Storms-5-Panel-Brochure-ENGLISH.pdf</a></li>
     <li>U.S. Consumer Product Safety Commission (CPSC), "This Hurricane Season Take Steps to Protect Your Family from CO Poisoning and Other Post-Storm Dangers," 23 May 2024, <a href="https://www.cpsc.gov/Newsroom/News-Releases/2024/This-Hurricane-Season-Take-Steps-to-Protect-Your-Family-from-CO-Poisoning-and-Other-Post-Storm-Dangers">https://www.cpsc.gov/Newsroom/News-Releases/2024/This-Hurricane-Season-Take-Steps-to-Protect-Your-Family-from-CO-Poisoning-and-Other-Post-Storm-Dangers</a></li>
@@ -495,8 +575,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <li>San Diego Gas &amp; Electric, "Emergency shut-off," <a href="https://www.sdge.com/safety/gas-safety/emergency-shut-off">https://www.sdge.com/safety/gas-safety/emergency-shut-off</a> (gas valve on and off position, and the rule that the utility, not the customer, turns the gas back on; readers should confirm the same rule with their own gas utility)</li>
     <li>Western Municipal Water District, "How to Turn Off Your Water," <a href="https://westernwaterca.gov/392/How-to-Turn-Off-Your-Water">https://westernwaterca.gov/392/How-to-Turn-Off-Your-Water</a> (ball valve versus gate valve on a house main; meter-box customer shutoff)</li>
   </ol>
-  <p>Related official pages found in search and used only as supporting context, not as a source of any figure that was not also confirmed on a page above: CPSC news releases on generator placement from 2022 and 2026, which repeat the 20-foot outdoor rule already confirmed on the 23 May 2024 CPSC release, Ready.gov, and CDC.</p>
-  </div>
+  </details>
 </section>
 
 <section class="block" id="blog-links">
@@ -514,10 +593,11 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </div>
 <dialog class="li-dialog" id="li-dialog" aria-label="Look inside"><div class="li-box"><button type="button" class="li-close" aria-label="Close">×</button><img id="li-img" alt="" width="1280" height="720"></div></dialog>
 <!-- site-footer:start -->
-<footer><span class="cinzel">CASA SCRIPTA · MMXXVI</span>© 2026 Casa Scripta · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/printables/">Printables</a> · <a href="/free/">Free printables</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/more-guides/">More guides</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Research-backed, human-edited guides checked against primary and industry sources.</footer>
+<footer><span class="cinzel">CASA SCRIPTA</span>© 2026 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Researched from the listed public sources, drafted with AI assistance, and directed, edited, and approved by Devid Egli.</footer>
 <style>
 /* shared footer (partials/footer.html) */
 footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
+footer a:hover{color:var(--green)}
 </style>
 <!-- site-footer:end -->
 <script>
