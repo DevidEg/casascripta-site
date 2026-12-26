@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Homecraft Homeowner Kit | Casa Scripta</title>
-<link rel="preload" as="image" href="/images/books/homecraft-homeowner-kit.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/images/books/kit-hero-3covers.webp" type="image/webp" fetchpriority="high">
 
 <meta name="description" content="Three practical playbooks for running, protecting, and improving your home, in one 3-book digital bundle. Save US$19.98. Instant download.">
 <link rel="canonical" href="https://casascripta.com/books/homecraft-homeowner-kit/">
@@ -222,6 +222,35 @@ details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
   .hero-kit-2col .kit-cover-bundle{padding:6px}
   .hero-kit-2col .buy{padding:16px 14px}
 }
+/* Kit 3-book hero redesign + hero cleanup (2026-12-26) */
+.hero-kit.hero-kit-2col{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:40px;align-items:start;padding:40px 0 36px}
+.hero-kit-2col .kit-cover-bundle{background:none;border:0;border-radius:0;padding:0;min-width:0}
+.hero-kit-2col .kit-cover-bundle img{display:block;width:100%;height:auto;border:0;border-radius:0;box-shadow:none;background:none;margin-top:-8.4%}
+.hero-kit-2col .buy{margin:0;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-top:1px solid var(--line);border-radius:4px}
+.hero-kit-2col .buy-stack{gap:12px}
+.hero-kit-2col .buy-price{font-size:34px}
+.hero-kit-2col .buy-delivery{margin:0;font-size:14px;color:var(--ink)}
+.hero-kit-2col .buy-note{margin:10px 0 0;font-size:12.5px}
+.hero-kit-2col .kit-separate-note{margin:12px 0 0;font-size:13px;line-height:1.5;color:var(--stone);font-variant-numeric:lining-nums tabular-nums}
+.hero-kit-2col .kit-fixit-note{margin:8px 0 0;padding:0;background:none;border:0;border-radius:0;font-size:13px;line-height:1.5;color:var(--stone)}
+.hero-kit-2col .kit-fixit-note strong{font-weight:500}
+a.btn.buy-btn,.btn.buy-btn{letter-spacing:.01em}
+.buy-repeat{padding:28px 0}
+section.block.fine-note#general-information{padding:26px 0 30px;border-top:1px solid var(--line)}
+#general-information h2{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--stone);margin:0 0 6px;line-height:1.4}
+#general-information p{font-size:13.5px;line-height:1.55;color:var(--stone);max-width:760px}
+@media(max-width:860px){
+  .hero-kit.hero-kit-2col{grid-template-columns:minmax(0,1fr);gap:18px;padding:26px 0 24px}
+  .hero-kit-2col .kit-cover-bundle{max-width:520px;width:100%;margin:0 auto;padding:0}
+  .hero-kit-2col .kit-cover-bundle img{margin-top:-6%}
+}
+@media(max-width:720px){
+  a.btn.buy-btn,.btn.buy-btn{letter-spacing:.01em}
+  .hero-kit-2col .buy{padding:16px 14px}
+}
+@media(max-width:480px){
+  .hero-kit-2col .kit-cover-bundle{padding:0}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -350,7 +379,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <div class="hero-kit hero-kit-2col">
   <div class="kit-cover-bundle">
-    <img src="/images/books/homecraft-homeowner-kit.webp" alt="The Homecraft Homeowner Kit: covers of the three Homecraft books" width="1280" height="720" fetchpriority="high">
+    <img src="/images/books/kit-hero-3covers.webp" alt="The Homecraft Homeowner Kit: covers of the three Homecraft books" width="1400" height="1050" fetchpriority="high">
   </div>
   <div class="kit-hero-copy">
     <div class="label">3-BOOK DIGITAL BUNDLE</div>
@@ -364,16 +393,13 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
           <span class="buy-save">Save US$19.98</span>
         </div>
         <a class="btn buy-btn" href="https://devideg.gumroad.com/l/geymor" target="_blank" rel="noopener">Get the 3-book bundle</a>
-        <p class="buy-delivery">Instant download · 3 PDF guides · 24 printable sheets · 2 Excel trackers</p>
+        <p class="buy-delivery">Instant download · 3 PDF guides + printable sheets &amp; trackers · <span class="nw">30-day refund</span></p>
       </div>
+      <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
     </div>
+    <p class="buy-note kit-separate-note">Bought separately: The Homeowner's Year US$24.99, Home Emergency Playbook US$21.99, The Renovation Playbook US$22.99 (total US$69.97).</p>
+    <p class="kit-fixit-note"><strong>Note on The Homeowner's Fix-It Manual:</strong> <a href="/books/the-homeowners-fix-it-manual/">The Homeowner's Fix-It Manual</a> (US$21.99) is sold separately because it covers hands-on room-by-room repairs rather than the seasonal maintenance, emergency, and renovation planning core.</p>
   </div>
-</div>
-
-<div class="kit-hero-notes">
-  <p class="benefit">One download covers the year ahead, the emergencies, and the big projects: three Casa Scripta playbooks with all 24 printable sheets and 2 Excel trackers.</p>
-  <p class="buy-note">Bought separately: The Homeowner's Year US$24.99, Home Emergency Playbook US$21.99, The Renovation Playbook US$22.99 (total US$69.97). Prices are in US$; Gumroad may show your local currency and tax at checkout.</p>
-  <p class="kit-fixit-note"><strong>Note on The Homeowner's Fix-It Manual:</strong> <a href="/books/the-homeowners-fix-it-manual/">The Homeowner's Fix-It Manual</a> (US$21.99) is sold separately because it covers hands-on room-by-room repairs rather than the seasonal maintenance, emergency, and renovation planning core.</p>
 </div>
 
 <section class="block" id="look-inside">
