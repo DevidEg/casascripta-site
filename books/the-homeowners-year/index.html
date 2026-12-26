@@ -296,6 +296,14 @@ a.btn.buy-btn,.btn.buy-btn{letter-spacing:.01em}
 }
 .buy-repeat .buy-delivery{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--ink)}
 .buy .buy-note.buy-refund-line{margin-top:2px}
+/* Tightened layout (2026-12-26, t2715s11122): collapsed chapter list + merged Fit & safety limits */
+#inside details.chapters-details{margin:0 0 26px}
+#fit-safety .fit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+#fit-safety .fit-col{min-width:0}
+#fit-safety h3{font-size:24px;margin:0 0 8px}
+#fit-safety .fit-col ul{margin-top:0}
+#fit-safety .fit-safety{margin-top:32px}
+@media(max-width:720px){#fit-safety .fit-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
 </style>
 <script type="application/ld+json">
 {
@@ -485,59 +493,25 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <li>Guessing which jobs are safe to DIY and which need a licensed pro.</li>
     <li>Losing track of maintenance dates, repair costs, and warranties across the year.</li>
   </ul>
-  <h3 class="v2-sub">8 chapters</h3>
-  <ol class="v2-ch">
-    <li><span class="v2-n" aria-hidden="true">01</span><span class="v2-t">How to Use This Kit</span></li>
-    <li><span class="v2-n" aria-hidden="true">02</span><span class="v2-t">The Climate-Flexible Season Map</span></li>
-    <li><span class="v2-n" aria-hidden="true">03</span><span class="v2-t">Spring Walkthrough</span></li>
-    <li><span class="v2-n" aria-hidden="true">04</span><span class="v2-t">Summer Walkthrough</span></li>
-    <li><span class="v2-n" aria-hidden="true">05</span><span class="v2-t">Fall (Autumn) Walkthrough</span></li>
-    <li><span class="v2-n" aria-hidden="true">06</span><span class="v2-t">Winter Walkthrough</span></li>
-    <li><span class="v2-n" aria-hidden="true">07</span><span class="v2-t">DIY vs. Call a Licensed Pro</span></li>
-    <li><span class="v2-n" aria-hidden="true">08</span><span class="v2-t">Before You Call a Contractor (One-Page Guide)</span></li>
-  </ol>
+  <details class="sources-details chapters-details">
+    <summary>See all 8 chapters</summary>
+    <ol class="v2-ch">
+      <li><span class="v2-n" aria-hidden="true">01</span><span class="v2-t">How to Use This Kit</span></li>
+      <li><span class="v2-n" aria-hidden="true">02</span><span class="v2-t">The Climate-Flexible Season Map</span></li>
+      <li><span class="v2-n" aria-hidden="true">03</span><span class="v2-t">Spring Walkthrough</span></li>
+      <li><span class="v2-n" aria-hidden="true">04</span><span class="v2-t">Summer Walkthrough</span></li>
+      <li><span class="v2-n" aria-hidden="true">05</span><span class="v2-t">Fall (Autumn) Walkthrough</span></li>
+      <li><span class="v2-n" aria-hidden="true">06</span><span class="v2-t">Winter Walkthrough</span></li>
+      <li><span class="v2-n" aria-hidden="true">07</span><span class="v2-t">DIY vs. Call a Licensed Pro</span></li>
+      <li><span class="v2-n" aria-hidden="true">08</span><span class="v2-t">Before You Call a Contractor (One-Page Guide)</span></li>
+    </ol>
+  </details>
   <h3 class="v2-sub">What's in the download</h3>
   <ul class="v2-dl">
     <li><strong>Playbook (PDF):</strong><span>48 step-by-step seasonal checks and clear DIY vs. pro rules.</span></li>
     <li><strong>6 Printable Sheets:</strong><span>Four seasonal fridge lists, shutoff map, and annual warranty log.</span></li>
     <li><strong>Excel Tracker:</strong><span>Log maintenance dates, repair costs, and warranties in one file.</span></li>
   </ul>
-</section>
-
-
-
-
-<section class="block" id="who">
-  <h2>Who this is for</h2>
-  <ul>
-    <li>Homeowners who want a simple routine instead of guessing what's due.</li>
-    <li>First-time owners who don't yet know where their shutoffs are.</li>
-    <li>Anyone who wants to know which jobs are safe to do and which belong to a licensed pro.</li>
-    <li>Homeowners in the US, Canada, the UK and Australia, in freezing or warm climates.</li>
-  </ul>
-</section>
-
-<section class="block" id="not-for">
-  <h2>Who this is not for</h2>
-  <ul>
-    <li>People looking for renovation or remodeling instructions. This guide is about upkeep and early warning.</li>
-    <li>Anyone hoping to do gas, main-panel electrical, structural or roof work themselves. The guide sends those jobs to licensed pros.</li>
-    <li>Anyone who needs a formal home inspection, legal advice or an insurance assessment.</li>
-  </ul>
-</section>
-
-<section class="block" id="safety">
-  <h2>Safety and limits</h2>
-  <div class="safety-box">
-    <p class="safety-lead">Stop and call a licensed pro (or emergency services) if:</p>
-    <ul>
-      <li>You smell gas, or a carbon monoxide alarm sounds (leave the house first and call emergency services or your utility).</li>
-      <li>You notice a burning electrical smell, sparks, or anything involving the main electrical panel.</li>
-      <li>You find a split pipe, active water inside a wall, a growing structural crack, roof work, or material that may contain asbestos.</li>
-      <li>A job involves gas lines, main-panel electrical, structural changes, or local permit requirements.</li>
-    </ul>
-    <p class="safety-fine">General home maintenance information only, not a formal inspection or legal, engineering, insurance, or medical advice. Local codes, laws, and manufacturers' manuals come first. Not lawyer-reviewed or engineer-reviewed.</p>
-  </div>
 </section>
 
 <section class="block" id="author">
@@ -553,17 +527,6 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   </div>
 </section>
 
-<div class="buy buy-repeat">
-  <div class="buy-row">
-    <div class="buy-cta">
-      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/lezref" target="_blank" rel="noopener">Get the Digital Edition · US$24.99</a>
-      <p class="buy-delivery">Instant download · Playbook (PDF) + 6 printable checklists + Companion Excel tracker (.xlsx)</p>
-    </div>
-  </div>
-  <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
-  <p class="buy-note buy-refund-line">30-day refund.</p>
-</div>
-
 <section class="block" id="faq">
   <h2>Questions before you buy</h2>
   <h3>I live in Australia (or somewhere it never freezes). Will this work for me?</h3>
@@ -572,12 +535,8 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <p>Partly. Many checks, like testing alarms, changing filters and spotting leaks, can be done by anyone living in the home. Repairs to the building usually belong to the owner, and the playbook points renters to their landlord or manager. Check your lease first.</p>
   <h3>Do I need to be handy?</h3>
   <p>No. Each check says whether it's DIY or a job for a licensed pro. The DIY checks use basic tools like a flashlight, a ladder and a bucket. Anything involving gas, the main electrical panel, structure, refrigerant or steep roofs goes to a professional.</p>
-  <h3>What exactly do I download?</h3>
-  <p>A playbook PDF, six one-page printable sheets, and a Companion Excel tracker (.xlsx). The sheets are laid out to print on US Letter.</p>
   <h3>Is it US Letter or A4?</h3>
   <p>The 6 printable checklists are US Letter size, and the Companion Excel tracker (.xlsx) is set to print on US Letter, landscape. The playbook PDF uses 6 x 9 in book pages. There is no separate A4 version.</p>
-  <h3>Where does the information come from?</h3>
-  <p>Key sources for the facts in the playbook are listed <a href="#sources">right on this page</a>. Sources include NFPA, the U.S. Department of Energy, ENERGY STAR, the EPA, the FTC, InterNACHI, the UK Health and Safety Executive and Energy Safe Victoria.</p>
   <h3>What if it doesn't help?</h3>
   <p>If this guide didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
 </section>
@@ -628,6 +587,42 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </form>
 </div>
 <a class="gpriv" href="/privacy/">Privacy</a>
+</section>
+
+<section class="block" id="fit-safety">
+  <h2>Fit &amp; safety limits</h2>
+  <div class="fit-grid">
+  <div class="fit-col" id="who">
+    <h3>Who this is for</h3>
+  <ul>
+    <li>Homeowners who want a simple routine instead of guessing what's due.</li>
+    <li>First-time owners who don't yet know where their shutoffs are.</li>
+    <li>Anyone who wants to know which jobs are safe to do and which belong to a licensed pro.</li>
+    <li>Homeowners in the US, Canada, the UK and Australia, in freezing or warm climates.</li>
+  </ul>
+  </div>
+  <div class="fit-col" id="not-for">
+    <h3>Who this is not for</h3>
+  <ul>
+    <li>People looking for renovation or remodeling instructions. This guide is about upkeep and early warning.</li>
+    <li>Anyone hoping to do gas, main-panel electrical, structural or roof work themselves. The guide sends those jobs to licensed pros.</li>
+    <li>Anyone who needs a formal home inspection, legal advice or an insurance assessment.</li>
+  </ul>
+  </div>
+  </div>
+  <div class="fit-safety" id="safety">
+    <h3>Safety and limits</h3>
+  <div class="safety-box">
+    <p class="safety-lead">Stop and call a licensed pro (or emergency services) if:</p>
+    <ul>
+      <li>You smell gas, or a carbon monoxide alarm sounds (leave the house first and call emergency services or your utility).</li>
+      <li>You notice a burning electrical smell, sparks, or anything involving the main electrical panel.</li>
+      <li>You find a split pipe, active water inside a wall, a growing structural crack, roof work, or material that may contain asbestos.</li>
+      <li>A job involves gas lines, main-panel electrical, structural changes, or local permit requirements.</li>
+    </ul>
+    <p class="safety-fine">General home maintenance information only, not a formal inspection or legal, engineering, insurance, or medical advice. Local codes, laws, and manufacturers' manuals come first. Not lawyer-reviewed or engineer-reviewed.</p>
+  </div>
+  </div>
 </section>
 
 <section class="block" id="how-made">
