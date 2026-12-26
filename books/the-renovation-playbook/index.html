@@ -295,6 +295,15 @@ a.btn.buy-btn,.btn.buy-btn{letter-spacing:.01em}
 }
 .buy-repeat .buy-delivery{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--ink)}
 .buy .buy-note.buy-refund-line{margin-top:2px}
+/* Tightened layout (2026-12-26, t2717s11131): collapsed chapter list + merged Fit & safety limits */
+#inside details.chapters-details{margin:0 0 26px}
+#fit-safety .fit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+#fit-safety .fit-col{min-width:0}
+#fit-safety h3{font-size:24px;margin:0 0 8px}
+#fit-safety .fit-col ul{margin-top:0}
+#fit-safety .fit-safety{margin-top:32px}
+@media(max-width:720px){#fit-safety .fit-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
+#fit-safety .fit-grid:has(> .fit-col:only-child){grid-template-columns:minmax(0,1fr)}
 </style>
 <script type="application/ld+json">
 {
@@ -481,46 +490,24 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <li>Losing track of verbal extras, change orders, and staged payments halfway through.</li>
     <li>Releasing final payment before walking every room against a written punch list.</li>
   </ul>
-  <h3 class="v2-sub">7 sections</h3>
-  <ol class="v2-ch">
-    <li><span class="v2-n" aria-hidden="true">01</span><span class="v2-t">Before You Call Anyone: Writing One Clear Same-Scope Brief</span></li>
-    <li><span class="v2-n" aria-hidden="true">02</span><span class="v2-t">Finding and Vetting Contractors, and Reading 3 Bids Apples-to-Apples</span></li>
-    <li><span class="v2-n" aria-hidden="true">03</span><span class="v2-t">Spotting Hidden Allowances, Exclusions, and Lowball Traps</span></li>
-    <li><span class="v2-n" aria-hidden="true">04</span><span class="v2-t">Written Change-Order Discipline Before Extra Work Starts</span></li>
-    <li><span class="v2-n" aria-hidden="true">05</span><span class="v2-t">Pacing Staged Payments Against Completed Milestones, and Lien-Waiver Basics</span></li>
-    <li><span class="v2-n" aria-hidden="true">06</span><span class="v2-t">Keeping Budget vs. Actual Honest Past Month 6</span></li>
-    <li><span class="v2-n" aria-hidden="true">07</span><span class="v2-t">The Final Room-by-Room Punch-List Walkthrough Before Final Payment</span></li>
-  </ol>
+  <details class="sources-details chapters-details">
+    <summary>See all 7 sections</summary>
+    <ol class="v2-ch">
+      <li><span class="v2-n" aria-hidden="true">01</span><span class="v2-t">Before You Call Anyone: Writing One Clear Same-Scope Brief</span></li>
+      <li><span class="v2-n" aria-hidden="true">02</span><span class="v2-t">Finding and Vetting Contractors, and Reading 3 Bids Apples-to-Apples</span></li>
+      <li><span class="v2-n" aria-hidden="true">03</span><span class="v2-t">Spotting Hidden Allowances, Exclusions, and Lowball Traps</span></li>
+      <li><span class="v2-n" aria-hidden="true">04</span><span class="v2-t">Written Change-Order Discipline Before Extra Work Starts</span></li>
+      <li><span class="v2-n" aria-hidden="true">05</span><span class="v2-t">Pacing Staged Payments Against Completed Milestones, and Lien-Waiver Basics</span></li>
+      <li><span class="v2-n" aria-hidden="true">06</span><span class="v2-t">Keeping Budget vs. Actual Honest Past Month 6</span></li>
+      <li><span class="v2-n" aria-hidden="true">07</span><span class="v2-t">The Final Room-by-Room Punch-List Walkthrough Before Final Payment</span></li>
+    </ol>
+  </details>
   <h3 class="v2-sub">What's in the download</h3>
   <ul class="v2-dl">
     <li><strong>Playbook (PDF):</strong><span>Step-by-step renovation guide in both US Letter and A4 formats.</span></li>
     <li><strong>5 Printable Sheets:</strong><span>Compare three bids, log change orders, and run punch-list checks.</span></li>
     <li><strong>Spreadsheet Tracker (.xlsx):</strong><span>Track budget versus actual spend across milestones in one workbook.</span></li>
   </ul>
-</section>
-
-<section class="block" id="not-for">
-  <h2>What this playbook is not</h2>
-  <ul>
-    <li>Not legal advice, and not a contract. It contains no contract templates and does not describe your legal rights.</li>
-    <li>Not a DIY trade how-to. It does not teach wiring, plumbing, framing, or tiling.</li>
-    <li>Not a home inspection, an engineering assessment, or a quote for your area.</li>
-    <li>Not a ranking of contractors. It helps you ask better questions and keep better records.</li>
-  </ul>
-</section>
-
-<section class="block" id="safety">
-  <h2>Safety and limits</h2>
-  <div class="safety-box">
-    <p class="safety-lead">Stop and bring in a licensed professional if:</p>
-    <ul>
-      <li>Your renovation touches load-bearing walls, foundations, roofing, gas lines, plumbing stacks, or main electrical wiring.</li>
-      <li>Local permits, building inspections, or HOA/strata approvals apply to your scope.</li>
-      <li>A contract dispute, lien notice, or large deposit request needs legal review before you sign.</li>
-      <li>You suspect lead paint, asbestos, or mold in an older home before demolition begins.</li>
-    </ul>
-    <p class="safety-fine">General household renovation planning information only, not legal, contract, engineering, tax, insurance, or construction advice. Local licensing and permit rules come first. Not lawyer-reviewed, accountant-reviewed, or contractor-reviewed.</p>
-  </div>
 </section>
 
 <section class="block" id="author">
@@ -535,17 +522,6 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     </div>
   </div>
 </section>
-
-<div class="buy buy-repeat">
-  <div class="buy-row">
-    <div class="buy-cta">
-      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/tuvcpr" target="_blank" rel="noopener">Get the Digital Edition · US$22.99</a>
-      <p class="buy-delivery">Instant download · PDF playbook · 5 printable sheets · 4-tab Excel &amp; Google Sheets tracker</p>
-    </div>
-  </div>
-  <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
-  <p class="buy-note buy-refund-line">30-day refund.</p>
-</div>
 
 <section class="block" id="faq">
   <h2>Questions before you buy</h2>
@@ -589,6 +565,34 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </form>
 </div>
 <a class="gpriv" href="/privacy/">Privacy</a>
+</section>
+
+<section class="block" id="fit-safety">
+  <h2>Fit &amp; safety limits</h2>
+  <div class="fit-grid">
+  <div class="fit-col" id="not-for">
+  <h3>What this playbook is not</h3>
+  <ul>
+    <li>Not legal advice, and not a contract. It contains no contract templates and does not describe your legal rights.</li>
+    <li>Not a DIY trade how-to. It does not teach wiring, plumbing, framing, or tiling.</li>
+    <li>Not a home inspection, an engineering assessment, or a quote for your area.</li>
+    <li>Not a ranking of contractors. It helps you ask better questions and keep better records.</li>
+  </ul>
+  </div>
+  </div>
+  <div class="fit-safety" id="safety">
+  <h3>Safety and limits</h3>
+  <div class="safety-box">
+    <p class="safety-lead">Stop and bring in a licensed professional if:</p>
+    <ul>
+      <li>Your renovation touches load-bearing walls, foundations, roofing, gas lines, plumbing stacks, or main electrical wiring.</li>
+      <li>Local permits, building inspections, or HOA/strata approvals apply to your scope.</li>
+      <li>A contract dispute, lien notice, or large deposit request needs legal review before you sign.</li>
+      <li>You suspect lead paint, asbestos, or mold in an older home before demolition begins.</li>
+    </ul>
+    <p class="safety-fine">General household renovation planning information only, not legal, contract, engineering, tax, insurance, or construction advice. Local licensing and permit rules come first. Not lawyer-reviewed, accountant-reviewed, or contractor-reviewed.</p>
+  </div>
+  </div>
 </section>
 
 <section class="block" id="how-made">

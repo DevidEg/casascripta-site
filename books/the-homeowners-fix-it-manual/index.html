@@ -299,6 +299,14 @@ a.btn.buy-btn,.btn.buy-btn{letter-spacing:.01em}
 }
 .buy-repeat .buy-delivery{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--ink)}
 .buy .buy-note.buy-refund-line{margin-top:2px}
+/* Tightened layout (2026-12-26, t2717s11131): collapsed chapter list + merged Fit & safety limits */
+#inside details.chapters-details{margin:0 0 26px}
+#fit-safety .fit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+#fit-safety .fit-col{min-width:0}
+#fit-safety h3{font-size:24px;margin:0 0 8px}
+#fit-safety .fit-col ul{margin-top:0}
+#fit-safety .fit-safety{margin-top:32px}
+@media(max-width:720px){#fit-safety .fit-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
 </style>
 <script type="application/ld+json">
 {
@@ -626,18 +634,20 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <li>Starting a repair without knowing which electrical, gas, or structural red flags mean stop.</li>
     <li>Paying extra on pro visits because you could not describe the fault clearly.</li>
   </ul>
-  <h3 class="v2-sub">9 chapters</h3>
-  <ol class="v2-ch">
-    <li><span class="v2-n" aria-hidden="true">01</span><span class="v2-t">Tools, Parts and How to Match Them</span></li>
-    <li><span class="v2-n" aria-hidden="true">02</span><span class="v2-t">Walls</span></li>
-    <li><span class="v2-n" aria-hidden="true">03</span><span class="v2-t">Doors and Cupboards</span></li>
-    <li><span class="v2-n" aria-hidden="true">04</span><span class="v2-t">Windows, Drafts and Seals</span></li>
-    <li><span class="v2-n" aria-hidden="true">05</span><span class="v2-t">Paint Touch-Ups</span></li>
-    <li><span class="v2-n" aria-hidden="true">06</span><span class="v2-t">Toilets, Bath and Shower Seals</span></li>
-    <li><span class="v2-n" aria-hidden="true">07</span><span class="v2-t">Taps (Faucets), Aerators and Showerheads</span></li>
-    <li><span class="v2-n" aria-hidden="true">08</span><span class="v2-t">Sinks, Drains and Under the Sink</span></li>
-    <li><span class="v2-n" aria-hidden="true">09</span><span class="v2-t">When to Call a Pro, and How to Brief Them</span></li>
-  </ol>
+  <details class="sources-details chapters-details">
+    <summary>See all 9 chapters</summary>
+    <ol class="v2-ch">
+      <li><span class="v2-n" aria-hidden="true">01</span><span class="v2-t">Tools, Parts and How to Match Them</span></li>
+      <li><span class="v2-n" aria-hidden="true">02</span><span class="v2-t">Walls</span></li>
+      <li><span class="v2-n" aria-hidden="true">03</span><span class="v2-t">Doors and Cupboards</span></li>
+      <li><span class="v2-n" aria-hidden="true">04</span><span class="v2-t">Windows, Drafts and Seals</span></li>
+      <li><span class="v2-n" aria-hidden="true">05</span><span class="v2-t">Paint Touch-Ups</span></li>
+      <li><span class="v2-n" aria-hidden="true">06</span><span class="v2-t">Toilets, Bath and Shower Seals</span></li>
+      <li><span class="v2-n" aria-hidden="true">07</span><span class="v2-t">Taps (Faucets), Aerators and Showerheads</span></li>
+      <li><span class="v2-n" aria-hidden="true">08</span><span class="v2-t">Sinks, Drains and Under the Sink</span></li>
+      <li><span class="v2-n" aria-hidden="true">09</span><span class="v2-t">When to Call a Pro, and How to Brief Them</span></li>
+    </ol>
+  </details>
   <h3 class="v2-sub">What's in the download</h3>
   <ul class="v2-dl">
     <li><strong>Manual (PDF):</strong><span>64-page illustrated fix-it guide with 32 clear step-by-step repair drawings.</span></li>
@@ -645,40 +655,6 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <li><strong>US Letter &amp; A4 Packs:</strong><span>All 10 printable sheets sized for US Letter and A4.</span></li>
   </ul>
   <p class="v2-note">Included sheets: Fix It or Call a Pro? Decision Card, Red-Flag Stop Page, 2 Diagnose Sheets, Tools and Parts Checklist, Part-Matching Card, Home Repair Log, Before You Call a Pro, Words Used in This Book, and Quick-Fix Cards.</p>
-</section>
-
-<section class="block" id="who">
-  <h2>Who this is for</h2>
-  <ul>
-    <li>Homeowners and long-term residents, including first-time owners, who want to fix small everyday problems themselves.</li>
-    <li>Anyone who wants to find the cause before reaching for a tool.</li>
-    <li>Anyone who wants a clear line between a safe job at home and a job for a licensed pro.</li>
-    <li>Readers in the US, UK and Australia.</li>
-  </ul>
-</section>
-
-<section class="block" id="not-for">
-  <h2>Who this is not for</h2>
-  <ul>
-    <li>Anyone looking for renovation or trade installation instructions. Bigger jobs, quotes and contracts are covered by The Renovation Playbook.</li>
-    <li>Anyone who needs help with an emergency happening right now, such as a burst pipe. That is the Home Emergency Playbook.</li>
-    <li>Anyone looking for seasonal maintenance checks. That is The Homeowner's Year.</li>
-    <li>Anyone hoping to do electrical, gas, structural or permit work themselves. The manual sends those jobs to licensed pros.</li>
-  </ul>
-</section>
-
-<section class="block" id="safety">
-  <h2>Safety and limits</h2>
-  <div class="safety-box">
-    <p class="safety-lead">Stop and call a licensed pro if:</p>
-    <ul>
-      <li>You smell gas, a carbon monoxide alarm sounds, or you notice a burning electrical smell, warm outlet, or sparks.</li>
-      <li>A leak comes from inside a wall, under a slab, or a pressurized supply line you cannot shut off cleanly.</li>
-      <li>You see a growing structural crack, sagging framing, or suspected asbestos or lead paint before sanding or cutting.</li>
-      <li>A repair requires opening the main electrical panel, modifying gas lines, or licensed plumbing work under local rules.</li>
-    </ul>
-    <p class="safety-fine">General home repair information only, not an inspection or legal, engineering, insurance, or medical advice. Local codes and manufacturers' manuals come first. Not lawyer-reviewed, engineer-reviewed, or reviewed by a licensed tradesperson.</p>
-  </div>
 </section>
 
 <section class="block" id="author">
@@ -694,18 +670,6 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   </div>
 </section>
 
-<div class="buy buy-repeat" id="buy">
-  <div class="buy-row">
-    <p class="buy-price">US$21.99</p>
-    <div class="buy-cta">
-      <a class="btn buy-btn" href="https://devideg.gumroad.com/l/ylisnz" target="_blank" rel="noopener">Get the Digital Edition · US$21.99</a>
-      <p class="buy-delivery">Instant download · PDF manual · 32 clear drawings · 10 printable sheets in US Letter and A4</p>
-    </div>
-  </div>
-  <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
-  <p class="buy-note buy-refund-line">30-day refund.</p>
-</div>
-
 <section class="block" id="faq">
   <h2>Questions before you buy</h2>
   <h3>Do I need to be handy?</h3>
@@ -716,15 +680,11 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <p>Partly. Ask your landlord or agent before you change anything fixed to the home, and report leaks and damp straight away.</p>
   <h3>Is it US Letter or A4?</h3>
   <p>The 10 printable sheets come in both US Letter and A4. The paperback uses 6 x 9 in book pages.</p>
-  <h3>What exactly do I download?</h3>
-  <p>The manual as a PDF, and the 10 printable sheets in US Letter and A4.</p>
-  <h3>Where does the information come from?</h3>
-  <p>The sources for the facts in the manual are listed <a href="#sources">right on this page</a>. Every source was opened and read on 17 December 2026.</p>
   <h3>What if it doesn't help?</h3>
   <p>If this guide didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
 </section>
 
-<div class="buy buy-repeat" id="buy">
+<div class="buy buy-repeat">
   <div class="buy-row">
     <p class="buy-price">US$21.99</p>
     <div class="buy-cta">
@@ -753,6 +713,43 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   </form>
   </div>
   <a class="gpriv" href="/privacy/">Privacy</a>
+</section>
+
+<section class="block" id="fit-safety">
+  <h2>Fit &amp; safety limits</h2>
+  <div class="fit-grid">
+  <div class="fit-col" id="who">
+  <h3>Who this is for</h3>
+  <ul>
+    <li>Homeowners and long-term residents, including first-time owners, who want to fix small everyday problems themselves.</li>
+    <li>Anyone who wants to find the cause before reaching for a tool.</li>
+    <li>Anyone who wants a clear line between a safe job at home and a job for a licensed pro.</li>
+    <li>Readers in the US, UK and Australia.</li>
+  </ul>
+  </div>
+  <div class="fit-col" id="not-for">
+  <h3>Who this is not for</h3>
+  <ul>
+    <li>Anyone looking for renovation or trade installation instructions. Bigger jobs, quotes and contracts are covered by The Renovation Playbook.</li>
+    <li>Anyone who needs help with an emergency happening right now, such as a burst pipe. That is the Home Emergency Playbook.</li>
+    <li>Anyone looking for seasonal maintenance checks. That is The Homeowner's Year.</li>
+    <li>Anyone hoping to do electrical, gas, structural or permit work themselves. The manual sends those jobs to licensed pros.</li>
+  </ul>
+  </div>
+  </div>
+  <div class="fit-safety" id="safety">
+  <h3>Safety and limits</h3>
+  <div class="safety-box">
+    <p class="safety-lead">Stop and call a licensed pro if:</p>
+    <ul>
+      <li>You smell gas, a carbon monoxide alarm sounds, or you notice a burning electrical smell, warm outlet, or sparks.</li>
+      <li>A leak comes from inside a wall, under a slab, or a pressurized supply line you cannot shut off cleanly.</li>
+      <li>You see a growing structural crack, sagging framing, or suspected asbestos or lead paint before sanding or cutting.</li>
+      <li>A repair requires opening the main electrical panel, modifying gas lines, or licensed plumbing work under local rules.</li>
+    </ul>
+    <p class="safety-fine">General home repair information only, not an inspection or legal, engineering, insurance, or medical advice. Local codes and manufacturers' manuals come first. Not lawyer-reviewed, engineer-reviewed, or reviewed by a licensed tradesperson.</p>
+  </div>
+  </div>
 </section>
 
 <section class="block" id="how-made">
