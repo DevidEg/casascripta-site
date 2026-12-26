@@ -197,6 +197,31 @@ details.sources-details li{margin-bottom:8px;overflow-wrap:anywhere}
 .look-inside button{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer}
 .look-inside img{display:block;width:100%;height:auto}
 
+
+/* 2-column above-the-fold kit hero (2026-12-26) */
+.hero-kit.hero-kit-2col{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:44px;align-items:center;padding:36px 0 28px}
+.hero-kit-2col .kit-cover-bundle{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px;min-width:0}
+.hero-kit-2col .kit-cover-bundle img{display:block;width:100%;height:auto;object-fit:contain;border:1px solid var(--line);border-radius:2px}
+.hero-kit-2col .kit-hero-copy{min-width:0}
+.hero-kit-2col .label{margin-bottom:10px}
+.hero-kit-2col h1{font-size:clamp(38px,4.6vw,54px);margin:0 0 10px}
+.hero-kit-2col .hook{margin:0 0 18px}
+.hero-kit-2col .buy{margin:0;padding:18px 20px}
+.hero-kit-2col .buy-price-line{align-items:center;gap:12px}
+.hero-kit-2col .buy-was{margin:0;font-size:17px}
+.hero-kit-2col .buy-btn{font-variant-numeric:lining-nums tabular-nums}
+.kit-hero-notes{padding:0 0 28px}
+.kit-hero-notes .benefit{margin:0 0 8px;font-size:16px;line-height:1.55;max-width:760px}
+.kit-hero-notes .buy-note{margin:0 0 12px;max-width:760px}
+.kit-hero-notes .kit-fixit-note{margin:0}
+@media(max-width:860px){
+  .hero-kit.hero-kit-2col{grid-template-columns:minmax(0,1fr);gap:22px;padding:28px 0 22px}
+  .hero-kit-2col .kit-cover-bundle{max-width:560px;width:100%;margin:0 auto;padding:10px}
+}
+@media(max-width:480px){
+  .hero-kit-2col .kit-cover-bundle{padding:6px}
+  .hero-kit-2col .buy{padding:16px 14px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -323,17 +348,14 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </script>
 <!-- site-header:end -->
 
-<div class="hero-kit">
-  <div class="kit-covers" aria-label="Three books included in The Homecraft Homeowner Kit">
-    <figure><a href="/books/the-homeowners-year/"><img src="/images/books/the-homeowners-year-final.webp" alt="Cover of The Homeowner's Year" width="440" height="704" fetchpriority="high"></a><figcaption>The Homeowner's Year (US$24.99)</figcaption></figure>
-    <figure><a href="/books/home-emergency-playbook/"><img src="/images/books/home-emergency-playbook-final.webp" alt="Cover of Home Emergency Playbook" width="440" height="569" fetchpriority="high"></a><figcaption>Home Emergency Playbook (US$21.99)</figcaption></figure>
-    <figure><a href="/books/the-renovation-playbook/"><img src="/images/books/the-renovation-playbook-final.webp" alt="Cover of The Renovation Playbook" width="440" height="569" fetchpriority="high"></a><figcaption>The Renovation Playbook (US$22.99)</figcaption></figure>
+<div class="hero-kit hero-kit-2col">
+  <div class="kit-cover-bundle">
+    <img src="/images/books/homecraft-homeowner-kit.webp" alt="The Homecraft Homeowner Kit: covers of the three Homecraft books" width="1280" height="720" fetchpriority="high">
   </div>
-  <div>
+  <div class="kit-hero-copy">
     <div class="label">3-BOOK DIGITAL BUNDLE</div>
     <h1>The Homecraft Homeowner Kit</h1>
-    <p class="hook">Three playbooks to stay ahead of seasonal repairs, home emergencies, and renovations.</p>
-    <p class="benefit">One download covers the year ahead, the emergencies, and the big projects: three Casa Scripta playbooks with all 24 printable sheets and 2 Excel trackers.</p>
+    <p class="hook">Three practical guides for seasonal maintenance, emergencies and renovations.</p>
     <div class="buy" id="offer">
       <div class="buy-stack">
         <div class="buy-price-line">
@@ -341,13 +363,17 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
           <p class="buy-was"><del>US$69.97</del></p>
           <span class="buy-save">Save US$19.98</span>
         </div>
-        <a class="btn buy-btn" href="https://devideg.gumroad.com/l/geymor" target="_blank" rel="noopener">Get the 3-book bundle · US$49.99</a>
-        <p class="buy-delivery">Instant download · 3 PDF guides + 24 printable sheets + 2 Excel trackers · <span class="nw">30-day refund</span></p>
+        <a class="btn buy-btn" href="https://devideg.gumroad.com/l/geymor" target="_blank" rel="noopener">Get the 3-book bundle</a>
+        <p class="buy-delivery">Instant download · 3 PDF guides · 24 printable sheets · 2 Excel trackers</p>
       </div>
-      <p class="buy-note">Bought separately: The Homeowner's Year US$24.99, Home Emergency Playbook US$21.99, The Renovation Playbook US$22.99 (total US$69.97). Prices are in US$; Gumroad may show your local currency and tax at checkout.</p>
     </div>
-    <p class="kit-fixit-note"><strong>Note on The Homeowner's Fix-It Manual:</strong> <a href="/books/the-homeowners-fix-it-manual/">The Homeowner's Fix-It Manual</a> (US$21.99) is sold separately because it covers hands-on room-by-room repairs rather than the seasonal maintenance, emergency, and renovation planning core.</p>
   </div>
+</div>
+
+<div class="kit-hero-notes">
+  <p class="benefit">One download covers the year ahead, the emergencies, and the big projects: three Casa Scripta playbooks with all 24 printable sheets and 2 Excel trackers.</p>
+  <p class="buy-note">Bought separately: The Homeowner's Year US$24.99, Home Emergency Playbook US$21.99, The Renovation Playbook US$22.99 (total US$69.97). Prices are in US$; Gumroad may show your local currency and tax at checkout.</p>
+  <p class="kit-fixit-note"><strong>Note on The Homeowner's Fix-It Manual:</strong> <a href="/books/the-homeowners-fix-it-manual/">The Homeowner's Fix-It Manual</a> (US$21.99) is sold separately because it covers hands-on room-by-room repairs rather than the seasonal maintenance, emergency, and renovation planning core.</p>
 </div>
 
 <section class="block" id="look-inside">
