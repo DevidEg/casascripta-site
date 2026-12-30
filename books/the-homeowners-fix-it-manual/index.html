@@ -594,7 +594,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="hero-book">
   <div class="hero-showcase">
     <picture><img class="hero-poster" src="/images/books/the-homeowners-fix-it-manual-360-poster.jpg" alt="The Homeowner's Fix-It Manual cover and interior pages" width="800" height="800" fetchpriority="high" decoding="sync"></picture>
-    <video class="hero-video" poster="/images/books/the-homeowners-fix-it-manual-360-poster.jpg" autoplay muted playsinline webkit-playsinline preload="auto" width="800" height="800" aria-label="360-degree showcase of The Homeowner's Fix-It Manual showing the cover and interior pages"><source src="/videos/the-homeowners-fix-it-manual-360-hevc.mp4?v=1" type='video/mp4; codecs="hvc1.1.6.L120.B0"'><source src="/videos/the-homeowners-fix-it-manual-360.mp4?v=1" type='video/mp4; codecs="avc1.4D4028"'></video>
+    <video class="hero-video" poster="/images/books/the-homeowners-fix-it-manual-360-poster.jpg" autoplay muted playsinline webkit-playsinline preload="auto" width="800" height="800" aria-label="360-degree showcase of The Homeowner's Fix-It Manual showing the cover and interior pages"><source src="/videos/the-homeowners-fix-it-manual-360-hevc.mp4?v=2" type='video/mp4; codecs="hvc1.1.6.L120.B0"'><source src="/videos/the-homeowners-fix-it-manual-360.mp4?v=2" type='video/mp4; codecs="avc1.4D4028"'></video>
     <button type="button" class="hero-play" hidden aria-label="Play 360-degree book preview"><svg viewBox="0 0 22 26" aria-hidden="true" focusable="false"><path d="M0 0l22 13-22 13z"/></svg></button>
     <script>(function(){var box=document.querySelector(".hero-showcase");var v=box&&box.querySelector("video.hero-video");var b=box&&box.querySelector(".hero-play");if(!v){return}v.muted=true;v.defaultMuted=true;v.playsInline=true;v.loop=false;v.removeAttribute("loop");v.setAttribute("muted","");v.setAttribute("playsinline","");v.setAttribute("webkit-playsinline","");var reduce=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);function hideBtn(){if(b){b.hidden=true}}function showBtn(){if(b){b.hidden=false}}function atEnd(){return v.ended||(v.duration&&isFinite(v.duration)&&v.currentTime>=v.duration-0.1)}function start(){v.muted=true;v.defaultMuted=true;v.playsInline=true;if(atEnd()){try{v.currentTime=0}catch(e){}}if(v.readyState===0){try{v.load()}catch(e){}}hideBtn();var p=v.play();if(p&&p.then){p.then(function(){hideBtn()}).catch(function(){showBtn()})}else if(v.paused){showBtn()}}["play","playing"].forEach(function(ev){v.addEventListener(ev,hideBtn)});v.addEventListener("ended",showBtn);v.addEventListener("pause",function(){if(!v.seeking){showBtn()}});v.addEventListener("error",showBtn);v.addEventListener("loadeddata",function(){if(!v.videoWidth||!v.videoHeight){v.style.opacity="0";showBtn()}});box.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();if(!v.paused&&!v.ended){v.pause();showBtn();return}start()});if(reduce){v.autoplay=false;v.removeAttribute("autoplay");try{v.pause()}catch(e){}showBtn();return}if(v.ended){showBtn();return}if(!v.paused&&v.currentTime>0){hideBtn();return}start()})();</script>
   </div>
@@ -605,7 +605,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <div class="buy" id="buy">
       <div class="buy-stack">
         <a class="btn buy-btn" href="https://devideg.gumroad.com/l/ylisnz" target="_blank" rel="noopener">Get the Digital Edition · US$21.99</a>
-        <p class="buy-delivery">Instant download · 64-page manual + 32 drawings + 10 printable sheets (US Letter &amp; A4)</p>
+        <p class="buy-delivery">Instant download · 65-page manual + 32 drawings + 10 printable sheets (US Letter &amp; A4)</p>
       </div>
       <p class="buy-note">Prices are in US$. Gumroad may show your local currency, and any tax, at checkout.</p>
       <p class="buy-note buy-refund-line">30-day refund.</p>
@@ -614,7 +614,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
         <a href="https://www.amazon.com/dp/B0HWXXQSTJ" target="_blank" rel="noopener">Paperback on Amazon</a>
         <a href="https://www.amazon.com/dp/B0HWX7TRWL" target="_blank" rel="noopener">Kindle on Amazon</a>
       </div>
-      <p class="buy-paperback-note">The paperback is the book only (no printable sheets).</p>
+      <p class="buy-paperback-note">The paperback includes all 10 sheets.</p>
     </div>
     <p class="free-starter-line">Free starter checklist at the bottom of the page.</p>
   </div>
@@ -655,7 +655,8 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   </details>
   <h3 class="v2-sub">What's in the download</h3>
   <ul class="v2-dl">
-    <li><strong>Manual (PDF):</strong><span>64-page illustrated fix-it guide with 32 clear step-by-step repair drawings.</span></li>
+    <li><strong>Manual (PDF):</strong><span>65-page illustrated fix-it guide with 32 clear step-by-step repair drawings.</span></li>
+    <li><strong>Manual in A4 (PDF):</strong><span>The same illustrated fix-it guide, 52 pages, in A4.</span></li>
     <li><strong>10 Printable Sheets:</strong><span>Decision card, stop page, diagnose, part-matching, tools, and quick-fix sheets.</span></li>
     <li><strong>US Letter &amp; A4 Packs:</strong><span>All 10 printable sheets sized for US Letter and A4.</span></li>
   </ul>
@@ -684,7 +685,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <h3>I rent. Is this useful?</h3>
   <p>Partly. Ask your landlord or agent before you change anything fixed to the home, and report leaks and damp straight away.</p>
   <h3>Is it US Letter or A4?</h3>
-  <p>The 10 printable sheets come in both US Letter and A4. The paperback uses 6 x 9 in book pages.</p>
+  <p>The 10 printable sheets come in both US Letter and A4. The manual comes in 6 x 9 in and in A4. The paperback uses 6 x 9 in book pages.</p>
   <h3>What if it doesn't help?</h3>
   <p>If this guide didn't help, email <a href="mailto:devid@casascripta.com">devid@casascripta.com</a> within 30 days of purchase for a full refund.</p>
 </section>
@@ -765,9 +766,9 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <section class="block sources" id="sources">
   <h2>Sources</h2>
-  <p>The facts in this manual come from manufacturer instructions, safety agencies, government publications, trade magazines, and established how-to sites listed below. Every source was opened and read on 17 December 2026 (Australia/Sydney).</p>
+  <p>The facts in this manual come from manufacturer instructions, safety agencies, government publications, trade magazines, and established how-to sites listed below. Every source was opened and read in December 2026 (Australia/Sydney).</p>
   <details class="sources-details">
-    <summary>See all 52 sources</summary>
+    <summary>See all 69 sources</summary>
     <ol>
     <li><a href="http://www.plasterplus.com/media/DIY_guide/GYPROCK-201-Repairing_hole-201604.pdf">http://www.plasterplus.com/media/DIY_guide/GYPROCK-201-Repairing_hole-201604.pdf</a></li>
     <li><a href="https://abeywastedisposalunit.com.au/assets/Deakin-Uni-Final-Report-_-Food-waste-management-strategies-_-the-feasibility-of-food-waste-disposers-FWD-in-Australia.pdf">https://abeywastedisposalunit.com.au/assets/Deakin-Uni-Final-Report-_-Food-waste-management-strategies-_-the-feasibility-of-food-waste-disposers-FWD-in-Australia.pdf</a></li>
@@ -821,6 +822,23 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
     <li><a href="https://www.thisoldhouse.com/plumbing/how-a-trap-can-lose-water">https://www.thisoldhouse.com/plumbing/how-a-trap-can-lose-water</a></li>
     <li><a href="https://www.thisoldhouse.com/plumbing/how-to-fix-a-wobbly-toilet">https://www.thisoldhouse.com/plumbing/how-to-fix-a-wobbly-toilet</a></li>
     <li><a href="https://www.thisoldhouse.com/plumbing/how-to-repair-a-leaking-faucet">https://www.thisoldhouse.com/plumbing/how-to-repair-a-leaking-faucet</a></li>
+    <li><a href="https://www.thisoldhouse.com/walls/how-to-fix-a-hole-in-the-wall">https://www.thisoldhouse.com/walls/how-to-fix-a-hole-in-the-wall</a></li>
+    <li><a href="https://www.thisoldhouse.com/plumbing/how-to-repair-a-dripping-single-handled-faucet">https://www.thisoldhouse.com/plumbing/how-to-repair-a-dripping-single-handled-faucet</a></li>
+    <li><a href="https://solutions.moen.com/Article_Library/Installing_a_Cartridge_Clip_(1200_and_1225_Cartridge)">https://solutions.moen.com/Article_Library/Installing_a_Cartridge_Clip_(1200_and_1225_Cartridge)</a></li>
+    <li><a href="https://solutions.moen.com/Article_Library/Two_Handle_4%22_Centerset_Lever%3A_Hex_Screw">https://solutions.moen.com/Article_Library/Two_Handle_4%22_Centerset_Lever%3A_Hex_Screw</a></li>
+    <li><a href="https://www.thisoldhouse.com/bathrooms/how-to-repair-toilet-tank-components">https://www.thisoldhouse.com/bathrooms/how-to-repair-toilet-tank-components</a></li>
+    <li><a href="https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/touch-up-paint">https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/touch-up-paint</a></li>
+    <li><a href="https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/fixing-cracks-in-walls">https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/fixing-cracks-in-walls</a></li>
+    <li><a href="https://www.bobvila.com/articles/caulking-the-bathroom/">https://www.bobvila.com/articles/caulking-the-bathroom/</a></li>
+    <li><a href="https://www.familyhandyman.com/article/video-how-to-caulk-a-shower-or-bathtub/">https://www.familyhandyman.com/article/video-how-to-caulk-a-shower-or-bathtub/</a></li>
+    <li><a href="https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html">https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html</a></li>
+    <li><a href="https://www.cdc.gov/carbon-monoxide/about/index.html">https://www.cdc.gov/carbon-monoxide/about/index.html</a></li>
+    <li><a href="https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet">https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet</a></li>
+    <li><a href="https://www.gov.uk/government/publications/electrical-safety-approved-document-p">https://www.gov.uk/government/publications/electrical-safety-approved-document-p</a></li>
+    <li><a href="https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians">https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians</a></li>
+    <li><a href="https://www.nsw.gov.au/housing-and-construction/safety-home/electrical-safety/electrical-safety-home">https://www.nsw.gov.au/housing-and-construction/safety-home/electrical-safety/electrical-safety-home</a></li>
+    <li><a href="https://www.insinkerator.com/en-us/support/how-to/how-to-reset-garbage-disposal">https://www.insinkerator.com/en-us/support/how-to/how-to-reset-garbage-disposal</a></li>
+    <li><a href="https://helpcenter.andersenwindows.com/aw/s/article/Lubricate-Andersen-Window-and-Patio-Door-Hardware">https://helpcenter.andersenwindows.com/aw/s/article/Lubricate-Andersen-Window-and-Patio-Door-Hardware</a></li>
   </ol>
   </details>
 </section>
