@@ -60,7 +60,8 @@ main.about{padding-bottom:24px}
 .about-card a{color:var(--green);text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px;overflow-wrap:anywhere}
 .about-card a:hover{color:var(--green-hover);text-decoration-color:currentColor}
 .about-card a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
-.about-card .about-photo{float:right;display:block;width:252px;height:auto;margin:4px 0 20px 30px;border:1px solid var(--line);border-radius:3px}
+.about-card .about-photo-frame{float:right;display:block;width:252px;max-width:100%;margin:4px 0 20px 30px;padding:7px;background:#FFFCF7;border:1px solid #D8D1C4;border-radius:6px;box-shadow:0 6px 16px rgba(32,40,34,.10)}
+.about-card .about-photo{display:block;width:100%;height:auto;border:1px solid #A58A55;border-radius:3px}
 .about-books{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .about-books li{display:flex;border:1px solid var(--line);border-radius:3px;background:var(--card)}
 .about-books li:hover{background:var(--paper)}
@@ -69,7 +70,7 @@ main.about{padding-bottom:24px}
  .about .pagehead{padding:28px 0 20px}
  .about-card{padding:24px 20px;margin-bottom:16px}
  .about-card h2{font-size:29px;margin-bottom:14px;padding-bottom:10px}
- .about-card .about-photo{float:none;width:min(100%,240px);margin:0 auto 24px}
+ .about-card .about-photo-frame{float:none;width:min(100%,240px);margin:0 auto 24px;padding:6px}
  .about-books{grid-template-columns:minmax(0,1fr);gap:10px}
  .about-card .about-books a{min-height:52px;padding:10px 16px}
 }
@@ -78,7 +79,7 @@ main.about{padding-bottom:24px}
 <body>
 <div class="wrap">
 <!-- site-header:start -->
-<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">Guides</a><a href="/free/">Free Tools</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/#about">About</a></div></nav>
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">Guides</a><a href="/free/">Free Tools</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/about/">About</a></div></nav>
 <style>
 /* shared header + permanent color-role discipline (partials/header.html) */
 :root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
@@ -145,7 +146,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
   <h1>About Casa Scripta</h1>
 </header>
 <section class="about-card about-bio">
-  <img class="about-photo" src="/images/about/devid-egli.webp" alt="Portrait of Devid Egli" width="560" height="747" fetchpriority="high" decoding="async">
+  <div class="about-photo-frame"><img class="about-photo" src="/images/about/devid-egli.webp" alt="Portrait of Devid Egli" width="560" height="747" fetchpriority="high" decoding="async"></div>
   <p class="lead">My name is Devid Egli, and I run Casa Scripta. I'm 28, originally from Italy, and based in Enmore, Sydney.</p>
   <p>Much of my working life has been in farm and harvest work. Across different crops and harvest seasons, I have operated all kinds of machinery, from tractors to larger farm machines, and supervised harvest crews of up to 34 people. One of those seasons was the avocado harvest in Walkamin, on the Atherton Tablelands. Those seasons taught me to maintain equipment, solve problems as they come up and do a job properly.</p>
   <p>Outside the farm, I do a wide range of hands-on jobs myself: painting, furniture repair and building, minor plumbing, cars and motorbikes, irrigation and everyday home repairs. I have also spent a lot of time around tradespeople and building work, so I know the standard a good job should meet.</p>
@@ -171,7 +172,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </section>
 </main>
 <!-- site-footer:start -->
-<footer><span class="cinzel">CASA SCRIPTA</span>© 2026 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/editorial-standards/">Editorial standards</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Devid Egli reads every page of every Casa Scripta book and directs every fix. AI tools help with the writing and the design, and nothing is published until he approves it. <a href="/editorial-standards/">Editorial standards</a>.</footer>
+<footer><span class="cinzel">CASA SCRIPTA</span>© 2026 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/editorial-standards/">Editorial standards</a> · <a href="/about/">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br><a href="/editorial-standards/">Editorial standards</a>.</footer>
 <style>
 /* shared footer (partials/footer.html) */
 footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
