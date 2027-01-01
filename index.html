@@ -72,7 +72,7 @@ section h2{font-size:clamp(34px,4.6vw,48px);margin-bottom:24px}
 .sample span{font-family:"Cormorant Garamond",Georgia,serif;font-size:11px;letter-spacing:.2em;color:var(--green)}
 .about{display:grid;grid-template-columns:240px 1fr;gap:56px;align-items:center}
 .about img{width:240px;height:240px;border-radius:50%;object-fit:cover;display:block;box-shadow:0 0 0 6px var(--paper),0 0 0 7px var(--brass)}
-.about p{color:#2c2e2d}.about p+p{margin-top:16px}
+.about p{color:#2c2e2d}.about strong{color:var(--green);font-weight:600}.about a{color:var(--green);font-weight:500;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px}.about p+p{margin-top:16px}
 .about>div{min-width:0}
 .about-intro{margin-bottom:16px}
 .about-points{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:10px}
@@ -340,7 +340,7 @@ section h2{margin-bottom:14px}
 <body>
 <div class="wrap">
 <!-- site-header:start -->
-<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">Guides</a><a href="/free/">Free Tools</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/#about">About</a></div></nav>
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">Guides</a><a href="/free/">Free Tools</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/about/">About</a></div></nav>
 <style>
 /* shared header + permanent color-role discipline (partials/header.html) */
 :root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
@@ -537,13 +537,8 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 <div class="about">
 <picture><source srcset="images/devid.webp" type="image/webp"><img src="images/devid.jpg" alt="Portrait of Devid Egli" width="240" height="240" loading="lazy"></picture>
 <div><div class="label">ABOUT ME</div><h2>Hi, I'm Devid.</h2>
-<p class="about-intro">I'm Devid Egli. I'm not a contractor, and Casa Scripta is where I put practical home systems on paper.</p>
-<ul class="about-points">
-<li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A58A55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span><strong>Hands-on:</strong> Years of practical work across minor plumbing, gardens, irrigation, furniture building and repair, cars, motorbikes, and farm machinery.</span></li>
-<li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A58A55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2"/><path d="M3 12h18"/></svg><span><strong>Operations:</strong> Experience leading teams and running departments where clear checklists and repeatable standards prevent costly mistakes.</span></li>
-<li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A58A55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg><span><strong>Every guide:</strong> Devid Egli directs, reads and approves each Casa Scripta book before it is published. AI tools help with the writing and design under his direction.</span></li>
-</ul>
-<blockquote class="about-quote">"Good work comes from doing the details properly, knowing what you can handle yourself, and knowing when to call a licensed pro."</blockquote>
+<p class="about-intro">My name is Devid Egli, and I run Casa Scripta from Sydney. I have spent years in farm and harvest work, operating all kinds of machinery and supervising crews of up to 34 people. That work, along with hands-on home repairs and time around tradespeople, taught me to do a job properly. Each Casa Scripta guide takes a problem that keeps coming back at home and shows a clear way to deal with it.</p>
+<p><a href="/about/">Read more about me</a></p>
 </div>
 </div>
 </section>
@@ -570,7 +565,7 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 </main>
 </div>
 <!-- site-footer:start -->
-<footer><span class="cinzel">CASA SCRIPTA</span>© 2027 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/editorial-standards/">Editorial standards</a> · <a href="/#about">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Devid Egli directs, reads and approves each Casa Scripta book before it is published. AI tools help with the writing and design under his direction. <a href="/editorial-standards/">Editorial standards</a>.</footer>
+<footer><span class="cinzel">CASA SCRIPTA</span>© 2027 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/editorial-standards/">Editorial standards</a> · <a href="/about/">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Devid Egli directs, reads and approves each Casa Scripta book before it is published. AI tools help with the writing and design under his direction. <a href="/editorial-standards/">Editorial standards</a>.</footer>
 <style>
 /* shared footer (partials/footer.html) */
 footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}

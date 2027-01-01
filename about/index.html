@@ -2,11 +2,179 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Casa Scripta</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://casascripta.com/#about">
-<meta http-equiv="refresh" content="0; url=/#about">
-<script>location.replace('/#about')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Casa Scripta</title>
+<meta name="description" content="My name is Devid Egli, and I run Casa Scripta. I&#x27;m 28, originally from Italy, and based in Enmore, Sydney.">
+<meta property="og:title" content="About Casa Scripta">
+<meta property="og:description" content="My name is Devid Egli, and I run Casa Scripta. I&#x27;m 28, originally from Italy, and based in Enmore, Sydney.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://casascripta.com/about/">
+<meta property="og:image" content="https://casascripta.com/images/og/casascripta-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Casa Scripta">
+<meta name="twitter:description" content="My name is Devid Egli, and I run Casa Scripta. I&#x27;m 28, originally from Italy, and based in Enmore, Sydney.">
+<meta name="twitter:image" content="https://casascripta.com/images/og/casascripta-og.png">
+<link rel="canonical" href="https://casascripta.com/about/">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Inter;src:url("/fonts/inter.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("/fonts/cormorant.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap}
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 28px}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;color:var(--green);line-height:1.15}
+nav{padding:24px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.seal{width:40px;height:40px;display:block}
+.brand b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:14px;letter-spacing:.2em}
+nav .links a{margin-left:24px}
+header.pagehead{padding:44px 0 28px;border-bottom:1px solid var(--line)}
+.label{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.label:before{content:"";display:inline-block;width:24px;height:1px;background:var(--brass)}
+h1{font-size:clamp(34px,5vw,48px);margin-bottom:14px}
+.lead{font-size:18px;color:var(--stone);max-width:640px}
+section.block{padding:30px 0;border-bottom:1px solid var(--line)}
+section.block:last-of-type{border-bottom:0}
+section.block h2{font-size:28px;margin-bottom:12px}
+section.block p{margin-bottom:12px;color:var(--ink)}
+section.block ul{padding-left:22px;margin:10px 0 12px;color:var(--ink)}
+section.block li{margin-bottom:8px}
+section.block a{color:var(--green);text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px}
+footer{padding:38px 0 48px;border-top:1px solid var(--line);margin-top:24px;text-align:center;font-size:13.5px;line-height:1.9;color:var(--stone)}
+footer .cinzel{display:block;font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.18em;font-size:14px;color:var(--green);margin-bottom:6px}
+html,body,h1,h2,h3,h4,h5,h6,.cinzel{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.01em}
+main.about{padding-bottom:24px}
+.about .pagehead{border-bottom:0;padding:40px 0 26px}
+.about .pagehead h1{font-size:clamp(40px,6vw,58px);margin:0}
+.about-accent{display:block;width:40px;border-top:1px solid var(--brass);margin:0 0 18px}
+.about-card{display:flow-root;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:34px 36px;margin:0 0 22px}
+.about-card h2{font-size:32px;margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.about-card p{margin:0 0 18px;color:var(--ink);overflow-wrap:break-word}
+.about-card p:last-child{margin-bottom:0}
+.about-card .lead{font-size:19px;color:var(--stone);line-height:1.6}
+.about-card a{color:var(--green);text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px;overflow-wrap:anywhere}
+.about-card a:hover{color:var(--green-hover);text-decoration-color:currentColor}
+.about-card a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.about-card .about-photo-frame{float:right;display:block;width:252px;max-width:100%;margin:4px 0 20px 30px;padding:7px;background:#FFFCF7;border:1px solid #D8D1C4;border-radius:6px;box-shadow:0 6px 16px rgba(32,40,34,.10)}
+.about-card .about-photo{display:block;width:100%;height:auto;border:1px solid #A58A55;border-radius:3px}
+.about-books{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.about-books li{display:flex;border:1px solid var(--line);border-radius:3px;background:var(--card)}
+.about-books li:hover{background:var(--paper)}
+.about-card .about-books a{display:flex;align-items:center;width:100%;min-height:64px;padding:12px 18px;font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:600;line-height:1.2}
+@media(max-width:680px){
+ .about .pagehead{padding:28px 0 20px}
+ .about-card{padding:24px 20px;margin-bottom:16px}
+ .about-card h2{font-size:29px;margin-bottom:14px;padding-bottom:10px}
+ .about-card .about-photo-frame{float:none;width:min(100%,240px);margin:0 auto 24px;padding:6px}
+ .about-books{grid-template-columns:minmax(0,1fr);gap:10px}
+ .about-card .about-books a{min-height:52px;padding:10px 16px}
+}
+</style>
 </head>
-<body><a href="/#about">casascripta.com/#about</a></body>
+<body>
+<div class="wrap">
+<!-- site-header:start -->
+<nav class="site-nav"><a class="brand" href="/"><img class="seal" src="/brand/seal.svg" alt="Casa Scripta seal" width="40" height="40"><b>CASA SCRIPTA</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden><span class="nav-bars" aria-hidden="true"></span>Menu</button><div class="links" id="site-menu"><a href="/">Home</a><a href="/house-and-garden/">Guides</a><a href="/free/">Free Tools</a><a href="/printables/">Printables</a><a href="/blog/">Blog</a><a href="/about/">About</a></div></nav>
+<style>
+/* shared header + permanent color-role discipline (partials/header.html) */
+:root{--ink:#202822;--paper:#F3F0E9;--card:#FFFCF7;--green:#1F3D33;--green-hover:#244438;--brass:#A58A55;--maroon:#672B32;--maroon-dark:#522026;--stone:#505852;--line:#D8D1C4}
+body{background:var(--paper);color:var(--ink)}
+h1,h2,h3{color:var(--green)}
+/* Crisp upright roman text on sales descriptions */
+.hook,.fulltitle,.benefit,.lead,.sdesc,.bundle p{font-style:normal !important}
+/* Buttons: forest green for non-purchase primary actions, deep burgundy STRICTLY ONLY for main purchase buttons */
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--green);color:#FFFCF7;border:1px solid var(--green);border-radius:3px;padding:13px 22px;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.2;letter-spacing:.01em;text-transform:none !important;box-shadow:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.btn:hover,a.btn:hover,button.btn:hover{background:var(--green-hover);border-color:var(--green-hover);color:#FFFCF7}
+.btn.ghost,a.btn.ghost,button.btn.ghost,.btn.secondary,a.btn.secondary,button.btn.secondary{background:transparent;color:var(--green);border:1px solid var(--green);box-shadow:none}
+.btn.ghost:hover,a.btn.ghost:hover,button.btn.ghost:hover,.btn.secondary:hover,a.btn.secondary:hover,button.btn.secondary:hover{background:rgba(31,61,51,.07);color:var(--green);border-color:var(--green-hover)}
+.btn.buy-btn,a.btn.buy-btn,button.btn.buy-btn,a.btn[href*="gumroad.com"],a.btn[href*="etsy.com/listing"]{background:var(--maroon);border-color:var(--maroon);color:#FFFCF7;box-shadow:none}
+.btn.buy-btn:hover,a.btn.buy-btn:hover,button.btn.buy-btn:hover,a.btn[href*="gumroad.com"]:hover,a.btn[href*="etsy.com/listing"]:hover{background:var(--maroon-dark);border-color:var(--maroon-dark);color:#FFFCF7}
+.btn.buy-btn,a.btn.buy-btn{max-width:100%;min-width:0 !important;white-space:normal;text-align:center}
+.buy-row{flex-wrap:wrap}
+.fbtn{text-transform:none !important}
+del{color:var(--stone) !important}
+/* Muted brass strictly for thin rules/borders/accents, never small readable text on pale ivory */
+.label,.eyebrow,.kicker,.meta,.v2-n,.wi-num,.pages{color:var(--stone)}
+footer{color:var(--stone)}
+footer .cinzel{color:var(--green)}
+/* Lining numerals sitewide: no bouncy oldstyle figures in Cormorant Garamond headings or anywhere else */
+html,body,h1,h2,h3,h4,h5,h6,.cinzel{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+/* Prices, strikethrough prices and savings badges: clean sans-serif with lining tabular numerals */
+.price,.bprice,.bnow,.sprice,.hg-price,.buy-price,.buy-was,.buy-save,.save-badge,.bsave,.bundle .bprice span,.bundle .bprice del,del{font-family:Inter,system-ui,sans-serif !important;font-variant-numeric:lining-nums tabular-nums !important;font-feature-settings:"lnum" 1, "tnum" 1 !important;letter-spacing:0 !important}
+nav.site-nav{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+nav.site-nav .seal{width:40px;height:40px;border-radius:0;background:none;box-shadow:none;display:block}
+nav.site-nav .brand{color:var(--green)}
+nav.site-nav .links a{color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.01em;font-weight:500;padding-bottom:4px;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+nav.site-nav .links a:hover{color:var(--green);border-bottom-color:var(--line)}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{color:var(--green);font-weight:600;border-bottom-color:var(--brass)}
+nav.site-nav .nav-toggle{display:none;align-items:center;gap:9px;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--green);font:500 14px Inter,system-ui,sans-serif;letter-spacing:.02em;padding:8px 12px;min-height:40px;cursor:pointer}
+nav.site-nav .nav-toggle[hidden]{display:none}
+nav.site-nav .nav-bars,nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{display:block;width:18px;height:1.5px;background:var(--green);position:relative}
+nav.site-nav .nav-bars:before,nav.site-nav .nav-bars:after{content:"";position:absolute;left:0}
+nav.site-nav .nav-bars:before{top:-6px}
+nav.site-nav .nav-bars:after{top:6px}
+nav.site-nav .nav-toggle:focus-visible,nav.site-nav .links a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+@media(max-width:860px){
+nav.site-nav{flex-wrap:nowrap;gap:12px;padding:14px 0}
+nav.site-nav .nav-toggle:not([hidden]){display:inline-flex}
+nav.site-nav .links{display:none;position:absolute;top:100%;right:0;z-index:50;min-width:230px;background:var(--card,#FFFCF7);border:1px solid var(--line);border-top:2px solid var(--brass);box-shadow:0 12px 28px rgba(32,40,34,.12);padding:6px 0;flex-direction:column;gap:0}
+nav.site-nav.is-open .links{display:flex}
+nav.site-nav .nav-toggle[hidden] ~ .links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;background:none}
+nav.site-nav .links a{display:block;margin:0;padding:11px 20px;font-size:15px;white-space:nowrap;border-bottom:0}
+nav.site-nav .links a[aria-current="page"],nav.site-nav .links a.active{background:rgba(31,61,51,.06)}
+}
+</style>
+<script>
+(function(){var n=document.querySelector("nav.site-nav");if(!n)return;var b=n.querySelector(".nav-toggle"),m=n.querySelector(".links");if(!b||!m)return;b.hidden=false;
+var p=location.pathname.replace(/index\.html$/,"");
+Array.prototype.forEach.call(m.querySelectorAll("a"),function(a){var h=a.getAttribute("href")||"";if((h==="/"&&p==="/")||(h==="/house-and-garden/"&&(p.indexOf("/house-and-garden/")===0||p.indexOf("/books/")===0))||(h==="/free/"&&(p.indexOf("/free/")===0||p.indexOf("/tools/")===0))||(h==="/printables/"&&p.indexOf("/printables/")===0)||(h==="/blog/"&&p.indexOf("/blog/")===0)){a.setAttribute("aria-current","page");a.classList.add("active")}});
+function set(o){n.classList.toggle("is-open",o);b.setAttribute("aria-expanded",o?"true":"false")}
+b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("is-open")){set(false);b.focus()}});
+document.addEventListener("click",function(e){if(n.classList.contains("is-open")&&!n.contains(e.target))set(false)});
+if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(q.matches)set(false)};q.addEventListener?q.addEventListener("change",f):q.addListener(f)}})();
+</script>
+<!-- site-header:end -->
+<main class="about">
+<header class="pagehead">
+  <span class="about-accent" aria-hidden="true"></span>
+  <h1>About Casa Scripta</h1>
+</header>
+<section class="about-card about-bio">
+  <div class="about-photo-frame"><img class="about-photo" src="/images/about/devid-egli.webp" alt="Portrait of Devid Egli" width="560" height="747" fetchpriority="high" decoding="async"></div>
+  <p class="lead">My name is Devid Egli, and I run Casa Scripta. I'm 28, originally from Italy, and based in Enmore, Sydney.</p>
+  <p>Much of my working life has been in farm and harvest work. Across different crops and harvest seasons, I have operated all kinds of machinery, from tractors to larger farm machines, and supervised harvest crews of up to 34 people. One of those seasons was the avocado harvest in Walkamin, on the Atherton Tablelands. Those seasons taught me to maintain equipment, solve problems as they come up and do a job properly.</p>
+  <p>Outside the farm, I do a wide range of hands-on jobs myself: painting, furniture repair and building, minor plumbing, cars and motorbikes, irrigation and everyday home repairs. I have also spent a lot of time around tradespeople and building work, so I know the standard a good job should meet.</p>
+  <p>I have travelled widely in Southeast Asia, China, Japan and Australia, and I speak German, Italian and English.</p>
+  <p>Casa Scripta brings that experience together in practical home guides. Each one takes a problem that keeps coming back at home and shows a clear way to deal with it, one step at a time.</p>
+</section>
+<section class="about-card">
+  <h2>The Homecraft books</h2>
+  <ul class="about-books">
+    <li><a href="/books/the-homeowners-year/">The Homeowner's Year</a></li>
+    <li><a href="/books/home-emergency-playbook/">Home Emergency Playbook</a></li>
+    <li><a href="/books/the-renovation-playbook/">The Renovation Playbook</a></li>
+    <li><a href="/books/the-homeowners-fix-it-manual/">The Homeowner's Fix-It Manual</a></li>
+  </ul>
+</section>
+<section class="about-card">
+  <h2>Get in touch</h2>
+  <p>Have a question, or spotted something that could be better? Email me at <a href="mailto:devid@casascripta.com">devid@casascripta.com</a>.</p>
+</section>
+</main>
+<!-- site-footer:start -->
+<footer><span class="cinzel">CASA SCRIPTA</span>© 2027 Casa Scripta · <a href="/house-and-garden/">Guides</a> · <a href="/tools/maintenance-plan/">Maintenance planner</a> · <a href="/free/">Free checklists</a> · <a href="/printables/">Printables</a> · <a href="/blog/">Blog</a> · <a href="/for-creators/">For creators</a> · <a href="/partners/">Partners</a> · <a href="/more-guides/">Family &amp; Pets</a> · <a href="/editorial-standards/">Editorial standards</a> · <a href="/about/">About</a> · <a href="/#contact">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a><br><a href="https://au.pinterest.com/casascripta/" rel="noopener">Pinterest</a> · <a href="https://www.etsy.com/shop/CasaScripta" rel="noopener">Etsy</a> · <a href="https://www.amazon.com/stores/author/B0HVCB2M84" rel="noopener">Amazon</a><br>Devid Egli directs, reads and approves each Casa Scripta book before it is published. AI tools help with the writing and design under his direction. <a href="/editorial-standards/">Editorial standards</a>.</footer>
+<style>
+/* shared footer (partials/footer.html) */
+footer a{color:inherit;display:inline-block;min-height:24px;line-height:24px;padding:0 2px}
+footer a:hover{color:var(--green)}
+</style>
+<!-- site-footer:end -->
+</div>
+</body>
 </html>

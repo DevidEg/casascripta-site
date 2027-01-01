@@ -11,7 +11,7 @@ Usage: python3 scripts/stamp-partials.py [--check]   (--check exits 1 if anythin
 import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SKIP = {"about/index.html", "brand/logo.html", "signature.html", "google82cc1934099676d7.html"}
+SKIP = {"brand/logo.html", "signature.html", "google82cc1934099676d7.html"}
 PARTS = {
     "header": ("site-header", ROOT / "partials/header.html", r"<nav\b[^>]*>.*?</nav>"),
     "footer": ("site-footer", ROOT / "partials/footer.html", r"<footer\b[^>]*>.*?</footer>"),
