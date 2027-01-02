@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Viewing Cards | Casa Scripta</title>
-<meta name="description" content="The Questions to Ask Card and the Viewing Day Quick-Reference Card are free at casascripta.com/free/house-hunting in US Letter and A4.">
+<title>Free House Viewing Cards | Casa Scripta</title>
+<meta name="description" content="Two free printable cards for home buyers: questions to ask at a viewing and a viewing-day quick-reference card. US Letter and A4.">
 <meta name="robots" content="noindex, nofollow">
-<meta property="og:title" content="Free Viewing Cards | Casa Scripta">
-<meta property="og:description" content="The Questions to Ask Card and the Viewing Day Quick-Reference Card are free at casascripta.com/free/house-hunting in US Letter and A4.">
+<meta property="og:title" content="Free House Viewing Cards | Casa Scripta">
+<meta property="og:description" content="Two free printable cards for home buyers: questions to ask at a viewing and a viewing-day quick-reference card. US Letter and A4.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://casascripta.com/free/house-hunting/">
 <meta property="og:image" content="https://casascripta.com/images/og/casascripta-og.png">
@@ -128,7 +128,9 @@ h1,h2,h3{color:var(--green)}
 .reader-intro{margin-top:16px;max-width:660px}
 .reader-box{margin-bottom:12px}
 .reader-box .ckp{margin:12px 0 16px;overflow-wrap:anywhere}
-.reader-box .gsmall{margin:10px 0 16px}
+.reader-box input[type="email"]{margin-bottom:16px}
+.reader-box .gsmall{margin:12px 0 0}
+.reader-pending{font-weight:600;color:var(--green);white-space:nowrap}
 .reader-after{max-width:560px;margin:36px auto 0;padding:22px 26px;color:var(--stone)}
 @media(max-width:360px){.wrap{padding:0 16px}.reader-cards,.reader-after{padding:18px}}
 </style>
@@ -201,38 +203,41 @@ if(window.matchMedia){var q=matchMedia("(min-width:861px)");var f=function(){if(
 
 <header class="intro">
 <div class="label" aria-hidden="true"></div>
-<h1>Free Viewing Cards</h1>
-<p class="lead">Take these two cards to your next viewing.</p>
-<p class="reader-intro">Most buyers remember the questions they should have asked after they leave. These two free cards go with you to the viewing: one holds the questions to ask the agent or seller, and the other lists what to check before you walk out.</p>
+<h1>Free Viewing Cards for Home Buyers</h1>
+<p class="lead">Two printable cards to take to every viewing.</p>
+<p class="reader-intro">A viewing is short, and the agent is usually leading the tour. Most buyers remember the questions they meant to ask after they have left, and each home ends up checked a little differently, which makes a fair comparison hard later.</p>
+<p class="reader-intro">Take these two cards to every viewing:</p>
 </header>
 
 <section class="cards">
 <div class="reader-cards">
 <ul>
-<li>Questions to Ask Card</li>
-<li>Viewing Day Quick-Reference Card</li>
+<li><strong>Questions to Ask Card:</strong> the questions to put to the agent or seller, in one place.</li>
+<li><strong>Viewing Day Quick-Reference Card:</strong> a 20-minute viewing route to follow in the same order at every house, the high-priority red flags, and the safety stops.</li>
 </ul>
 </div>
 <!-- TODO: PDFs pending from Saga's builds. Planned files, delivered by Kit email only:
-  placeholder href="/free/house-hunting/house-hunting-free-viewing-cards-Letter.pdf"
-  placeholder href="/free/house-hunting/house-hunting-free-viewing-cards-A4.pdf"
+  placeholder href="/free/f-20908ee67773/house-hunting-free-viewing-cards-Letter.pdf"
+  placeholder href="/free/f-20908ee67773/house-hunting-free-viewing-cards-A4.pdf"
 No direct download links are shown while these files are missing. -->
 
 <div class="ckbox gatebox reader-box" id="get">
-<p class="ckp">Scan the code or visit casascripta.com/free/house-hunting, enter your email, and download them in US Letter and A4.</p>
+<p class="ckp">They are taken from The House-Hunting Pack. Print a set for each viewing so every home gets the same questions and the same checks.</p>
 <!-- PENDING (Hermod): Kit form 10224865, fields[checklist]="house-hunting". Add a Liquid branch for subscriber.checklist == "house-hunting" to Email 1 of Kit sequence 2981583 before launch. Keep Kit's existing double opt-in redirect to https://casascripta.com/free/thank-you/. -->
 <form id="gate" action="https://app.kit.com/forms/10224865/subscriptions" method="post" data-kit-status="pending">
 <label class="cksr" for="ck-email-free">Email address</label>
 <input id="ck-email-free" type="email" name="email_address" required placeholder="Your email address" autocomplete="email" aria-describedby="ck-delivery-note">
 <input type="hidden" name="fields[checklist]" id="ck-checklist" value="house-hunting">
-<p class="gsmall" id="ck-delivery-note">Your download link arrives by email. Unsubscribe any time.</p>
-<button type="submit" class="btn" id="gate-btn">Send me the Free Cards</button>
+<button type="submit" class="btn" id="gate-btn">Send me the free cards</button>
+<p class="gsmall" id="ck-delivery-note">We&#x27;ll email you the download link right away. You&#x27;ll also get occasional notes and guides from Casa Scripta. Unsubscribe any time.</p>
 </form>
 </div>
 <a class="gpriv" href="/privacy/">Privacy</a>
 
 <div class="reader-after">
-<p>The Questions to Ask Card and the Viewing Day Quick-Reference Card are free at casascripta.com/free/house-hunting in US Letter and A4. Print a set for every viewing so every home is checked the same way.</p>
+<!-- TODO: product link pending; target page does not exist on the site yet.
+  planned href="/books/the-house-hunting-pack/" -->
+<p>Want the full set? The House-Hunting Pack adds the viewing checklist, the red-flag scorecard, the side-by-side comparison and a comparison tracker spreadsheet. <span class="reader-pending" data-link-status="pending">See the pack</span></p>
 </div>
 </section>
 
